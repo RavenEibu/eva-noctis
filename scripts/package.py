@@ -16,7 +16,7 @@ import zipfile
 
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECTED_THEME_COUNT = 28
+EXPECTED_THEME_COUNT = 30
 ANSI = ("Black", "Red", "Green", "Yellow", "Blue", "Magenta", "Cyan", "White")
 OLED_SURFACES = (
     "editor.background", "sideBar.background", "activityBar.background",
@@ -153,8 +153,8 @@ def validate_source(pkg):
             f"package.json theme paths differ from generated palettes: missing={sorted(expected - set(paths))}, extra={sorted(set(paths) - expected)}")
     require({f"themes/{p.name}" for p in (ROOT / "themes").glob("*.json")} == expected,
             "generated VS Code theme files differ from package.json")
-    require(sum(bool(p.get("oled")) for p in palettes.values()) == 5,
-            "the current theme family must contain five OLED variants")
+    require(sum(bool(p.get("oled")) for p in palettes.values()) == 6,
+            "the current theme family must contain six OLED variants")
 
     for entry in registrations:
         path = entry["path"].removeprefix("./")

@@ -46,6 +46,8 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 | EVA-02 OLED | ✅ | green / yellow (15.3) | 65.0 | function / constant (5.5) |
 | EVA-00 OLED | ❌ | blue / magenta (1.4) | 36.5 | number / misc (1.4) |
 | Lilith OLED | ❌ | bright blue / bright magenta (11.6) | 38.2 | function / number (1.4) |
+| EVA-00 Prototype | ⚠️ | bright blue / bright magenta (4.7) | 11.7 | constant / variable (2.6) |
+| EVA-00 Prototype OLED | ❌ | blue / magenta (1.4) | 36.5 | number / misc (1.4) |
 
 ## Deuteranopia
 
@@ -79,6 +81,8 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 | EVA-02 OLED | ⚠️ | bright magenta / bright cyan (11.2) | 26.4 | function / constant (2.9) |
 | EVA-00 OLED | ❌ | bright magenta / bright cyan (8.4) | 22.1 | variable / support (1.1) |
 | Lilith OLED | ❌ | bright magenta / bright cyan (6.8) | 26.7 | function / misc (0.5) |
+| EVA-00 Prototype | ❌ | blue / magenta (10.0) | 27.2 | keyword / variable (1.2) |
+| EVA-00 Prototype OLED | ❌ | bright magenta / bright cyan (8.4) | 22.1 | variable / support (1.1) |
 
 ## Tritanopia
 
@@ -112,3 +116,5 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 | EVA-02 OLED | ❌ | bright yellow / bright blue (22.3) | 109.4 | keyword / tag (1.7) |
 | EVA-00 OLED | ✅ | bright green / bright cyan (8.3) | 112.4 | function / misc (5.8) |
 | Lilith OLED | ✅ | bright yellow / bright magenta (12.9) | 93.2 | keyword / tag (10.7) |
+| EVA-00 Prototype | ⚠️ | bright green / bright cyan (7.4) | 118.4 | function / misc (4.4) |
+| EVA-00 Prototype OLED | ✅ | bright green / bright cyan (8.3) | 112.4 | function / misc (5.8) |
