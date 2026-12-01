@@ -173,7 +173,7 @@ All of them are generated from the same palettes and checked against the VS Code
 | --- | --- | --- |
 | Windows Terminal | `terminals/windows-terminal` | Run `powershell -ExecutionPolicy Bypass -File terminals\install.ps1` (adds all 30 schemes as a fragment, no admin rights, `-DryRun` and `-Uninstall` available), then set `"colorScheme": "Noctis (EVA-01)"` in a profile. Or paste one object from `themes/` into the `"schemes"` of `settings.json`. |
 | iTerm2 | `terminals/iterm2` | Preferences > Profiles > Colors > Color Presets > Import, then pick `Noctis-EVA-01`. |
-| foot (1.24+) | `terminals/foot` | `include=~/.config/foot/themes/Noctis-EVA-01.ini` in `foot.ini`. |
+| foot (1.26+) | `terminals/foot` | `include=~/.config/foot/themes/Noctis-EVA-01.ini` in `foot.ini`. |
 | Konsole | `terminals/konsole` | Copy to `~/.local/share/konsole/`, then choose it in Edit Current Profile > Appearance. |
 | Xresources / xterm / urxvt / st | `terminals/xresources` | `#include "/path/Noctis-EVA-01"` in `~/.Xresources`, then `xrdb -merge ~/.Xresources`. |
 | tmux | `terminals/tmux` | `source-file ~/.config/tmux/themes/Noctis-EVA-01.conf` (status bar, panes, messages, selection). |
