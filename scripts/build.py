@@ -10,7 +10,12 @@ from pathlib import Path
 
 SRC = Path(sys.argv[1] if len(sys.argv) > 1 else "../noctis-src/themes")
 OUT = Path(__file__).resolve().parent.parent / "themes"
-HEX = re.compile(r"#[0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?")
+# 6/8 digitos, o la forma corta de 3/4 (#099, #0ccf) que Noctis usa en botones y ajustes
+HEX = re.compile(r"#(?:[0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?|[0-9a-fA-F]{3,4}(?![0-9a-fA-F]))")
+
+def expand_hex(c):
+    """#rgb / #rgba -> #rrggbb / #rrggbbaa; los de 6 u 8 digitos quedan igual."""
+    return "#" + "".join(ch * 2 for ch in c[1:]) if len(c) in (4, 5) else c
 
 # Colores semánticos de cada tema base
 SEM = {
@@ -50,6 +55,7 @@ def make_transform(P):
     }
 
     def conv(c):
+        c = expand_hex(c)
         base, alpha = c[:7].lower(), c[7:]
         if base in ("#000000", "#ffffff"):
             return c
@@ -169,6 +175,17 @@ def token_colors(p):
     return {k: (v if k == "text" else ensure(v, p["bg"], 4.0 if (k == "comment" and not hc) else mn, light))
             for k, v in p["tokens"].items()}
 
+BUTTONS = (("button.foreground", "button.background", "button.hoverBackground"),
+           ("extensionButton.prominentForeground", "extensionButton.prominentBackground", "extensionButton.prominentHoverBackground"))
+
+def button_colors(c, minimum):
+    """Texto de los botones (claro sobre el acento) con el contraste minimo: oscurece el fondo si no llega.
+    Si el hover (mas claro en Noctis) tampoco llega, pasa a ser un escalon mas oscuro que el fondo ya ajustado, para seguir distinguiendose."""
+    for fg, bg, hover in BUTTONS:
+        c[bg] = ensure(c[bg], c[fg], minimum, lum(c[fg]) > lum(c[bg]))
+        if contrast(c[fg], c[hover]) < minimum:
+            c[hover] = ensure(c[bg], c[fg], contrast(c[fg], c[bg]) + 1.5, lum(c[fg]) > lum(c[bg]))
+
 def build(key, p):
     light = p["type"] == "light"
     hc = p.get("hc", False)
@@ -208,6 +225,7 @@ def build(key, p):
         c["contrastActiveBorder"] = p["accent"]
     if p["status_fg"] == "#ffffff":  # texto blanco: oscurece el fondo hasta contraste legible
         c["statusBar.background"] = ensure(c["statusBar.background"], "#ffffff", 4.5, True)
+    button_colors(c, mn)
     (OUT / f"{key}.json").write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n")
     print("ok", key)
 
