@@ -43,15 +43,15 @@ if command -v ghostty >/dev/null; then
 else note ghostty skipped; fi
 
 foot_minor="$(foot --version 2>/dev/null | grep -o '[0-9]*\.[0-9]*' | head -1 | cut -d. -f2)"
-if command -v foot >/dev/null && [ "$(foot --version | grep -o '[0-9]*\.[0-9]*' | head -1 | cut -d. -f1)" = 1 ] && [ "${foot_minor:-0}" -ge 24 ]; then
+if command -v foot >/dev/null && [ "$(foot --version | grep -o '[0-9]*\.[0-9]*' | head -1 | cut -d. -f1)" = 1 ] && [ "${foot_minor:-0}" -ge 26 ]; then
   bad=0
   for f in terminals/foot/themes/*.ini; do
     printf 'include=%s\n' "$PWD/$f" > "$tmp/foot.ini"
     out="$(foot --check-config -c "$tmp/foot.ini" 2>&1)" || bad=1
-    echo "$out" | grep -qiE 'warn|err|invalid|deprecat' && bad=1
+    if echo "$out" | grep -v 'is not a UTF-8 locale' | grep -qiE 'warn|err|invalid|deprecat'; then bad=1; echo "$f: $out" >&2; fi
   done
   note foot "$([ $bad = 0 ] && echo ok || echo FAILED)"; fail=$((fail + bad))
-else note foot "skipped (needs foot 1.24+)"; fi
+else note foot "skipped (needs foot 1.26+)"; fi
 
 if command -v kitty >/dev/null; then
   cat > "$tmp/kc.py" <<'PY'

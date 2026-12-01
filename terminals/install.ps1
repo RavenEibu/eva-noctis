@@ -3,7 +3,7 @@
   EVA Noctis - installs the color schemes for Windows Terminal (current user, no admin rights).
 .DESCRIPTION
   Copies EvaNoctis.fragment.json to %LOCALAPPDATA%\Microsoft\Windows Terminal\Fragments\EvaNoctis.
-  Windows Terminal then lists the 28 "Noctis (...)" schemes in Settings > Color schemes, and
+  Windows Terminal then lists the 30 "Noctis (...)" schemes in Settings > Color schemes, and
   you pick one per profile. Your settings.json is never edited.
 .PARAMETER Uninstall
   Removes the fragment.

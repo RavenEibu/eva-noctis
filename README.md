@@ -1,6 +1,6 @@
 # EVA Noctis
 
-Twenty-eight vivid color themes inspired by the Evangelion units of the *Rebuild* films, the MAGI supercomputer interface, NERV, SEELE, the A.T. Field, Instrumentality, Terminal Dogma, the Angels and light counterparts of the main units, built on top of the excellent [Noctis](https://github.com/liviuschera/noctis) theme family by Liviu Schera.
+Thirty vivid color themes inspired by the Evangelion units of the *Rebuild* films, the MAGI supercomputer interface, NERV, SEELE, the A.T. Field, Instrumentality, Terminal Dogma, the Angels and light counterparts of the main units, built on top of the excellent [Noctis](https://github.com/liviuschera/noctis) theme family by Liviu Schera.
 
 Noctis is loved for its carefully balanced syntax highlighting and clear diagnostics. EVA Noctis keeps that structure and swaps in bold, saturated palettes: neon greens against deep violets, warning-sign oranges over near-black reds, and crisp sky blues for a daylight option.
 
@@ -8,7 +8,8 @@ Noctis is loved for its carefully balanced syntax highlighting and clear diagnos
 
 | Theme | Mode | Palette | Background | Text | Cursor |
 | --- | --- | --- | --- | --- | --- |
-| **Noctis (EVA-00)** | Light | Sky blue and orange | `#eaf6ff` | `#0d2a4a` | `#ff6a00` |
+| **Noctis (EVA-00)** | Light | Sky blue, navy and white (the rebuilt blue armor) | `#eaf6ff` | `#0d2a4a` | `#0b3d91` |
+| **Noctis (EVA-00 Prototype)** | Light | Yellow-orange and white (the original prototype armor) | `#fffae8` | `#33270a` | `#d4570a` |
 | **Noctis (EVA-01)** | Dark | Violet, neon green and orange | `#0d0620` | `#ece4ff` | `#39ff14` |
 | **Noctis (EVA-01 Berserk)** | Dark | Berserk EVA-01: near-black violet, blood red and acid yellow eyes | `#07030a` | `#eee4f7` | `#e6ff00` |
 | **Noctis (EVA-01 Light)** | Light | Lavender white, deep violet and green | `#f4f0ff` | `#1e1238` | `#1f9d2b` |
@@ -34,10 +35,11 @@ Noctis is loved for its carefully balanced syntax highlighting and clear diagnos
 | **Noctis (EVA-01 OLED)** | OLED dark | Pure black with violet, toxic green and orange | `#000000` | `#e4dcf5` | `#39ff14` |
 | **Noctis (MAGI OLED)** | OLED dark | Pure black with MAGI amber, alert red and approval green | `#000000` | `#ffc27a` | `#ffb000` |
 | **Noctis (EVA-02 OLED)** | OLED dark | Pure black with red, orange and eye yellow | `#000000` | `#f5e0dc` | `#ffe100` |
-| **Noctis (EVA-00 OLED)** | OLED dark | Pure black with EVA-00 sky blue and orange | `#000000` | `#d8ecfb` | `#ff8a1f` |
+| **Noctis (EVA-00 OLED)** | OLED dark | Pure black with EVA-00 sky blue and white | `#000000` | `#d8ecfb` | `#eaf6ff` |
+| **Noctis (EVA-00 Prototype OLED)** | OLED dark | Pure black with the prototype's yellow and orange | `#000000` | `#f5ecd6` | `#ff7a00` |
 | **Noctis (Lilith OLED)** | OLED dark | Pure black, bone white and blood red | `#000000` | `#eae4dc` | `#f2ead8` |
 
-12 dark themes, 9 light themes, 2 high contrast themes and 5 OLED themes, so you always have a match for your system appearance.
+12 dark themes, 10 light themes, 2 high contrast themes and 6 OLED themes, so you always have a match for your system appearance.
 
 ## Preview
 
@@ -61,10 +63,11 @@ Each preview shows the editor, explorer, diagnostics, status bar and integrated 
 | ![Noctis (EVA Mark.06 High Contrast)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/eva-mark06-hc.png) | ![Noctis (EVA-01 OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/eva-01-oled.png) |
 | ![Noctis (MAGI OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/magi-oled.png) | ![Noctis (EVA-02 OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/eva-02-oled.png) |
 | ![Noctis (EVA-00 OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/eva-00-oled.png) | ![Noctis (Lilith OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/lilith-oled.png) |
+| ![Noctis (EVA-00 Prototype)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/eva-00-prototype.png) | ![Noctis (EVA-00 Prototype OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/eva-00-prototype-oled.png) |
 
 ## OLED themes
 
-The five `OLED` themes use a true `#000000` background for the editor, sidebar, tabs, panel and integrated terminal, so those pixels are switched off on OLED screens. Thin dark separators keep the layout readable, and the text is slightly off-white (or amber/bone) to avoid halos. In kitty and Ghostty, set `background_opacity 1.0` / `background-opacity = 1` with these themes: translucent black loses the point.
+The six `OLED` themes use a true `#000000` background for the editor, sidebar, tabs, panel and integrated terminal, so those pixels are switched off on OLED screens. Thin dark separators keep the layout readable, and the text is slightly off-white (or amber/bone) to avoid halos. In kitty and Ghostty, set `background_opacity 1.0` / `background-opacity = 1` with these themes: translucent black loses the point.
 
 ## High contrast themes
 
@@ -168,9 +171,9 @@ All of them are generated from the same palettes and checked against the VS Code
 
 | Terminal | Folder | How to use it |
 | --- | --- | --- |
-| Windows Terminal | `terminals/windows-terminal` | Run `powershell -ExecutionPolicy Bypass -File terminals\install.ps1` (adds all 28 schemes as a fragment, no admin rights, `-DryRun` and `-Uninstall` available), then set `"colorScheme": "Noctis (EVA-01)"` in a profile. Or paste one object from `themes/` into the `"schemes"` of `settings.json`. |
+| Windows Terminal | `terminals/windows-terminal` | Run `powershell -ExecutionPolicy Bypass -File terminals\install.ps1` (adds all 30 schemes as a fragment, no admin rights, `-DryRun` and `-Uninstall` available), then set `"colorScheme": "Noctis (EVA-01)"` in a profile. Or paste one object from `themes/` into the `"schemes"` of `settings.json`. |
 | iTerm2 | `terminals/iterm2` | Preferences > Profiles > Colors > Color Presets > Import, then pick `Noctis-EVA-01`. |
-| foot (1.24+) | `terminals/foot` | `include=~/.config/foot/themes/Noctis-EVA-01.ini` in `foot.ini`. |
+| foot (1.26+) | `terminals/foot` | `include=~/.config/foot/themes/Noctis-EVA-01.ini` in `foot.ini`. |
 | Konsole | `terminals/konsole` | Copy to `~/.local/share/konsole/`, then choose it in Edit Current Profile > Appearance. |
 | Xresources / xterm / urxvt / st | `terminals/xresources` | `#include "/path/Noctis-EVA-01"` in `~/.Xresources`, then `xrdb -merge ~/.Xresources`. |
 | tmux | `terminals/tmux` | `source-file ~/.config/tmux/themes/Noctis-EVA-01.conf` (status bar, panes, messages, selection). |
@@ -179,6 +182,18 @@ All of them are generated from the same palettes and checked against the VS Code
 | Warp | `terminals/warp` | Copy to `~/.warp/themes/` (macOS/Linux). |
 
 Theme file names follow the pattern `Noctis-EVA-01`, `Noctis-EVA-01-Berserk`, `Noctis-MAGI`, `Noctis-NERV-HC`, and so on.
+
+## T3 Code themes
+
+The same palettes are available for [T3 Code](https://github.com/pingdotgg/t3code) (desktop and web) in [`t3code/themes`](t3code/themes), as 25 themes: EVA-00, EVA-00 Prototype, EVA-01, EVA-02 and EVA-08 each hold their light and dark versions (the dark one of both EVA-00 themes is their OLED), so T3 Code switches between them with your system's appearance. Each file sets all of T3 Code's color roles (window, sidebar, composer, messages, code blocks, search, terminal) with the same contrast targets as the editor themes (text 4.5:1, high contrast 7:1); the OLED variants keep the canvas, sidebar and terminal true black. T3 Code cannot recolor the terminal's ANSI output, so for that use the terminal themes above.
+
+Copy them into T3 Code's themes folder; the running app publishes them right away (T3 Code reads up to 32 files from that folder):
+
+```bash
+cp t3code/themes/*.json ~/.t3/userdata/themes/
+```
+
+Then pick one in Settings > Appearance. If you installed an earlier version, delete `noctis-eva-00-oled.json`, `noctis-eva-00-prototype-oled.json`, `noctis-eva-01-light.json`, `noctis-eva-02-light.json` and `noctis-eva-08-light.json` from that folder: they are now part of the paired themes. To install just one, copy only that file, or import it from Settings > Appearance (the same files work there). Each theme's id is its file name (`noctis-eva-01`, `noctis-magi-oled`, ...).
 
 ## Color vision deficiency
 
@@ -215,11 +230,13 @@ Every theme keeps the same text contrast for everyone, but color blindness chang
 | EVA-02 OLED | ✅ | ⚠️ | ❌ |
 | EVA-00 OLED | ❌ | ❌ | ✅ |
 | Lilith OLED | ❌ | ❌ | ✅ |
+| EVA-00 Prototype | ⚠️ | ❌ | ⚠️ |
+| EVA-00 Prototype OLED | ❌ | ❌ | ✅ |
 
 Recommended per type:
 - **Protanopia**: EVA-01, EVA-02, EVA-03, EVA-08, MAGI, EVA-01 Berserk, EVA-01 OLED, MAGI OLED, EVA-02 OLED.
 - **Deuteranopia**: EVA-08, EVA-13, EVA-01 Berserk.
-- **Tritanopia**: EVA-01, EVA-02 Light, EVA-01 OLED, EVA-00 OLED, Lilith OLED.
+- **Tritanopia**: EVA-01, EVA-02 Light, EVA-01 OLED, EVA-00 OLED, Lilith OLED, EVA-00 Prototype OLED.
 <!-- cvd:end -->
 
 No theme separates its colors for achromatopsia (no color at all); there the contrast contract and the two high contrast themes are the best option. The ratings are informative and are regenerated from the palettes (`python3 scripts/accessibility.py --write`).

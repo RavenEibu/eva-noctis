@@ -16,7 +16,7 @@ import zipfile
 
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECTED_THEME_COUNT = 28
+EXPECTED_THEME_COUNT = 30
 ANSI = ("Black", "Red", "Green", "Yellow", "Blue", "Magenta", "Cyan", "White")
 OLED_SURFACES = (
     "editor.background", "sideBar.background", "activityBar.background",
@@ -126,6 +126,10 @@ def validate_contrast(key, theme, palette):
     need("editor.foreground", colors["editor.foreground"], bg, 7.0 if hc else 4.5)
     need("statusBar text", colors["statusBar.foreground"], colors["statusBar.background"], 4.5)
     need("cursor", colors["editorCursor.foreground"], bg, 7.0 if hc else 3.0)
+    for prefix in ("button.", "extensionButton.prominent"):
+        text = colors[prefix + ("foreground" if prefix == "button." else "Foreground")]
+        for surface in ("background", "hoverBackground") if prefix == "button." else ("Background", "HoverBackground"):
+            need(f"{prefix}{surface} text", text, colors[prefix + surface], 7.0 if hc else 4.5)
     for rule in theme.get("tokenColors", []):
         fg = rule.get("settings", {}).get("foreground")
         if not fg:
@@ -153,8 +157,8 @@ def validate_source(pkg):
             f"package.json theme paths differ from generated palettes: missing={sorted(expected - set(paths))}, extra={sorted(set(paths) - expected)}")
     require({f"themes/{p.name}" for p in (ROOT / "themes").glob("*.json")} == expected,
             "generated VS Code theme files differ from package.json")
-    require(sum(bool(p.get("oled")) for p in palettes.values()) == 5,
-            "the current theme family must contain five OLED variants")
+    require(sum(bool(p.get("oled")) for p in palettes.values()) == 6,
+            "the current theme family must contain six OLED variants")
 
     for entry in registrations:
         path = entry["path"].removeprefix("./")

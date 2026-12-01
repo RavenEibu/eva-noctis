@@ -69,6 +69,15 @@ class PackageValidationTests(unittest.TestCase):
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("needs 4", result.stderr)
 
+    def test_low_contrast_button_text_fails(self):
+        path = self.root / "themes/eva-01.json"
+        theme = json.loads(path.read_text())
+        theme["colors"]["button.hoverBackground"] = theme["colors"]["button.foreground"]
+        path.write_text(json.dumps(theme))
+        result = self.package()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("button.hoverBackground text", result.stderr)
+
     def test_missing_alacritty_or_wezterm_theme_fails(self):
         for terminal in ("alacritty", "wezterm"):
             (self.root / f"terminals/{terminal}/themes/Noctis-EVA-01.toml").unlink()
