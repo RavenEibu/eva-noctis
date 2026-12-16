@@ -1,3 +1,14 @@
+<p align="center">
+  <img src=".github/banner.svg" width="100%" alt="EVA Noctis: 28 Evangelion-inspired color themes including 5 pure-black OLED variants">
+</p>
+
+<p align="center">
+  <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/PIX--01-Visuals_%26_Themes-FF6B9A?style=flat-square&labelColor=0D1117" alt="PIX-01"></a>
+  <img src="https://img.shields.io/badge/platform-VS_Code_%2B_Terminals-2A313C?style=flat-square&labelColor=0D1117" alt="Platform">
+  <img src="https://img.shields.io/badge/stack-28_Themes_%C2%B7_5_OLED-2A313C?style=flat-square&labelColor=0D1117" alt="Stack">
+  <img src="https://img.shields.io/github/license/RavenEibu/eva-noctis?style=flat-square&labelColor=0D1117&color=2A313C" alt="License">
+</p>
+
 # EVA Noctis
 
 Twenty-eight vivid color themes inspired by the Evangelion units of the *Rebuild* films, the MAGI supercomputer interface, NERV, SEELE, the A.T. Field, Instrumentality, Terminal Dogma, the Angels and light counterparts of the main units, built on top of the excellent [Noctis](https://github.com/liviuschera/noctis) theme family by Liviu Schera.
@@ -275,3 +286,7 @@ Colors are a matter of taste, and the palettes are a loose interpretation of eac
 ## Disclaimer
 
 This is an unofficial fan project. It is not affiliated with, endorsed by, or sponsored by Khara, Studio Ghibli, or the rights holders of *Neon Genesis Evangelion* or *Rebuild of Evangelion*. Unit names are used only to describe the color inspiration.
+
+---
+
+Part of **[The Bench by @RavenEibu](https://raveneibu.github.io/)** · Support open-source work via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (AR).
