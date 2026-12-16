@@ -1,5 +1,11 @@
 <p align="center">
-  <img src=".github/banner.svg" width="100%" alt="EVA Noctis: 28 Evangelion-inspired color themes including 5 pure-black OLED variants">
+  <a href="https://raveneibu.github.io/#project-eva-noctis">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png">
+      <source media="(prefers-color-scheme: light)" srcset=".github/banner-light.png">
+      <img src=".github/banner-dark.png" width="100%" alt="EVA Noctis: 28 Evangelion-inspired color themes including 5 pure-black OLED variants">
+    </picture>
+  </a>
 </p>
 
 <p align="center">
@@ -289,4 +295,4 @@ This is an unofficial fan project. It is not affiliated with, endorsed by, or sp
 
 ---
 
-Part of **[The Bench by @RavenEibu](https://raveneibu.github.io/)** · Support open-source work via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (AR).
+Built by **Agustín Arce Martínez** (`@RavenEibu`) · **[Portfolio & CV](https://raveneibu.github.io/)** · Support via **[Ko-fi](https://ko-fi.com/raveneibu)** (USD) or **[Cafecito](https://cafecito.app/raveneibu)** (ARS).
