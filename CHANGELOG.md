@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- Colors that Noctis writes as 3-digit hex (`#099`, `#0bb`, `#0cc`) are now converted to each theme's palette too; before, buttons, extension buttons and the settings editor's dropdowns, checkboxes and inputs kept Noctis's teal in every theme. Button text now meets 4.5:1 (7:1 in high contrast) on its background and hover: the background is darkened when needed and a hover that would be too light becomes a darker step. Packaging checks it, and a test fails if a theme still has a 3- or 4-digit color.
+
 ## 0.9.1
 - Color vision deficiency guide: every theme is rated ✅ recommended / ⚠️ use with care / ❌ not recommended for protanopia, deuteranopia and tritanopia (simulated colors, closest terminal-text pair, red vs green and closest syntax pair). The table is in the README and the numbers, thresholds and colliding colors in `docs/color-vision.md`; both are regenerated from the palettes (`python3 scripts/accessibility.py --write`) and a test fails if they are stale. No colors changed.
 

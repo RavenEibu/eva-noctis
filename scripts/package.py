@@ -126,6 +126,10 @@ def validate_contrast(key, theme, palette):
     need("editor.foreground", colors["editor.foreground"], bg, 7.0 if hc else 4.5)
     need("statusBar text", colors["statusBar.foreground"], colors["statusBar.background"], 4.5)
     need("cursor", colors["editorCursor.foreground"], bg, 7.0 if hc else 3.0)
+    for prefix in ("button.", "extensionButton.prominent"):
+        text = colors[prefix + ("foreground" if prefix == "button." else "Foreground")]
+        for surface in ("background", "hoverBackground") if prefix == "button." else ("Background", "HoverBackground"):
+            need(f"{prefix}{surface} text", text, colors[prefix + surface], 7.0 if hc else 4.5)
     for rule in theme.get("tokenColors", []):
         fg = rule.get("settings", {}).get("foreground")
         if not fg:
