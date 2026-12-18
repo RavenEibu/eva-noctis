@@ -38,7 +38,7 @@ def iterm2(label, slug, p, d, h):
 def foot(label, slug, p, d, h):
     section = "colors-light" if p["type"] == "light" else "colors-dark"
     x = lambda c: c[1:]
-    o = [f"# {label}", f"# {HEADER}", "# Needs foot 1.24+ (colors-dark / colors-light sections)", "", f"[{section}]",
+    o = [f"# {label}", f"# {HEADER}", "# Needs foot 1.26+ (colors-dark / colors-light sections)", "", f"[{section}]",
          f"foreground={x(p['text'])}", f"background={x(p['bg'])}", f"selection-foreground={x(p['text'])}",
          f"selection-background={x(d['sel'])}", f"cursor={x(p['bg'])} {x(d['cursor'])}", f"urls={x(d['ansi'][6])}"]
     o += [f"regular{i}={x(c)}" for i, c in enumerate(d["ansi"][:8])] + [f"bright{i}={x(c)}" for i, c in enumerate(d["ansi"][8:])]

@@ -168,7 +168,7 @@ support = "#3ad1b8"
 misc = "#6f8cff"
 invalid = "#e0143a"
 
-# EVA-00: celeste + naranja (claro)
+# EVA-00: el azul de la armadura reconstruida, celeste + azul marino y blanco (claro). El naranja del prototipo esta en eva-00-prototype.
 [eva-00]
 name = "Noctis (EVA-00)"
 type = "light"
@@ -177,7 +177,7 @@ bg = "#eaf6ff"
 side = "#d8ecfb"
 text = "#0d2a4a"
 accent = "#0a84e6"
-accent2 = "#ff6a00"
+accent2 = "#0b3d91"
 status = "#0a84e6"
 status_fg = "#ffffff"
 select = "#9fd3ff88"
@@ -766,7 +766,7 @@ tint = "#150409"
 [eva-02-oled.tokens]
 text = "#f5e0dc"
 
-# EVA-00 OLED: el celeste y el naranja del EVA-00, pero sobre negro
+# EVA-00 OLED: el celeste y el blanco del EVA-00 azul, pero sobre negro
 [eva-00-oled]
 name = "Noctis (EVA-00 OLED)"
 type = "dark"
@@ -775,7 +775,7 @@ bg = "#000000"
 side = "#000000"
 text = "#d8ecfb"
 accent = "#1fb6ff"
-accent2 = "#ff8a1f"
+accent2 = "#eaf6ff"
 status = "#0a5f9e"
 status_fg = "#ffffff"
 select = "#1fb6ff55"
@@ -837,3 +837,31 @@ function = "#8fc0ff"
 support = "#7fd8e0"
 misc = "#a8b8ff"
 invalid = "#ff1f3d"
+
+# EVA-00 Prototype: la armadura original del EVA-00, amarillo anaranjado con detalles blancos (claro).
+# Misma sintaxis que el EVA-00 azul; mas amarillo que A.T. Field para no confundirse con su crema y naranja.
+[eva-00-prototype]
+extends = "eva-00"
+name = "Noctis (EVA-00 Prototype)"
+slug = "Noctis-EVA-00-Prototype"
+bg = "#fffae8"
+side = "#fbefc4"
+text = "#33270a"
+accent = "#e89a00"
+accent2 = "#d4570a"
+status = "#b87200"
+status_fg = "#ffffff"
+select = "#ffd56688"
+
+# EVA-00 Prototype OLED: el amarillo del prototipo sobre negro; mas amarillo y con texto mas claro que MAGI OLED (ambar).
+[eva-00-prototype-oled]
+extends = "eva-00-oled"
+name = "Noctis (EVA-00 Prototype OLED)"
+slug = "Noctis-EVA-00-Prototype-OLED"
+text = "#f5ecd6"
+accent = "#ffd21f"
+accent2 = "#ff7a00"
+status = "#a86b00"
+status_fg = "#ffffff"
+select = "#ffd21f44"
+tint = "#1a1406"

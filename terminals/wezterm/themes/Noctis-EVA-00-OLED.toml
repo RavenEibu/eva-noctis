@@ -4,9 +4,9 @@
 [colors]
 foreground = "#d8ecfb"
 background = "#000000"
-cursor_bg = "#ff8a1f"
+cursor_bg = "#eaf6ff"
 cursor_fg = "#000000"
-cursor_border = "#ff8a1f"
+cursor_border = "#eaf6ff"
 selection_fg = "#d8ecfb"
 selection_bg = "#0a3d55"
 ansi = ["#162e47", "#ff4d5e", "#3df0a8", "#ffb02e", "#3d9bff", "#c58cff", "#1fd6ff", "#d4e6f5"]
