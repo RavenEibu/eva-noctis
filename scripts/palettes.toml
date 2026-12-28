@@ -1,9 +1,10 @@
-# EVA Noctis palettes. scripts/build.py turns each one into the VS Code theme and scripts/terminals.py into every terminal theme.
+# EVA Noctis palettes. scripts/build.py turns each one into the VS Code theme, scripts/terminals.py into every terminal theme,
+# scripts/t3code.py into T3 Code themes, and scripts/palettes_preview.py into lightweight PNG swatches + docs/palettes.html.
 # A palette with `extends` copies its parent and overrides only the keys written here (tokens are merged one by one).
 #
-# text colors are adjusted automatically to the contrast targets, so these are the intended colors, not the final ones.
+# Text colors are adjusted automatically to the contrast targets, so these are the intended colors, not the final ones.
 
-# EVA-01: violeta + verde neón + naranja
+# EVA-01 (Rebuild): violeta + verde neón + naranja
 [eva-01]
 name = "Noctis (EVA-01)"
 type = "dark"
@@ -36,7 +37,41 @@ support = "#2ff0d0"
 misc = "#7aa0ff"
 invalid = "#ff2d55"
 
-# EVA-02: rojo + naranja + amarillo de los ojos
+# EVA-01 TV (NGE 1995): violeta clásico más sobrio + verde esmeralda + ámbar dorado
+[eva-01-tv]
+name = "Noctis (EVA-01 TV)"
+type = "dark"
+base = "noctis"
+bg = "#151024"
+side = "#0d0a18"
+text = "#e3ddf0"
+accent = "#61c456"
+accent2 = "#ed9827"
+status = "#4b356e"
+status_fg = "#ffffff"
+select = "#71559166"
+slug = "Noctis-EVA-01-TV"
+ansi = [
+  "#262038", "#f62630", "#6cd960", "#ed9f32", "#8795f4", "#d388e2", "#4ec7c7", "#d4cde3",
+  "#61577a", "#ff99ad", "#a2e798", "#f7c268", "#7dbcf0", "#bd62e6", "#82e3e3", "#ffffff",
+]
+[eva-01-tv.tokens]
+comment = "#7d729c"
+text = "#e3ddf0"
+keyword = "#d475db"
+variable = "#ed9f32"
+annotation = "#e07c64"
+constant = "#f7cb5e"
+tag = "#f0485c"
+string = "#5cc952"
+interp = "#42a33a"
+number = "#9b82f0"
+function = "#3476f2"
+support = "#4ec7c7"
+misc = "#eb82b8"
+invalid = "#f0384e"
+
+# EVA-02: rojo + naranja + amarillo
 [eva-02]
 name = "Noctis (EVA-02)"
 type = "dark"
@@ -69,106 +104,174 @@ support = "#ffe100"
 misc = "#ff7a90"
 invalid = "#ff1f3d"
 
-# EVA-03: negro + hielo + rojo
+# EVA-02 Beast (Rebuild 2.0): carmesí + turquesa Fandom (#3bb3bb) + amarillo (#f4c843)
+[eva-02-beast]
+name = "Noctis (EVA-02 Beast)"
+type = "dark"
+base = "noctis"
+bg = "#18050a"
+side = "#100306"
+text = "#f7ebe8"
+accent = "#3bb3bb"
+accent2 = "#f4c843"
+status = "#9e1e2b"
+status_fg = "#ffffff"
+select = "#3bb3bb44"
+slug = "Noctis-EVA-02-Beast"
+ansi = [
+  "#2d1218", "#ff3d4f", "#5ce07a", "#f4c843", "#5498ff", "#e163d2", "#27b3c0", "#e6d2d6",
+  "#784e57", "#ff6e7b", "#8ef0a2", "#ffe07d", "#88bdff", "#f77cd0", "#78e6ed", "#ffffff",
+]
+[eva-02-beast.tokens]
+comment = "#966873"
+text = "#f7ebe8"
+keyword = "#ff4254"
+variable = "#f7be59"
+annotation = "#ff884d"
+constant = "#ffaa38"
+tag = "#c5295b"
+string = "#5ce07a"
+interp = "#3ab858"
+number = "#c782ff"
+function = "#40b0c6"
+support = "#7ce8f0"
+misc = "#f07cc8"
+invalid = "#ff243d"
+
+# EVA-03 (Rebuild Fandom): azul marino pizarra (#2b3c58) + blanco hielo (#dae3ed) + azul acero (#657fbf) + carmesí
 [eva-03]
 name = "Noctis (EVA-03)"
 type = "dark"
 base = "noctis"
-bg = "#07080b"
-side = "#030406"
-text = "#e6eefc"
-accent = "#ff2a2a"
-accent2 = "#28d4ff"
-status = "#c41414"
+bg = "#0a1220"
+side = "#050a14"
+text = "#dae3ed"
+accent = "#6ea0f5"
+accent2 = "#ff4554"
+status = "#2b3c58"
 status_fg = "#ffffff"
-select = "#28d4ff44"
+select = "#657fbf55"
 ansi = [
-  "#12151c", "#ff2a2a", "#4dffb0", "#ffa000", "#5aa8ff", "#c07dff", "#28d4ff", "#cdd8ee",
-  "#3d4760", "#ff6262", "#8affcc", "#ffc84d", "#8ac4ff", "#d9a5ff", "#7be8ff", "#ffffff",
+  "#1b2436", "#ff4757", "#70e0ac", "#f5be42", "#4d99de", "#de75e6", "#50eeef", "#cfd9e6",
+  "#586782", "#ff7582", "#86f2c6", "#ffd97d", "#6a9afb", "#f0a6f5", "#b2f6f8", "#ffffff",
 ]
 [eva-03.tokens]
-comment = "#5f6f8a"
-text = "#e6eefc"
-keyword = "#ff3a3a"
-variable = "#ffb84d"
-annotation = "#ff7a5c"
-constant = "#ffa000"
-tag = "#ff2a55"
-string = "#4dffb0"
-interp = "#2ed98a"
-number = "#8a7dff"
-function = "#28d4ff"
-support = "#7be8ff"
-misc = "#5aa8ff"
-invalid = "#ff2a2a"
+comment = "#6f809e"
+text = "#dae3ed"
+keyword = "#fd7080"
+variable = "#d3e2f7"
+annotation = "#d97b82"
+constant = "#ffd666"
+tag = "#e02e3e"
+string = "#45e0a8"
+interp = "#30b882"
+number = "#aa6fff"
+function = "#73a6ff"
+support = "#64def2"
+misc = "#f082c4"
+invalid = "#ff384a"
 
-# EVA-08: rosa fucsia + cian
+# EVA-05 Provisional (Rebuild 2.0): verde bosque oscuro + visor amarillo brillante + lanza cian
+[eva-05]
+name = "Noctis (EVA-05)"
+type = "dark"
+base = "noctis"
+bg = "#07140b"
+side = "#040d07"
+text = "#e2f2e6"
+accent = "#4fd165"
+accent2 = "#f2e63c"
+status = "#246e34"
+status_fg = "#ffffff"
+select = "#4fd16544"
+slug = "Noctis-EVA-05"
+ansi = [
+  "#15291c", "#ff3a30", "#4fd165", "#f2df44", "#4f91f9", "#e054e7", "#38d4f0", "#cde0d2",
+  "#4d6e57", "#ff92a5", "#8eea93", "#fff07a", "#4fd0fc", "#f0a6f5", "#6bf6f9", "#ffffff",
+]
+[eva-05.tokens]
+comment = "#658c71"
+text = "#e2f2e6"
+keyword = "#f8e94f"
+variable = "#ff9e4d"
+annotation = "#f07868"
+constant = "#ffbe4e"
+tag = "#ff4d52"
+string = "#4fd165"
+interp = "#30b048"
+number = "#c78aff"
+function = "#38d4f0"
+support = "#7ce8ff"
+misc = "#f082c8"
+invalid = "#ff3842"
+
+# EVA-08 (Rebuild): rosa sakura + blanco + naranja cálido + 8 ojos verde neón
 [eva-08]
 name = "Noctis (EVA-08)"
 type = "dark"
 base = "noctis"
 bg = "#16051a"
 side = "#0f0312"
-text = "#ffe6f8"
-accent = "#ff2fa0"
-accent2 = "#21e6ff"
-status = "#d4157f"
+text = "#ffe8f8"
+accent = "#ff3ca8"
+accent2 = "#36e88c"
+status = "#cc147a"
 status_fg = "#ffffff"
-select = "#ff2fa055"
+select = "#ff3ca855"
 ansi = [
-  "#2a0d2c", "#ff3d6e", "#4dffc0", "#ffb400", "#6aa8ff", "#ff2fa0", "#21e6ff", "#f0d0ea",
-  "#663a66", "#ff6f96", "#8affd8", "#ffd24d", "#95c0ff", "#ff70c4", "#7af0ff", "#ffffff",
+  "#2a0d2c", "#ff3d5c", "#36e88c", "#ffb833", "#5c9eff", "#ff4db8", "#42d9eb", "#f0d4eb",
+  "#6e4070", "#ff7088", "#61f391", "#ffd670", "#8ec0ff", "#ff85cf", "#82ecfa", "#ffffff",
 ]
 [eva-08.tokens]
-comment = "#9a5c98"
-text = "#ffe6f8"
-keyword = "#ff2fa0"
-variable = "#ffa64d"
-annotation = "#ff7a9a"
-constant = "#ffb400"
-tag = "#ff3d6e"
-string = "#4dffc0"
-interp = "#2ed99a"
-number = "#b26bff"
-function = "#21e6ff"
-support = "#7af0ff"
-misc = "#6aa8ff"
-invalid = "#ff2d6a"
+comment = "#9e629c"
+text = "#ffe8f8"
+keyword = "#ff3ca8"
+variable = "#ffab40"
+annotation = "#ff7d8e"
+constant = "#ffd452"
+tag = "#ff385c"
+string = "#36e88c"
+interp = "#24bf70"
+number = "#b87aff"
+function = "#4cbdfa"
+support = "#4ee0f0"
+misc = "#ff80d5"
+invalid = "#ff2952"
 
-# EVA-13: version mas oscura de EVA-01 (violeta casi negro, verde toxico apagado, naranja sangre)
+# EVA-13 (Rebuild): púrpura profundo + amarillo pálido (#f5df66) + círculos carmesí (sin verde dominante de la 01)
 [eva-13]
 name = "Noctis (EVA-13)"
 type = "dark"
 base = "noctis"
-bg = "#060310"
-side = "#030108"
-text = "#ddd3f0"
-accent = "#7a3cff"
-accent2 = "#2bd14a"
-status = "#4a1fa8"
+bg = "#090317"
+side = "#04010c"
+text = "#e4dcf5"
+accent = "#a36bff"
+accent2 = "#fae466"
+status = "#4f1fa8"
 status_fg = "#ffffff"
-select = "#6a2cd655"
+select = "#8b5cf655"
 ansi = [
-  "#150b26", "#e0143a", "#2fd45a", "#ff5a1f", "#6a2cd6", "#d13fc0", "#3ad1b8", "#c9bde6",
-  "#3d2c66", "#ff4d6a", "#6ae88a", "#ff8a4d", "#9a7cf0", "#e36fd6", "#7be8d4", "#ffffff",
+  "#1c1233", "#ff3b52", "#59e7a1", "#f5df66", "#3278ff", "#ee42ce", "#50cced", "#d4c8ed",
+  "#5b4c80", "#ff6e7f", "#8bedc1", "#fff099", "#66ccfe", "#f59ef5", "#5aece8", "#ffffff",
 ]
 [eva-13.tokens]
-comment = "#6a5a92"
-text = "#ddd3f0"
-keyword = "#d13fc0"
-variable = "#ff7a3d"
-annotation = "#e8683a"
-constant = "#ff5a1f"
-tag = "#e0143a"
-string = "#2fd45a"
-interp = "#22a845"
-number = "#8a55ff"
-function = "#a985ff"
-support = "#3ad1b8"
-misc = "#6f8cff"
-invalid = "#e0143a"
+comment = "#7b6ba3"
+text = "#e4dcf5"
+keyword = "#ff4560"
+variable = "#fae466"
+annotation = "#e88a68"
+constant = "#ffa63b"
+tag = "#e02848"
+string = "#52e096"
+interp = "#30b572"
+number = "#f078d8"
+function = "#bd7ffb"
+support = "#62e0eb"
+misc = "#509eff"
+invalid = "#ff2e47"
 
-# EVA-00: el azul de la armadura reconstruida, celeste + azul marino y blanco (claro). El naranja del prototipo esta en eva-00-prototype.
+# EVA-00 (TV 1995 post-Ramiel): celeste, azul marino y blanco (claro)
 [eva-00]
 name = "Noctis (EVA-00)"
 type = "light"
@@ -201,40 +304,142 @@ support = "#0aa0c0"
 misc = "#2f6fe0"
 invalid = "#d42a1f"
 
-# Mark.06: blanco plata + rojo anaranjado (claro)
+# EVA-00 Prototype (Rebuild 1.0/2.0 Fandom): amarillo ocre (#e29021) + blanco neutro (#eae7e4) + domo verde-petróleo (#427d74) + malva (#774858)
+[eva-00-prototype]
+name = "Noctis (EVA-00 Prototype)"
+type = "light"
+base = "lux"
+bg = "#f3f2ee"
+side = "#e6e3da"
+text = "#262016"
+accent = "#c77708"
+accent2 = "#2c7a70"
+status = "#e29021"
+status_fg = "#1c1406"
+select = "#f0c86977"
+slug = "Noctis-EVA-00-Prototype"
+ansi = [
+  "#2d2822", "#b81d2c", "#187e6d", "#b56a00", "#2252a8", "#8f2e78", "#0ca0af", "#d6d2c8",
+  "#686058", "#d43132", "#168677", "#d68000", "#3a6fd1", "#b04896", "#169bb8", "#ffffff",
+]
+[eva-00-prototype.tokens]
+comment = "#6d6862"
+text = "#262016"
+keyword = "#b81d2c"
+variable = "#9f4200"
+annotation = "#8a445c"
+constant = "#554103"
+tag = "#e0342f"
+string = "#197a6b"
+interp = "#136155"
+number = "#4922b5"
+function = "#2252a8"
+support = "#0b7596"
+misc = "#8f2e78"
+invalid = "#b81d2c"
+
+# Mark.06 (Rebuild Fandom): azul marino (#174a76) + naranja quemado (#d46409) + visor rojo (#9c1f17) (claro)
 [eva-mark06]
 name = "Noctis (EVA Mark.06)"
 type = "light"
 base = "lux"
-bg = "#f4f5f9"
-side = "#e6e8f0"
-text = "#1a1d2e"
-accent = "#6a3df0"
-accent2 = "#ff3d00"
-status = "#1a1d2e"
+bg = "#eef4f9"
+side = "#dce6f0"
+text = "#132233"
+accent = "#174a76"
+accent2 = "#d46409"
+status = "#174a76"
 status_fg = "#ffffff"
-select = "#c9c2ff88"
+select = "#89b2d977"
 ansi = [
-  "#2a2d40", "#d4143a", "#12a15c", "#ff6a00", "#3a5bd9", "#a03df0", "#0a9ab8", "#d0d3e0",
-  "#6b7090", "#f0455f", "#35c47c", "#ff8a1a", "#5f80f0", "#bc70ff", "#2fbcd6", "#ffffff",
+  "#1e2d3d", "#a31812", "#16704a", "#b55200", "#175294", "#6e2f73", "#03848e", "#c5d2de",
+  "#586c80", "#d93b3b", "#227565", "#d96c0a", "#2b6eb8", "#97398b", "#14b3d8", "#ffffff",
 ]
 [eva-mark06.tokens]
-comment = "#8a8fa8"
-text = "#1a1d2e"
-keyword = "#ff3d00"
-variable = "#c76a00"
-annotation = "#b8501f"
-constant = "#b08000"
-tag = "#d4143a"
-string = "#12a15c"
-interp = "#0b7d46"
-number = "#6a3df0"
-function = "#3a5bd9"
-support = "#0a9ab8"
-misc = "#5a4fe0"
-invalid = "#d4143a"
+comment = "#5d7286"
+text = "#132233"
+keyword = "#d35603"
+variable = "#794600"
+annotation = "#7a364e"
+constant = "#8d8200"
+tag = "#b51c20"
+string = "#157a50"
+interp = "#0f6343"
+number = "#6d329e"
+function = "#13497a"
+support = "#0b7a8a"
+misc = "#7a2e52"
+invalid = "#b51c20"
 
-# MAGI: monitores de los superordenadores (negro calido, ambar, rojo de alerta, verde/cian de aprobacion)
+# Mark.06 Dark (Rebuild Fandom): azul marino nocturno (#174a76) + naranja quemado (#d46409) + vino oscuro + visor rojo
+[eva-mark06-dark]
+name = "Noctis (EVA Mark.06 Dark)"
+type = "dark"
+base = "noctis"
+bg = "#051324"
+side = "#020a14"
+text = "#dce7f2"
+accent = "#f57c14"
+accent2 = "#ffd452"
+status = "#174a76"
+status_fg = "#ffffff"
+select = "#174a7688"
+slug = "Noctis-EVA-Mark06-Dark"
+ansi = [
+  "#162638", "#ff4747", "#40cb8a", "#f5a623", "#4594e6", "#de72c8", "#68e4e1", "#c8d6e5",
+  "#506780", "#ff5450", "#6eeaa0", "#ffc866", "#7abaff", "#f0a0df", "#78f5f1", "#ffffff",
+]
+[eva-mark06-dark.tokens]
+comment = "#6a839e"
+text = "#dce7f2"
+keyword = "#ff8826"
+variable = "#ffd966"
+annotation = "#e86f82"
+constant = "#ffae42"
+tag = "#ff4242"
+string = "#45d996"
+interp = "#2db37c"
+number = "#d678f0"
+function = "#4da3ff"
+support = "#4fd8e8"
+misc = "#ff78b8"
+invalid = "#ff3030"
+
+# Mass Production (The End of Evangelion): blanco marfil + negro carbón + labios carmesí (claro)
+[mass-production]
+name = "Noctis (Mass Production)"
+type = "light"
+base = "lux"
+bg = "#f8f7f3"
+side = "#eceae3"
+text = "#17171c"
+accent = "#b81428"
+accent2 = "#2b2b33"
+status = "#1e1e24"
+status_fg = "#ffffff"
+select = "#c9c6be88"
+slug = "Noctis-Mass-Production"
+ansi = [
+  "#1f1f24", "#970c18", "#0a614d", "#9c5c00", "#2458b8", "#842a93", "#0a7a8a", "#d2d0c8",
+  "#5e5e66", "#db3046", "#2ab489", "#bf740a", "#2d54c6", "#ad4bc2", "#197d99", "#ffffff",
+]
+[mass-production.tokens]
+comment = "#6b6b73"
+text = "#17171c"
+keyword = "#b81428"
+variable = "#8f4f00"
+annotation = "#9e3852"
+constant = "#523302"
+tag = "#a81c4a"
+string = "#187d56"
+interp = "#116343"
+number = "#6136a8"
+function = "#2b49bc"
+support = "#05648f"
+misc = "#8f2ea3"
+invalid = "#b81428"
+
+# MAGI: monitores de los superordenadores (negro cálido, ámbar, rojo de alerta, verde/cian de aprobación)
 [magi]
 name = "Noctis (MAGI)"
 type = "dark"
@@ -300,7 +505,7 @@ support = "#66d9e8"
 misc = "#a0a8ff"
 invalid = "#ff1f2d"
 
-# SEELE: vacio azul-negro, indigo frio y rojo de los monolitos
+# SEELE: vacío azul-negro, índigo frío y rojo de los monolitos
 [seele]
 name = "Noctis (SEELE)"
 type = "dark"
@@ -333,7 +538,7 @@ support = "#7ad7ff"
 misc = "#a58bff"
 invalid = "#ff2a4d"
 
-# A.T. Field: crema calido con naranja hexagonal (claro)
+# A.T. Field: crema cálido con naranja hexagonal (claro)
 [at-field]
 name = "Noctis (A.T. Field)"
 type = "light"
@@ -435,75 +640,75 @@ support = "#7be0d8"
 misc = "#5ab0e0"
 invalid = "#e04545"
 
-# Ramiel: azul electrico cristalino con nucleo rojo (oscuro)
+# Ramiel (5.º Ángel): azul eléctrico cristalino con núcleo rojo (oscuro)
 [ramiel]
 name = "Noctis (Ramiel)"
 type = "dark"
 base = "noctis"
-bg = "#020a1f"
-side = "#01040c"
-text = "#cfe0ff"
-accent = "#1e6bff"
-accent2 = "#3ad9ff"
+bg = "#030b21"
+side = "#010512"
+text = "#d6e4ff"
+accent = "#2e7dff"
+accent2 = "#3de0ff"
 status = "#1550d8"
 status_fg = "#ffffff"
 select = "#1e6bff55"
 slug = "Noctis-Ramiel"
 ansi = [
-  "#0e1a3a", "#ff3b5c", "#3af0d0", "#ffc04d", "#4d8bff", "#a08cff", "#52e0ff", "#cfe0ff",
-  "#3a4f80", "#ff6a80", "#7af5e0", "#ffd985", "#7fb0ff", "#c2b0ff", "#8aeaff", "#ffffff",
+  "#101e42", "#ff4560", "#3bdda8", "#ffc44d", "#025bec", "#de78ff", "#4ee2ff", "#cfe0ff",
+  "#485f94", "#ff758a", "#8dfacc", "#ffdb85", "#5e98ff", "#eda8ff", "#57fcfc", "#ffffff",
 ]
 [ramiel.tokens]
-comment = "#5a78b0"
-text = "#cfe0ff"
-keyword = "#ff3b5c"
-variable = "#8fd0ff"
-annotation = "#ff8a70"
-constant = "#ffc04d"
-tag = "#ff2a4d"
-string = "#3af0d0"
-interp = "#26c4aa"
-number = "#a08cff"
-function = "#4d9bff"
-support = "#52e0ff"
-misc = "#7aa8ff"
+comment = "#6582ba"
+text = "#d6e4ff"
+keyword = "#ff4560"
+variable = "#ffc44d"
+annotation = "#ff8c70"
+constant = "#ffe68c"
+tag = "#e02644"
+string = "#45e6b8"
+interp = "#2bbf96"
+number = "#c77eff"
+function = "#74b0fb"
+support = "#52e2ff"
+misc = "#f082c8"
 invalid = "#ff2a4d"
 
-# Sachiel: pizarra azulada, hueso y nucleo rojo (oscuro)
+# Sachiel (3.er Ángel): carbón oscuro, máscara hueso y núcleo rojo (oscuro)
 [sachiel]
 name = "Noctis (Sachiel)"
 type = "dark"
 base = "noctis"
-bg = "#0e1218"
-side = "#080b10"
-text = "#e6dcc8"
-accent = "#5b7fa8"
-accent2 = "#ff3030"
-status = "#3d5a80"
+bg = "#11120e"
+side = "#0a0b08"
+text = "#efe6d2"
+accent = "#dfd2b4"
+accent2 = "#ff3b3b"
+status = "#4f483a"
 status_fg = "#ffffff"
-select = "#5b7fa855"
+select = "#dfd2b444"
 slug = "Noctis-Sachiel"
 ansi = [
-  "#1c222c", "#ff3030", "#7fd6a8", "#f0a050", "#6f9bd0", "#b59cff", "#6fd0e0", "#e6dcc8",
-  "#4a5568", "#ff6a6a", "#a5e8c4", "#ffc880", "#9dbde8", "#cdb8ff", "#9ae2ee", "#ffffff",
+  "#1d2621", "#ff4242", "#6cd98c", "#edb44a", "#549ddb", "#e47cea", "#36b598", "#dfd5c0",
+  "#58695e", "#ff7575", "#b8efc8", "#ffd278", "#6aa7f5", "#e8a8f5", "#8ce8df", "#ffffff",
 ]
 [sachiel.tokens]
-comment = "#7d8797"
-text = "#e6dcc8"
-keyword = "#ff4d4d"
-variable = "#e6c88a"
-annotation = "#e08a5c"
-constant = "#f0a050"
-tag = "#ff3030"
-string = "#7fd6a8"
-interp = "#55b585"
-number = "#b59cff"
-function = "#7fb0e0"
-support = "#6fd0e0"
-misc = "#8fa8ff"
+comment = "#8a8474"
+text = "#efe6d2"
+keyword = "#ff4a40"
+variable = "#eadd6d"
+annotation = "#e08e59"
+constant = "#f5b842"
+tag = "#e64a65"
+string = "#73db8a"
+interp = "#4cb368"
+number = "#cc8cff"
+function = "#7db4eb"
+support = "#5cd9c5"
+misc = "#e882b8"
 invalid = "#ff3030"
 
-# EVA-01 Berserk: violeta casi negro, sangre roja y amarillo acido de los ojos (oscuro)
+# EVA-01 Berserk (TV/EoE): violeta casi negro, sangre roja y amarillo ácido de los ojos (oscuro)
 [eva-01-berserk]
 name = "Noctis (EVA-01 Berserk)"
 type = "dark"
@@ -537,7 +742,7 @@ support = "#40d8c0"
 misc = "#7a8cff"
 invalid = "#ff1f3d"
 
-# ---------- Light pairs of the Evas and new light themes ----------
+# ---------- Light pairs of the Evas and Angels ----------
 [eva-01-light]
 name = "Noctis (EVA-01 Light)"
 type = "light"
@@ -610,32 +815,32 @@ type = "light"
 base = "lux"
 bg = "#fff0f8"
 side = "#fbdcee"
-text = "#3a0a2a"
-accent = "#d4157f"
-accent2 = "#0aa6c0"
-status = "#b30f6a"
+text = "#380a28"
+accent = "#cc147a"
+accent2 = "#148554"
+status = "#ad0e66"
 status_fg = "#ffffff"
 select = "#ffa0d477"
 slug = "Noctis-EVA-08-Light"
 ansi = [
-  "#3a1a30", "#d4142a", "#0f8a5f", "#b86a00", "#4a5fd0", "#d4157f", "#0a7f9a", "#f0d0e6",
-  "#7a4a68", "#f0455f", "#2fae80", "#e08a1a", "#7080f0", "#f055a8", "#2fb0c8", "#ffffff",
+  "#3a1a30", "#c41838", "#0fa773", "#a85c00", "#295cc4", "#b81c85", "#0a7c94", "#f0d0e6",
+  "#7a4a68", "#f2274c", "#24a66e", "#cc760a", "#477ae0", "#d942a6", "#107e98", "#ffffff",
 ]
 [eva-08-light.tokens]
-comment = "#a8709a"
-text = "#3a0a2a"
-keyword = "#d4157f"
-variable = "#b86a00"
-annotation = "#b04a70"
-constant = "#a86a00"
-tag = "#d42a5a"
-string = "#0f8a5f"
-interp = "#0a7a52"
-number = "#7a3fd0"
-function = "#0a7f9a"
-support = "#0898a8"
-misc = "#4a5fd0"
-invalid = "#d4142a"
+comment = "#9c628e"
+text = "#380a28"
+keyword = "#cc147a"
+variable = "#a35600"
+annotation = "#a83d62"
+constant = "#5a3602"
+tag = "#c41838"
+string = "#148554"
+interp = "#0d6942"
+number = "#6838c4"
+function = "#2a6bd2"
+support = "#0a7c94"
+misc = "#b81c85"
+invalid = "#c41838"
 
 [geofront]
 name = "Noctis (Geofront)"
@@ -670,66 +875,108 @@ support = "#0a8f9a"
 misc = "#3a6fd0"
 invalid = "#c81e3a"
 
+# Tabris (17.º Ángel / Kaworu): lavanda plateado con ojos rojos carmesí (claro)
 [tabris]
 name = "Noctis (Tabris)"
 type = "light"
 base = "lux"
 bg = "#f3f2f8"
-side = "#e6e4f0"
-text = "#26243a"
-accent = "#6a5fb0"
-accent2 = "#6a5fb0"
-status = "#5a5098"
+side = "#e5e3f0"
+text = "#232036"
+accent = "#6658b8"
+accent2 = "#c42b3c"
+status = "#564a9e"
 status_fg = "#ffffff"
-select = "#cbc5f088"
+select = "#c7bff088"
 slug = "Noctis-Tabris"
 ansi = [
-  "#2a2840", "#b8323a", "#2a8a78", "#a0742a", "#4a6fc0", "#8a4fc0", "#2a8aa0", "#dcdae8",
-  "#6a6888", "#d8555a", "#4aad98", "#c8963a", "#6a90e0", "#a870d8", "#4aaac0", "#ffffff",
+  "#2a2740", "#c42235", "#07655d", "#a85f00", "#223f9e", "#8635bb", "#0a7c96", "#d6d4e6",
+  "#646182", "#e04558", "#2f9f75", "#c97a0a", "#4577db", "#b535c9", "#107e9b", "#ffffff",
 ]
 [tabris.tokens]
-comment = "#8a88a8"
-text = "#26243a"
-keyword = "#8a4fc0"
-variable = "#a06a3a"
-annotation = "#a05a6a"
-constant = "#a0742a"
-tag = "#b03a6a"
-string = "#2a8a78"
-interp = "#227a68"
-number = "#5a5fd0"
-function = "#4a6fc0"
-support = "#2a8aa0"
-misc = "#6a5fd0"
-invalid = "#b8323a"
+comment = "#6f6c8c"
+text = "#232036"
+keyword = "#c42235"
+variable = "#823307"
+annotation = "#a84464"
+constant = "#735900"
+tag = "#a81b52"
+string = "#0ea680"
+interp = "#0e6652"
+number = "#6138c9"
+function = "#2658bd"
+support = "#0a7c96"
+misc = "#942eb8"
+invalid = "#c42235"
 
 # ---------- High contrast variants (uiTheme hc-black / hc-light): pure background, text at 7:1 ----------
-# Variantes de alto contraste (uiTheme hc-black / hc-light): fondo puro, texto con contraste >= 7:1 y bordes marcados
 [nerv-hc]
-extends = "nerv"
 name = "Noctis (NERV High Contrast)"
+type = "dark"
+base = "noctis"
 bg = "#000000"
 side = "#000000"
 text = "#ffffff"
+accent = "#e60012"
+accent2 = "#ffffff"
 status = "#b30010"
+status_fg = "#ffffff"
 select = "#e6001299"
 hc = true
+ansi = [
+  "#1a1a20", "#d8080a", "#62eda3", "#ffa726", "#5e9bff", "#d16bd0", "#4fd1d9", "#e0e0e6",
+  "#4a4a55", "#ff4d5a", "#abf6c8", "#ffd166", "#8cb8ff", "#df87e9", "#86e6ec", "#ffffff",
+]
 [nerv-hc.tokens]
+comment = "#82828e"
 text = "#ffffff"
+keyword = "#ff0809"
+variable = "#f0b060"
+annotation = "#ff7a5c"
+constant = "#ffa726"
+tag = "#c60a3c"
+string = "#52e08a"
+interp = "#34b86a"
+number = "#ffe27a"
+function = "#6cc0fb"
+support = "#66d9e8"
+misc = "#a0a8ff"
+invalid = "#ff1f2d"
 
 [eva-mark06-hc]
-extends = "eva-mark06"
 name = "Noctis (EVA Mark.06 High Contrast)"
+type = "light"
+base = "lux"
 bg = "#ffffff"
 side = "#ffffff"
 text = "#000000"
-status = "#000000"
-select = "#6a3df088"
+accent = "#174a76"
+accent2 = "#d46409"
+status = "#0d3252"
+status_fg = "#ffffff"
+select = "#174a7655"
 hc = true
+ansi = [
+  "#1e2d3d", "#90100f", "#061c12", "#b55200", "#1245aa", "#6e2f73", "#03848e", "#c5d2de",
+  "#586c80", "#9b1a2c", "#28d47a", "#d96c0a", "#2354c0", "#993983", "#1a87b7", "#ffffff",
+]
 [eva-mark06-hc.tokens]
+comment = "#5d7286"
 text = "#000000"
+keyword = "#d35603"
+variable = "#633500"
+annotation = "#7a364e"
+constant = "#6f7207"
+tag = "#b51c20"
+string = "#157a50"
+interp = "#0f6343"
+number = "#6d329e"
+function = "#13497a"
+support = "#0b7a8a"
+misc = "#7a2e52"
+invalid = "#b51c20"
 
-# ---------- OLED variants: real #000000 background (panels, tabs, terminal) with thin borders ----------
+# ---------- OLED variants: real #000000 background (panels, tabs, terminal) with tinted borders ----------
 [eva-01-oled]
 extends = "eva-01"
 name = "Noctis (EVA-01 OLED)"
@@ -766,7 +1013,7 @@ tint = "#150409"
 [eva-02-oled.tokens]
 text = "#f5e0dc"
 
-# EVA-00 OLED: el celeste y el blanco del EVA-00 azul, pero sobre negro
+# EVA-00 OLED (TV): el celeste, azul marino y blanco del EVA-00 sobre negro
 [eva-00-oled]
 name = "Noctis (EVA-00 OLED)"
 type = "dark"
@@ -802,7 +1049,57 @@ support = "#6fe0ff"
 misc = "#5ea8ff"
 invalid = "#ff3b4d"
 
-# Lilith OLED: blanco hueso y rojo sangre sobre negro
+# EVA-00 Prototype OLED (Rebuild Fandom): ocre dorado + blanco cálido + domo verde-petróleo sobre negro
+[eva-00-prototype-oled]
+name = "Noctis (EVA-00 Prototype OLED)"
+type = "dark"
+base = "noctis"
+bg = "#000000"
+side = "#000000"
+text = "#eae7e4"
+accent = "#f2a22e"
+accent2 = "#4ec9b6"
+status = "#9e5e08"
+status_fg = "#ffffff"
+select = "#e2902155"
+slug = "Noctis-EVA-00-Prototype-OLED"
+oled = true
+tint = "#141008"
+ansi = [
+  "#1f1a12", "#ff4757", "#48d6b8", "#f2b035", "#5a9cff", "#e678bd", "#6be6f0", "#dedad4",
+  "#686460", "#ff7a85", "#7ef0d6", "#ffd266", "#8ec0ff", "#f5a3d7", "#a2f5fc", "#ffffff",
+]
+[eva-00-prototype-oled.tokens]
+comment = "#8c8882"
+text = "#eae7e4"
+keyword = "#ff5c6c"
+variable = "#f2b035"
+annotation = "#e08870"
+constant = "#ffe07a"
+tag = "#e63547"
+string = "#48d6b8"
+interp = "#2fb398"
+number = "#c285ff"
+function = "#5c9eff"
+support = "#72e8f2"
+misc = "#eb82c5"
+invalid = "#ff384a"
+
+# EVA-08 OLED: rosa sakura + verde neón sobre negro puro
+[eva-08-oled]
+extends = "eva-08"
+name = "Noctis (EVA-08 OLED)"
+slug = "Noctis-EVA-08-OLED"
+oled = true
+
+# Ramiel OLED: octaedro cristalino azul eléctrico sobre negro puro
+[ramiel-oled]
+extends = "ramiel"
+name = "Noctis (Ramiel OLED)"
+slug = "Noctis-Ramiel-OLED"
+oled = true
+
+# Lilith OLED (2.º Ángel): blanco hueso, sangre roja y máscara violeta de SEELE sobre negro
 [lilith-oled]
 name = "Noctis (Lilith OLED)"
 type = "dark"
@@ -810,58 +1107,66 @@ base = "noctis"
 bg = "#000000"
 side = "#000000"
 text = "#eae4dc"
-accent = "#d4142a"
+accent = "#e02438"
 accent2 = "#f2ead8"
 status = "#8f0d1c"
 status_fg = "#ffffff"
 select = "#d4142a55"
 slug = "Noctis-Lilith-OLED"
 oled = true
-tint = "#0c0606"
+tint = "#0e0608"
 ansi = [
-  "#140c0c", "#ff2d3f", "#a8d8a0", "#e0a25a", "#6fa0e8", "#d89ad8", "#7fd8e0", "#e0d8cc",
-  "#4a3f3a", "#ff6470", "#c8f0c0", "#f5c688", "#9cc0ff", "#ecbcec", "#a8eef5", "#ffffff",
+  "#1f1416", "#ff3b4f", "#7fe6aa", "#f0b454", "#245ce9", "#d47ef0", "#5cd8e0", "#e0d8cc",
+  "#685c57", "#ff6e7c", "#99ebb8", "#ffd485", "#add9ff", "#e183ff", "#94edf5", "#ffffff",
 ]
 [lilith-oled.tokens]
-comment = "#7a6f66"
+comment = "#8c7f76"
 text = "#eae4dc"
-keyword = "#ff2d3f"
-variable = "#e8d8b8"
-annotation = "#c4573f"
-constant = "#e0a25a"
-tag = "#ff4d3a"
-string = "#a8d8a0"
-interp = "#8cc88a"
-number = "#e0b8ff"
-function = "#8fc0ff"
-support = "#7fd8e0"
-misc = "#a8b8ff"
-invalid = "#ff1f3d"
+keyword = "#ff023b"
+variable = "#f0c878"
+annotation = "#e07b5c"
+constant = "#f0a242"
+tag = "#eb4c52"
+string = "#78dba0"
+interp = "#52b87c"
+number = "#c18dfc"
+function = "#2960ff"
+support = "#64e0e8"
+misc = "#a565e8"
+invalid = "#ff243d"
 
-# EVA-00 Prototype: la armadura original del EVA-00, amarillo anaranjado con detalles blancos (claro).
-# Misma sintaxis que el EVA-00 azul; mas amarillo que A.T. Field para no confundirse con su crema y naranja.
-[eva-00-prototype]
-extends = "eva-00"
-name = "Noctis (EVA-00 Prototype)"
-slug = "Noctis-EVA-00-Prototype"
-bg = "#fffae8"
-side = "#fbefc4"
-text = "#33270a"
-accent = "#e89a00"
-accent2 = "#d4570a"
-status = "#b87200"
+# Leliel OLED (12.º Ángel / Mar de Dirac): escalera de 9 grises por luminosidad sobre #000000 (apto acromatopsia)
+[leliel-oled]
+name = "Noctis (Leliel OLED)"
+type = "dark"
+base = "noctis"
+bg = "#000000"
+side = "#000000"
+text = "#f5f5f5"
+accent = "#ffffff"
+accent2 = "#b8b8b8"
+status = "#262626"
 status_fg = "#ffffff"
-select = "#ffd56688"
-
-# EVA-00 Prototype OLED: el amarillo del prototipo sobre negro; mas amarillo y con texto mas claro que MAGI OLED (ambar).
-[eva-00-prototype-oled]
-extends = "eva-00-oled"
-name = "Noctis (EVA-00 Prototype OLED)"
-slug = "Noctis-EVA-00-Prototype-OLED"
-text = "#f5ecd6"
-accent = "#ffd21f"
-accent2 = "#ff7a00"
-status = "#a86b00"
-status_fg = "#ffffff"
-select = "#ffd21f44"
-tint = "#1a1406"
+select = "#ffffff38"
+slug = "Noctis-Leliel-OLED"
+oled = true
+tint = "#101010"
+ansi = [
+  "#2b2b2b", "#ff4d57", "#2de488", "#f5d44c", "#91bcfc", "#d383ff", "#54d8e8", "#d8d8d8",
+  "#6e6e6e", "#ff8088", "#80eebf", "#ffe885", "#5baeff", "#edb0ff", "#a6f8f8", "#ffffff",
+]
+[leliel-oled.tokens]
+comment = "#6e6e6e"
+text = "#f5f5f5"
+keyword = "#ffffff"
+variable = "#c6c6c6"
+annotation = "#9e9e9e"
+constant = "#a5a5a5"
+tag = "#ebebeb"
+string = "#d8d8d8"
+interp = "#cccccc"
+number = "#959595"
+function = "#858585"
+support = "#b5b5b5"
+misc = "#767676"
+invalid = "#ff4d57"

@@ -101,9 +101,13 @@ TOKENS = ("comment", "text", "keyword", "variable", "annotation", "constant", "t
           "support", "misc", "invalid")
 REQUIRED = ("name", "type", "base", "bg", "side", "text", "accent", "accent2", "status", "status_fg", "select", "ansi", "tokens")
 
+def theme_slug(key, palette):
+    return palette.get("slug") or "Noctis-" + key.upper().replace("EVA-MARK06", "EVA-Mark06")
+
 def load_palettes(path=Path(__file__).with_name("palettes.toml")):
     """Lee scripts/palettes.toml. Una paleta con `extends` copia a su padre y solo cambia lo que declara (los tokens se mezclan uno a uno)."""
     palettes = {}
+    seen_slugs = {}
     for key, spec in tomllib.loads(path.read_text()).items():
         spec = copy.deepcopy(spec)
         parent = spec.pop("extends", None)
@@ -111,12 +115,21 @@ def load_palettes(path=Path(__file__).with_name("palettes.toml")):
             if parent not in palettes:
                 raise ValueError(f"{key}: extends {parent!r}, which must be defined earlier in {path.name}")
             merged = copy.deepcopy(palettes[parent])
+            merged.pop("slug", None)  # never silently inherit parent's explicit terminal slug
             merged["tokens"].update(spec.pop("tokens", {}))
+            if spec.get("oled"):
+                spec.setdefault("bg", "#000000")
+                spec.setdefault("side", "#000000")
+                spec.setdefault("tint", palettes[parent].get("tint", palettes[parent]["bg"]))
             merged.update(spec)
             spec = merged
         missing = [k for k in REQUIRED if k not in spec]
         if missing or set(spec["tokens"]) != set(TOKENS) or len(spec["ansi"]) != 16:
             raise ValueError(f"{key}: palette needs {REQUIRED}, the 14 tokens {TOKENS} and 16 ANSI colors (missing: {missing})")
+        slug = theme_slug(key, spec)
+        if slug in seen_slugs:
+            raise ValueError(f"{key}: duplicate slug {slug!r} (already used by {seen_slugs[slug]!r})")
+        seen_slugs[slug] = key
         palettes[key] = spec
     return palettes
 
@@ -209,13 +222,14 @@ def build(key, p):
         "editorError.foreground": ensure(p["tokens"]["invalid"], p["bg"], mn, light),
     })
     if p.get("oled"):
-        edge = "#1e1e1e"
+        th, ts, _ = to_hls(p.get("tint", p["bg"]))
+        edge = to_hex(th, min(0.35, ts * 0.65), 0.14) if ts > 0.04 else "#242424"
         for k in ("panel.background", "editorGroupHeader.tabsBackground", "tab.inactiveBackground", "tab.activeBackground", "tab.unfocusedActiveBackground",
                   "breadcrumb.background", "sideBarSectionHeader.background", "terminal.background", "editorGroup.emptyBackground",
                   "activityBar.background", "sideBar.background", "titleBar.activeBackground", "titleBar.inactiveBackground", "editor.background"):
             c[k] = "#000000"
         for k in ("sideBar.border", "panel.border", "editorGroup.border", "tab.border", "activityBar.border", "titleBar.border",
-                  "editorGroupHeader.tabsBorder", "sideBarSectionHeader.border", "statusBar.border", "breadcrumb.border"):
+                  "editorGroupHeader.tabsBorder", "sideBarSectionHeader.border", "statusBar.border", "breadcrumb.border", "editorWidget.border"):
             c[k] = edge
         c["editor.lineHighlightBackground"] = "#ffffff0d"
         c["editor.lineHighlightBorder"] = "#00000000"

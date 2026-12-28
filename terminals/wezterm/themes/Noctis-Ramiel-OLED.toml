@@ -1,0 +1,29 @@
+# Noctis (Ramiel OLED)
+# EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+
+[colors]
+foreground = "#d6e4ff"
+background = "#000000"
+cursor_bg = "#3de0ff"
+cursor_fg = "#000000"
+cursor_border = "#3de0ff"
+selection_fg = "#d6e4ff"
+selection_bg = "#0c2a63"
+ansi = ["#16295b", "#ff4560", "#3bdda8", "#ffc44d", "#025bec", "#de78ff", "#4ee2ff", "#cfe0ff"]
+brights = ["#485f94", "#ff758a", "#8dfacc", "#ffdb85", "#5e98ff", "#eda8ff", "#57fcfc", "#ffffff"]
+
+[colors.tab_bar]
+background = "#000000"
+
+[colors.tab_bar.active_tab]
+bg_color = "#2e7dff"
+fg_color = "#000000"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#000000"
+fg_color = "#74b0fb"
+
+[metadata]
+name = "Noctis-Ramiel-OLED"
+author = "RavenEibu"
+origin_url = "https://github.com/RavenEibu/eva-noctis"

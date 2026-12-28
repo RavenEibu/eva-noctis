@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Noctis (EVA-01 TV)",
+      "foreground": "#e3ddf0",
+      "background": "#151024",
+      "cursorColor": "#ed9827",
+      "selectionBackground": "#3c2e53",
+      "black": "#3a3155",
+      "brightBlack": "#685d83",
+      "red": "#f62630",
+      "brightRed": "#ff99ad",
+      "green": "#6cd960",
+      "brightGreen": "#a2e798",
+      "yellow": "#ed9f32",
+      "brightYellow": "#f7c268",
+      "blue": "#8795f4",
+      "brightBlue": "#7dbcf0",
+      "purple": "#d388e2",
+      "brightPurple": "#bd62e6",
+      "cyan": "#4ec7c7",
+      "brightCyan": "#82e3e3",
+      "white": "#d4cde3",
+      "brightWhite": "#ffffff"
+    }
+  ]
+}

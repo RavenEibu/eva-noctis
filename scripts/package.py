@@ -16,7 +16,8 @@ import zipfile
 
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECTED_THEME_COUNT = 30
+EXPECTED_THEME_COUNT = 38
+EXPECTED_OLED_COUNT = 9
 ANSI = ("Black", "Red", "Green", "Yellow", "Blue", "Magenta", "Cyan", "White")
 OLED_SURFACES = (
     "editor.background", "sideBar.background", "activityBar.background",
@@ -157,8 +158,8 @@ def validate_source(pkg):
             f"package.json theme paths differ from generated palettes: missing={sorted(expected - set(paths))}, extra={sorted(set(paths) - expected)}")
     require({f"themes/{p.name}" for p in (ROOT / "themes").glob("*.json")} == expected,
             "generated VS Code theme files differ from package.json")
-    require(sum(bool(p.get("oled")) for p in palettes.values()) == 6,
-            "the current theme family must contain six OLED variants")
+    require(sum(bool(p.get("oled")) for p in palettes.values()) == EXPECTED_OLED_COUNT,
+            f"the current theme family must contain {EXPECTED_OLED_COUNT} OLED variants")
 
     for entry in registrations:
         path = entry["path"].removeprefix("./")
@@ -193,7 +194,7 @@ def validate_source(pkg):
                         f"OLED surface {surface} is not true black: {key}")
             require(k["background"].lower() == g["background"].lower() == "#000000",
                     f"OLED terminal background is not true black: {key}")
-        require((ROOT / "images" / f"{key}.png").is_file(), f"missing preview: {key}")
+        require((ROOT / "images" / "palettes" / f"{key}.png").is_file(), f"missing palette preview: {key}")
         validate_contrast(key, theme, palette)
         for terminal in ("alacritty", "wezterm"):
             path = ROOT / "terminals" / terminal / "themes" / f"{slug}.toml"
@@ -249,7 +250,7 @@ def package_files():
         "terminals/windows-terminal/EvaNoctis.fragment.json",
     ]
     files = required + [str(p.relative_to(ROOT)) for folder in (
-        "themes", "images", "terminals/kitty/themes", "terminals/ghostty/themes",
+        "themes", "terminals/kitty/themes", "terminals/ghostty/themes",
         "terminals/alacritty/themes", "terminals/wezterm/themes",
         *(f"terminals/{folder}/themes" for folder in EXTRA_TERMINALS),
     ) for p in sorted((ROOT / folder).iterdir()) if p.is_file()]

@@ -35,6 +35,10 @@ class PackageValidationTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("archivos OK", result.stdout)
         self.assertTrue(self.output.is_file())
+        import zipfile
+        with zipfile.ZipFile(self.output) as zf:
+            self.assertFalse([n for n in zf.namelist() if n.startswith("extension/images/")],
+                             "VSIX should stay slim and not bundle images/")
 
     def test_missing_registered_theme_fails_before_replacing_package(self):
         self.assertEqual(self.package().returncode, 0)

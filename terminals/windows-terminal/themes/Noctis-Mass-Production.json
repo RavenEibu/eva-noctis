@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Noctis (Mass Production)",
+      "foreground": "#17171c",
+      "background": "#f8f7f3",
+      "cursorColor": "#2b2b33",
+      "selectionBackground": "#cdcac0",
+      "black": "#1f1f24",
+      "brightBlack": "#5e5e66",
+      "red": "#970c18",
+      "brightRed": "#db3046",
+      "green": "#0a614d",
+      "brightGreen": "#259f79",
+      "yellow": "#9c5c00",
+      "brightYellow": "#bf740a",
+      "blue": "#2458b8",
+      "brightBlue": "#2d54c6",
+      "purple": "#842a93",
+      "brightPurple": "#ad4bc2",
+      "cyan": "#0a7a8a",
+      "brightCyan": "#197d99",
+      "white": "#88836f",
+      "brightWhite": "#8f8f8f"
+    }
+  ]
+}

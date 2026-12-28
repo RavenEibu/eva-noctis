@@ -1,0 +1,29 @@
+# Noctis (EVA-05)
+# EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+
+[colors]
+foreground = "#e2f2e6"
+background = "#07140b"
+cursor_bg = "#f2e63c"
+cursor_fg = "#07140b"
+cursor_border = "#f2e63c"
+selection_fg = "#e2f2e6"
+selection_bg = "#1a4623"
+ansi = ["#1e3a28", "#ff3a30", "#4fd165", "#f2df44", "#4f91f9", "#e054e7", "#38d4f0", "#cde0d2"]
+brights = ["#4d6e57", "#ff92a5", "#8eea93", "#fff07a", "#4fd0fc", "#f0a6f5", "#6bf6f9", "#ffffff"]
+
+[colors.tab_bar]
+background = "#040d07"
+
+[colors.tab_bar.active_tab]
+bg_color = "#4fd165"
+fg_color = "#000000"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#07140b"
+fg_color = "#38d4f0"
+
+[metadata]
+name = "Noctis-EVA-05"
+author = "RavenEibu"
+origin_url = "https://github.com/RavenEibu/eva-noctis"

@@ -1,0 +1,29 @@
+# Noctis (EVA-02 Beast)
+# EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+
+[colors]
+foreground = "#f7ebe8"
+background = "#18050a"
+cursor_bg = "#f4c843"
+cursor_fg = "#18050a"
+cursor_border = "#f4c843"
+selection_fg = "#f7ebe8"
+selection_bg = "#23363c"
+ansi = ["#51212b", "#ff3d4f", "#5ce07a", "#f4c843", "#5498ff", "#e163d2", "#27b3c0", "#e6d2d6"]
+brights = ["#7e525b", "#ff6e7b", "#8ef0a2", "#ffe07d", "#88bdff", "#f77cd0", "#78e6ed", "#ffffff"]
+
+[colors.tab_bar]
+background = "#100306"
+
+[colors.tab_bar.active_tab]
+bg_color = "#3bb3bb"
+fg_color = "#000000"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#18050a"
+fg_color = "#40b0c6"
+
+[metadata]
+name = "Noctis-EVA-02-Beast"
+author = "RavenEibu"
+origin_url = "https://github.com/RavenEibu/eva-noctis"

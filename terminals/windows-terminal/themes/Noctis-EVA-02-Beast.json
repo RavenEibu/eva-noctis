@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Noctis (EVA-02 Beast)",
+      "foreground": "#f7ebe8",
+      "background": "#18050a",
+      "cursorColor": "#f4c843",
+      "selectionBackground": "#23363c",
+      "black": "#51212b",
+      "brightBlack": "#7e525b",
+      "red": "#ff3d4f",
+      "brightRed": "#ff6e7b",
+      "green": "#5ce07a",
+      "brightGreen": "#8ef0a2",
+      "yellow": "#f4c843",
+      "brightYellow": "#ffe07d",
+      "blue": "#5498ff",
+      "brightBlue": "#88bdff",
+      "purple": "#e163d2",
+      "brightPurple": "#f77cd0",
+      "cyan": "#27b3c0",
+      "brightCyan": "#78e6ed",
+      "white": "#e6d2d6",
+      "brightWhite": "#ffffff"
+    }
+  ]
+}

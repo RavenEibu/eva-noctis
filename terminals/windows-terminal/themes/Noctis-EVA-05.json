@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Noctis (EVA-05)",
+      "foreground": "#e2f2e6",
+      "background": "#07140b",
+      "cursorColor": "#f2e63c",
+      "selectionBackground": "#1a4623",
+      "black": "#1e3a28",
+      "brightBlack": "#4d6e57",
+      "red": "#ff3a30",
+      "brightRed": "#ff92a5",
+      "green": "#4fd165",
+      "brightGreen": "#8eea93",
+      "yellow": "#f2df44",
+      "brightYellow": "#fff07a",
+      "blue": "#4f91f9",
+      "brightBlue": "#4fd0fc",
+      "purple": "#e054e7",
+      "brightPurple": "#f0a6f5",
+      "cyan": "#38d4f0",
+      "brightCyan": "#6bf6f9",
+      "white": "#cde0d2",
+      "brightWhite": "#ffffff"
+    }
+  ]
+}

@@ -12,109 +12,133 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 
 ❌ does not mean unusable: it means that some colors that carry meaning become (nearly) indistinguishable, so the theme should not be the only thing telling the two apart. Text contrast does not depend on color vision and is enforced for every theme (4.5:1 syntax, 4:1 comments, 7:1 in the high contrast themes).
 
-**Achromatopsia (no color at all)**: no theme separates its colors by lightness alone, so none is rated. Readability is still guaranteed by the contrast contract; the two high contrast themes (NERV High Contrast, EVA Mark.06 High Contrast) give the strongest text contrast, and bold/italic/position carry the rest.
+**Achromatopsia (no color at all)**: `Leliel OLED` separates its 9 syntax roles by luminance alone (a grayscale staircase on `#000000`). For all other themes, readability is still guaranteed by the contrast contract; the two high contrast themes (NERV High Contrast, EVA Mark.06 High Contrast) give the strongest text contrast, and bold/italic/position carry the rest.
 
 ## Protanopia
 
 | Theme | Rating | Closest ANSI pair | Red/green | Closest syntax pair |
 | --- | :---: | --- | ---: | --- |
 | EVA-01 | ✅ | bright blue / bright magenta (21.1) | 82.8 | function / misc (5.7) |
+| EVA-01 TV | ✅ | blue / magenta (9.4) | 42.0 | string / constant (6.4) |
 | EVA-02 | ✅ | green / yellow (15.3) | 65.0 | function / constant (5.5) |
-| EVA-03 | ✅ | bright blue / bright magenta (10.2) | 40.5 | constant / variable (11.6) |
-| EVA-08 | ✅ | bright blue / bright magenta (17.8) | 40.9 | function / support (7.2) |
-| EVA-13 | ❌ | bright blue / bright magenta (14.8) | 50.3 | function / misc (0.7) |
+| EVA-02 Beast | ✅ | blue / magenta (12.3) | 41.3 | constant / variable (10.8) |
+| EVA-03 | ✅ | blue / magenta (9.7) | 33.0 | variable / support (5.8) |
+| EVA-05 | ✅ | blue / magenta (9.2) | 35.1 | string / variable (8.6) |
+| EVA-08 | ✅ | bright green / bright yellow (12.6) | 48.1 | function / misc (11.2) |
+| EVA-13 | ✅ | bright blue / bright magenta (11.1) | 33.0 | keyword / tag (7.5) |
 | EVA-00 | ❌ | bright blue / bright magenta (3.3) | 10.2 | constant / variable (2.2) |
-| EVA Mark.06 | ⚠️ | bright blue / bright magenta (8.5) | 23.4 | constant / variable (4.2) |
+| EVA-00 Prototype | ✅ | blue / magenta (20.5) | 22.8 | variable / tag (8.6) |
+| EVA Mark.06 | ✅ | blue / magenta (11.3) | 18.7 | keyword / constant (7.0) |
+| EVA Mark.06 Dark | ✅ | bright blue / bright magenta (11.4) | 27.9 | function / number (8.2) |
+| Mass Production | ✅ | bright blue / bright magenta (9.9) | 19.9 | number / misc (5.6) |
 | MAGI | ✅ | bright blue / bright magenta (9.0) | 42.4 | number / variable (9.7) |
 | NERV | ⚠️ | bright blue / bright magenta (7.0) | 40.9 | function / misc (3.4) |
 | SEELE | ❌ | bright blue / bright magenta (1.4) | 39.3 | function / misc (3.7) |
 | A.T. Field | ⚠️ | blue / magenta (8.5) | 19.5 | keyword / variable (3.2) |
 | Instrumentality | ⚠️ | bright red / bright green (13.9) | 13.9 | keyword / variable (2.9) |
 | Terminal Dogma | ⚠️ | bright blue / bright magenta (9.2) | 35.9 | keyword / tag (4.8) |
-| Ramiel | ⚠️ | bright blue / bright magenta (4.8) | 35.3 | function / number (2.9) |
-| Sachiel | ⚠️ | bright blue / bright magenta (9.4) | 32.3 | number / misc (3.5) |
+| Ramiel | ✅ | bright blue / bright magenta (18.4) | 35.4 | keyword / tag (6.2) |
+| Sachiel | ✅ | bright blue / bright magenta (9.7) | 32.2 | constant / variable (13.2) |
 | EVA-01 Berserk | ✅ | bright green / bright yellow (21.2) | 70.4 | number / misc (11.9) |
 | EVA-01 Light | ❌ | green / yellow (10.1) | 39.4 | constant / variable (2.1) |
 | EVA-02 Light | ⚠️ | green / yellow (12.1) | 24.9 | constant / variable (4.3) |
-| EVA-08 Light | ❌ | magenta / cyan (14.5) | 16.3 | constant / variable (0.5) |
+| EVA-08 Light | ✅ | bright magenta / bright cyan (17.1) | 21.2 | keyword / misc (9.6) |
 | Geofront | ❌ | bright blue / bright magenta (7.0) | 24.3 | constant / variable (1.2) |
-| Tabris | ❌ | bright blue / bright magenta (5.9) | 15.4 | number / misc (0.9) |
-| NERV High Contrast | ❌ | bright blue / bright magenta (7.0) | 38.2 | keyword / tag (1.9) |
-| EVA Mark.06 High Contrast | ⚠️ | bright blue / bright magenta (8.3) | 10.7 | constant / variable (3.3) |
+| Tabris | ✅ | blue / magenta (10.3) | 17.2 | function / misc (6.8) |
+| NERV High Contrast | ✅ | bright blue / bright magenta (11.9) | 36.9 | function / misc (10.3) |
+| EVA Mark.06 High Contrast | ✅ | bright magenta / bright cyan (8.2) | 16.1 | keyword / constant (5.1) |
 | EVA-01 OLED | ✅ | bright blue / bright magenta (21.1) | 82.8 | function / misc (5.7) |
 | MAGI OLED | ✅ | bright blue / bright magenta (9.0) | 42.4 | number / variable (9.7) |
 | EVA-02 OLED | ✅ | green / yellow (15.3) | 65.0 | function / constant (5.5) |
 | EVA-00 OLED | ❌ | blue / magenta (1.4) | 36.5 | number / misc (1.4) |
-| Lilith OLED | ❌ | bright blue / bright magenta (11.6) | 38.2 | function / number (1.4) |
-| EVA-00 Prototype | ⚠️ | bright blue / bright magenta (4.7) | 11.7 | constant / variable (2.6) |
-| EVA-00 Prototype OLED | ❌ | blue / magenta (1.4) | 36.5 | number / misc (1.4) |
+| EVA-00 Prototype OLED | ✅ | bright blue / bright magenta (13.8) | 29.7 | function / number (5.1) |
+| EVA-08 OLED | ✅ | bright green / bright yellow (12.6) | 48.1 | function / misc (11.2) |
+| Ramiel OLED | ✅ | bright blue / bright magenta (18.4) | 35.4 | keyword / tag (10.1) |
+| Lilith OLED | ✅ | bright blue / bright cyan (12.8) | 33.7 | keyword / tag (8.1) |
+| Leliel OLED | ✅ | bright blue / bright magenta (11.0) | 28.6 | function / misc (5.9) |
 
 ## Deuteranopia
 
 | Theme | Rating | Closest ANSI pair | Red/green | Closest syntax pair |
 | --- | :---: | --- | ---: | --- |
 | EVA-01 | ⚠️ | bright green / bright yellow (14.1) | 42.7 | function / misc (2.6) |
+| EVA-01 TV | ✅ | magenta / cyan (18.3) | 20.3 | support / misc (7.9) |
 | EVA-02 | ⚠️ | bright magenta / bright cyan (11.2) | 26.4 | function / constant (2.9) |
-| EVA-03 | ❌ | blue / magenta (0.4) | 35.8 | number / misc (12.8) |
-| EVA-08 | ✅ | bright magenta / bright cyan (18.7) | 22.5 | function / support (9.9) |
-| EVA-13 | ✅ | bright red / bright green (16.9) | 16.9 | constant / variable (8.9) |
+| EVA-02 Beast | ✅ | magenta / cyan (9.6) | 16.9 | constant / variable (10.3) |
+| EVA-03 | ✅ | blue / magenta (11.6) | 23.1 | function / number (13.4) |
+| EVA-05 | ✅ | bright blue / bright magenta (11.0) | 20.1 | constant / variable (8.4) |
+| EVA-08 | ✅ | bright magenta / bright cyan (13.6) | 18.7 | constant / variable (9.0) |
+| EVA-13 | ✅ | bright blue / bright magenta (9.8) | 22.6 | function / misc (7.6) |
 | EVA-00 | ❌ | blue / magenta (10.0) | 27.4 | keyword / variable (1.5) |
-| EVA Mark.06 | ❌ | bright blue / bright magenta (5.1) | 13.6 | constant / variable (2.2) |
+| EVA-00 Prototype | ✅ | bright magenta / bright cyan (11.6) | 40.1 | variable / tag (9.3) |
+| EVA Mark.06 | ✅ | bright magenta / bright cyan (14.7) | 33.4 | constant / tag (6.7) |
+| EVA Mark.06 Dark | ✅ | bright magenta / bright cyan (11.3) | 29.3 | keyword / constant (8.2) |
+| Mass Production | ✅ | bright magenta / bright cyan (16.1) | 29.4 | string / tag (6.7) |
 | MAGI | ❌ | bright blue / bright magenta (3.7) | 41.8 | number / variable (8.9) |
 | NERV | ❌ | bright magenta / bright cyan (13.1) | 30.0 | function / misc (0.3) |
 | SEELE | ⚠️ | bright blue / bright magenta (6.9) | 47.2 | variable / support (3.9) |
 | A.T. Field | ❌ | red / yellow (15.6) | 35.2 | constant / variable (1.4) |
 | Instrumentality | ❌ | bright magenta / bright cyan (2.1) | 26.2 | keyword / constant (4.4) |
 | Terminal Dogma | ❌ | bright blue / bright magenta (2.8) | 32.9 | keyword / tag (7.1) |
-| Ramiel | ❌ | bright blue / bright magenta (11.7) | 33.3 | variable / support (2.2) |
-| Sachiel | ⚠️ | bright blue / bright magenta (7.0) | 31.9 | number / misc (2.6) |
+| Ramiel | ✅ | bright magenta / bright cyan (17.3) | 22.1 | function / number (7.1) |
+| Sachiel | ✅ | blue / magenta (10.8) | 27.5 | support / misc (8.4) |
 | EVA-01 Berserk | ✅ | green / yellow (9.9) | 36.5 | number / misc (5.9) |
 | EVA-01 Light | ❌ | bright red / bright green (5.6) | 5.6 | constant / variable (0.5) |
 | EVA-02 Light | ❌ | bright magenta / bright cyan (2.5) | 3.7 | constant / variable (2.0) |
-| EVA-08 Light | ❌ | green / magenta (11.5) | 22.1 | number / misc (2.0) |
+| EVA-08 Light | ✅ | magenta / cyan (11.5) | 24.0 | function / number (8.5) |
 | Geofront | ❌ | blue / magenta (4.5) | 10.6 | keyword / variable (1.4) |
-| Tabris | ❌ | blue / magenta (0.7) | 30.1 | keyword / function (1.6) |
-| NERV High Contrast | ❌ | red / green (12.3) | 12.3 | function / misc (0.3) |
-| EVA Mark.06 High Contrast | ❌ | blue / magenta (2.5) | 18.9 | constant / variable (1.9) |
+| Tabris | ✅ | bright blue / bright magenta (12.5) | 21.4 | constant / variable (6.6) |
+| NERV High Contrast | ✅ | bright blue / bright magenta (9.0) | 21.3 | function / misc (5.6) |
+| EVA Mark.06 High Contrast | ✅ | red / yellow (9.4) | 15.2 | keyword / tag (5.5) |
 | EVA-01 OLED | ⚠️ | bright green / bright yellow (14.1) | 42.7 | function / misc (2.6) |
 | MAGI OLED | ❌ | bright blue / bright magenta (3.7) | 41.8 | number / variable (8.9) |
 | EVA-02 OLED | ⚠️ | bright magenta / bright cyan (11.2) | 26.4 | function / constant (2.9) |
 | EVA-00 OLED | ❌ | bright magenta / bright cyan (8.4) | 22.1 | variable / support (1.1) |
-| Lilith OLED | ❌ | bright magenta / bright cyan (6.8) | 26.7 | function / misc (0.5) |
-| EVA-00 Prototype | ❌ | blue / magenta (10.0) | 27.2 | keyword / variable (1.2) |
-| EVA-00 Prototype OLED | ❌ | bright magenta / bright cyan (8.4) | 22.1 | variable / support (1.1) |
+| EVA-00 Prototype OLED | ✅ | bright magenta / bright cyan (12.3) | 28.9 | function / number (7.8) |
+| EVA-08 OLED | ✅ | bright magenta / bright cyan (13.6) | 18.7 | constant / variable (9.0) |
+| Ramiel OLED | ✅ | bright magenta / bright cyan (17.3) | 22.1 | function / number (7.1) |
+| Lilith OLED | ✅ | bright blue / bright cyan (9.9) | 20.4 | keyword / tag (13.3) |
+| Leliel OLED | ✅ | blue / magenta (11.0) | 18.9 | function / misc (5.9) |
 
 ## Tritanopia
 
 | Theme | Rating | Closest ANSI pair | Red/green | Closest syntax pair |
 | --- | :---: | --- | ---: | --- |
 | EVA-01 | ✅ | green / cyan (9.0) | 114.0 | string / support (9.0) |
+| EVA-01 TV | ✅ | green / cyan (11.0) | 70.1 | string / support (10.7) |
 | EVA-02 | ❌ | bright yellow / bright blue (22.3) | 109.4 | keyword / tag (1.7) |
-| EVA-03 | ❌ | bright green / bright cyan (9.3) | 124.1 | keyword / tag (0.6) |
-| EVA-08 | ⚠️ | bright green / bright cyan (7.3) | 113.0 | function / support (3.1) |
-| EVA-13 | ⚠️ | bright green / bright cyan (6.0) | 130.1 | string / support (6.5) |
+| EVA-02 Beast | ✅ | blue / cyan (12.3) | 106.8 | string / support (10.6) |
+| EVA-03 | ✅ | green / cyan (10.8) | 108.5 | string / support (7.1) |
+| EVA-05 | ✅ | green / cyan (12.2) | 82.5 | function / support (6.2) |
+| EVA-08 | ✅ | green / cyan (9.1) | 117.0 | string / support (9.1) |
+| EVA-13 | ✅ | bright blue / bright cyan (10.6) | 108.5 | string / support (7.5) |
 | EVA-00 | ⚠️ | bright green / bright cyan (7.9) | 117.7 | function / misc (5.0) |
-| EVA Mark.06 | ⚠️ | bright green / bright cyan (7.9) | 124.0 | keyword / tag (2.7) |
+| EVA-00 Prototype | ✅ | bright green / bright cyan (10.1) | 109.3 | string / support (5.7) |
+| EVA Mark.06 | ✅ | green / cyan (11.3) | 101.1 | string / support (5.9) |
+| EVA Mark.06 Dark | ✅ | bright green / bright cyan (9.8) | 130.7 | string / support (8.0) |
+| Mass Production | ✅ | bright green / bright cyan (12.8) | 95.2 | string / support (10.8) |
 | MAGI | ⚠️ | bright green / bright cyan (6.1) | 132.1 | function / support (6.8) |
 | NERV | ⚠️ | bright green / bright cyan (6.5) | 128.6 | constant / variable (7.7) |
 | SEELE | ⚠️ | green / cyan (7.2) | 118.4 | keyword / tag (3.3) |
 | A.T. Field | ⚠️ | bright green / bright cyan (4.9) | 118.6 | function / support (4.4) |
 | Instrumentality | ⚠️ | bright green / bright cyan (4.9) | 122.3 | string / support (5.0) |
 | Terminal Dogma | ⚠️ | green / cyan (5.7) | 107.7 | string / support (3.6) |
-| Ramiel | ⚠️ | bright green / bright cyan (6.4) | 120.8 | function / misc (4.1) |
-| Sachiel | ⚠️ | bright green / bright cyan (7.9) | 101.9 | function / misc (6.8) |
+| Ramiel | ✅ | green / cyan (9.4) | 108.4 | keyword / tag (6.2) |
+| Sachiel | ✅ | blue / cyan (11.7) | 90.9 | keyword / tag (7.5) |
 | EVA-01 Berserk | ⚠️ | bright green / bright yellow (20.4) | 101.2 | keyword / tag (4.9) |
 | EVA-01 Light | ⚠️ | bright green / bright cyan (5.9) | 118.8 | string / support (5.4) |
 | EVA-02 Light | ✅ | green / cyan (8.4) | 117.8 | string / support (7.8) |
-| EVA-08 Light | ❌ | bright green / bright cyan (6.2) | 122.2 | function / support (1.3) |
+| EVA-08 Light | ✅ | bright blue / bright cyan (10.7) | 119.0 | string / support (6.5) |
 | Geofront | ⚠️ | bright green / bright cyan (6.2) | 115.5 | function / misc (5.0) |
-| Tabris | ⚠️ | bright green / bright cyan (4.2) | 108.1 | string / support (4.0) |
-| NERV High Contrast | ⚠️ | bright green / bright cyan (6.5) | 117.5 | keyword / tag (2.8) |
-| EVA Mark.06 High Contrast | ⚠️ | bright green / bright cyan (5.3) | 102.2 | keyword / tag (4.3) |
+| Tabris | ✅ | bright blue / bright cyan (10.1) | 108.3 | string / support (5.7) |
+| NERV High Contrast | ✅ | green / cyan (9.6) | 109.1 | constant / variable (7.7) |
+| EVA Mark.06 High Contrast | ✅ | bright green / bright cyan (8.7) | 81.7 | string / support (5.3) |
 | EVA-01 OLED | ✅ | green / cyan (9.0) | 114.0 | string / support (9.0) |
 | MAGI OLED | ⚠️ | bright green / bright cyan (6.1) | 132.1 | function / support (6.8) |
 | EVA-02 OLED | ❌ | bright yellow / bright blue (22.3) | 109.4 | keyword / tag (1.7) |
 | EVA-00 OLED | ✅ | bright green / bright cyan (8.3) | 112.4 | function / misc (5.8) |
-| Lilith OLED | ✅ | bright yellow / bright magenta (12.9) | 93.2 | keyword / tag (10.7) |
-| EVA-00 Prototype | ⚠️ | bright green / bright cyan (7.4) | 118.4 | function / misc (4.4) |
-| EVA-00 Prototype OLED | ✅ | bright green / bright cyan (8.3) | 112.4 | function / misc (5.8) |
+| EVA-00 Prototype OLED | ✅ | green / cyan (8.4) | 109.1 | string / support (9.0) |
+| EVA-08 OLED | ✅ | green / cyan (9.1) | 117.0 | string / support (9.1) |
+| Ramiel OLED | ✅ | green / cyan (9.4) | 108.4 | string / support (7.0) |
+| Lilith OLED | ✅ | bright green / bright cyan (9.4) | 102.5 | string / support (12.2) |
+| Leliel OLED | ✅ | green / cyan (9.1) | 102.6 | function / misc (5.9) |

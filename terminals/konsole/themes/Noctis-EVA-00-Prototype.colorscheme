@@ -1,92 +1,92 @@
 [Background]
-Color=255,250,232
+Color=243,242,238
 
 [BackgroundFaint]
-Color=255,250,232
+Color=243,242,238
 
 [BackgroundIntense]
-Color=255,250,232
+Color=243,242,238
 
 [Foreground]
-Color=51,39,10
+Color=38,32,22
 
 [ForegroundFaint]
-Color=133,123,99
+Color=120,116,108
 
 [ForegroundIntense]
-Color=51,39,10
+Color=38,32,22
 
 [Color0]
-Color=51,68,92
+Color=45,40,34
 
 [Color0Faint]
-Color=133,141,148
+Color=124,121,116
 
 [Color0Intense]
-Color=107,127,150
+Color=104,96,88
 
 [Color1]
-Color=212,42,31
+Color=184,29,44
 
 [Color1Faint]
-Color=229,125,111
+Color=208,114,122
 
 [Color1Intense]
-Color=240,88,74
+Color=212,49,50
 
 [Color2]
-Color=15,157,88
+Color=24,126,109
 
 [Color2Faint]
-Color=111,194,146
+Color=112,172,161
 
 [Color2Intense]
-Color=40,162,102
+Color=22,134,119
 
 [Color3]
-Color=232,90,0
+Color=181,106,0
 
 [Color3Faint]
-Color=241,154,93
+Color=206,160,95
 
 [Color3Intense]
-Color=230,112,0
+Color=199,119,0
 
 [Color4]
-Color=10,132,230
+Color=34,82,168
 
 [Color4Faint]
-Color=108,179,231
+Color=118,146,196
 
 [Color4Intense]
-Color=27,145,255
+Color=58,111,209
 
 [Color5]
-Color=122,79,224
+Color=143,46,120
 
 [Color5Faint]
-Color=175,147,227
+Color=183,124,167
 
 [Color5Intense]
-Color=154,120,240
+Color=176,72,150
 
 [Color6]
-Color=10,156,187
+Color=11,151,165
 
 [Color6Faint]
-Color=108,194,205
+Color=104,187,194
 
 [Color6Intense]
-Color=35,157,180
+Color=21,151,179
 
 [Color7]
-Color=119,134,150
+Color=135,125,105
 
 [Color7Faint]
-Color=173,180,183
+Color=178,172,158
 
 [Color7Intense]
-Color=145,145,145
+Color=140,140,140
 
 [General]
 Description=Noctis (EVA-00 Prototype)

@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Noctis (Leliel OLED)",
+      "foreground": "#f5f5f5",
+      "background": "#000000",
+      "cursorColor": "#b8b8b8",
+      "selectionBackground": "#383838",
+      "black": "#2e2e2e",
+      "brightBlack": "#6e6e6e",
+      "red": "#ff4d57",
+      "brightRed": "#ff8088",
+      "green": "#2de488",
+      "brightGreen": "#80eebf",
+      "yellow": "#f5d44c",
+      "brightYellow": "#ffe885",
+      "blue": "#91bcfc",
+      "brightBlue": "#5baeff",
+      "purple": "#d383ff",
+      "brightPurple": "#edb0ff",
+      "cyan": "#54d8e8",
+      "brightCyan": "#a6f8f8",
+      "white": "#d8d8d8",
+      "brightWhite": "#ffffff"
+    }
+  ]
+}

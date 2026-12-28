@@ -26,22 +26,22 @@ Color=89,89,101
 Color=149,149,163
 
 [Color1]
-Color=255,97,110
+Color=249,102,104
 
 [Color1Faint]
-Color=153,58,66
+Color=149,61,62
 
 [Color1Intense]
 Color=255,97,109
 
 [Color2]
-Color=82,224,138
+Color=98,237,163
 
 [Color2Faint]
-Color=49,134,83
+Color=59,142,98
 
 [Color2Intense]
-Color=134,240,176
+Color=171,246,200
 
 [Color3]
 Color=255,167,38
@@ -68,7 +68,7 @@ Color=211,115,210
 Color=127,69,126
 
 [Color5Intense]
-Color=229,152,228
+Color=223,135,233
 
 [Color6]
 Color=79,209,217

@@ -91,6 +91,31 @@ class PaletteDataTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "palette needs"):
             self.load('[broken]\nname = "x"\n')
 
+    def test_duplicate_slug_is_rejected(self):
+        sample = (SOURCE / "scripts/palettes.toml").read_text()
+        with self.assertRaisesRegex(ValueError, "duplicate slug"):
+            self.load(sample + '\n[dup-ramiel]\nextends = "ramiel"\nname = "Noctis (Dup)"\nslug = "Noctis-Ramiel"\n')
+
+    def test_oled_child_auto_fills_black_and_tint_without_inheriting_slug(self):
+        palettes = B["P"]
+        self.assertEqual(palettes["ramiel-oled"]["bg"], "#000000")
+        self.assertEqual(palettes["ramiel-oled"]["side"], "#000000")
+        self.assertEqual(palettes["ramiel-oled"]["tint"], palettes["ramiel"]["bg"])
+        self.assertNotEqual(B["theme_slug"]("ramiel-oled", palettes["ramiel-oled"]),
+                            B["theme_slug"]("ramiel", palettes["ramiel"]))
+
+    def test_upgraded_themes_keep_triple_cvd_pass(self):
+        triple_ok = (
+            "eva-00-prototype", "eva-00-prototype-oled", "eva-03", "eva-mark06", "eva-mark06-hc",
+            "eva-mark06-dark", "eva-05", "eva-08", "eva-08-light", "eva-08-oled", "eva-13",
+            "eva-01-tv", "eva-02-beast", "mass-production", "ramiel", "ramiel-oled",
+            "sachiel", "tabris", "lilith-oled", "leliel-oled", "nerv-hc",
+        )
+        for key in triple_ok:
+            rating = A["assess"](B["P"][key])
+            for kind, value in rating.items():
+                self.assertEqual(value["level"], 2, f"{key} regressed in {kind}: {value}")
+
 
 if __name__ == "__main__":
     unittest.main()

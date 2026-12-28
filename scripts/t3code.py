@@ -126,7 +126,14 @@ def theme_id(key, p):
 
 # La misma unidad en claro y oscuro: un solo tema de T3 Code con la otra apariencia como variante (sigue al sistema).
 # EVA-00 y su prototipo no tienen version oscura normal, asi que su oscuro es el OLED. Los demas OLED quedan como temas propios.
-PAIRS = {"eva-00": "eva-00-oled", "eva-00-prototype": "eva-00-prototype-oled", "eva-01": "eva-01-light", "eva-02": "eva-02-light", "eva-08": "eva-08-light"}
+PAIRS = {
+    "eva-00": "eva-00-oled",
+    "eva-00-prototype": "eva-00-prototype-oled",
+    "eva-01": "eva-01-light",
+    "eva-02": "eva-02-light",
+    "eva-08": "eva-08-light",
+    "eva-mark06": "eva-mark06-dark",
+}
 
 
 def themes():

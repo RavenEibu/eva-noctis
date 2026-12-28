@@ -4,24 +4,24 @@
 [colors]
 foreground = "#000000"
 background = "#ffffff"
-cursor_bg = "#a82800"
+cursor_bg = "#8b4106"
 cursor_fg = "#ffffff"
-cursor_border = "#a82800"
+cursor_border = "#8b4106"
 selection_fg = "#000000"
-selection_bg = "#b098f7"
-ansi = ["#2a2d40", "#af1030", "#0b653a", "#943d00", "#284acd", "#7d10d5", "#066174", "#4e5677"]
-brights = ["#535770", "#b10e27", "#1b643f", "#8a4400", "#1544e3", "#7a00e5", "#155e6b", "#595959"]
+selection_bg = "#b2c3d1"
+ansi = ["#1e2d3d", "#90100f", "#061c12", "#914200", "#1245aa", "#6e2f73", "#025f66", "#415b72"]
+brights = ["#495a6b", "#9b1a2c", "#13643a", "#8b4506", "#2150b7", "#8e3579", "#125f81", "#595959"]
 
 [colors.tab_bar]
 background = "#ffffff"
 
 [colors.tab_bar.active_tab]
-bg_color = "#6a3df0"
+bg_color = "#174a76"
 fg_color = "#ffffff"
 
 [colors.tab_bar.inactive_tab]
 bg_color = "#ffffff"
-fg_color = "#3a5bd9"
+fg_color = "#13497a"
 
 [metadata]
 name = "Noctis-EVA-Mark06-HC"

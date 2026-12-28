@@ -1,7 +1,7 @@
 {
   "name": "eva-noctis",
   "displayName": "EVA Noctis",
-  "description": "Thirty vivid themes inspired by Rebuild of Evangelion, the MAGI system, NERV, SEELE, the A.T. Field, Instrumentality, Terminal Dogma, the Angels and the berserk EVA-01, with high contrast and true-black OLED variants, built on the Noctis theme family.",
+  "description": "Thirty-eight vivid themes inspired by Neon Genesis Evangelion (TV & EoE), Rebuild of Evangelion, the Angels, MAGI, NERV and SEELE, with high contrast, true-black OLED and color-vision-friendly variants, built on the Noctis theme family.",
   "version": "0.10.0",
   "publisher": "RavenEibu",
   "license": "MIT",
@@ -23,6 +23,7 @@
     "dark",
     "eva",
     "evangelion",
+    "evangelion-tv",
     "geofront",
     "ghostty",
     "high-contrast",
@@ -30,15 +31,19 @@
     "iterm2",
     "kitty",
     "konsole",
+    "leliel",
     "light",
     "light-theme",
     "magi",
+    "mass-production",
     "neon",
     "nerv",
     "noctis",
+    "oled",
     "orange",
     "purple",
     "ramiel",
+    "rebuild",
     "seele",
     "tabris",
     "terminal",
@@ -57,19 +62,14 @@
   "contributes": {
     "themes": [
       {
-        "label": "Noctis (EVA-00)",
-        "uiTheme": "vs",
-        "path": "./themes/eva-00.json"
-      },
-      {
         "label": "Noctis (EVA-01)",
         "uiTheme": "vs-dark",
         "path": "./themes/eva-01.json"
       },
       {
-        "label": "Noctis (EVA-01 Berserk)",
+        "label": "Noctis (EVA-01 TV)",
         "uiTheme": "vs-dark",
-        "path": "./themes/eva-01-berserk.json"
+        "path": "./themes/eva-01-tv.json"
       },
       {
         "label": "Noctis (EVA-02)",
@@ -77,9 +77,19 @@
         "path": "./themes/eva-02.json"
       },
       {
+        "label": "Noctis (EVA-02 Beast)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/eva-02-beast.json"
+      },
+      {
         "label": "Noctis (EVA-03)",
         "uiTheme": "vs-dark",
         "path": "./themes/eva-03.json"
+      },
+      {
+        "label": "Noctis (EVA-05)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/eva-05.json"
       },
       {
         "label": "Noctis (EVA-08)",
@@ -92,9 +102,29 @@
         "path": "./themes/eva-13.json"
       },
       {
+        "label": "Noctis (EVA-00)",
+        "uiTheme": "vs",
+        "path": "./themes/eva-00.json"
+      },
+      {
+        "label": "Noctis (EVA-00 Prototype)",
+        "uiTheme": "vs",
+        "path": "./themes/eva-00-prototype.json"
+      },
+      {
         "label": "Noctis (EVA Mark.06)",
         "uiTheme": "vs",
         "path": "./themes/eva-mark06.json"
+      },
+      {
+        "label": "Noctis (EVA Mark.06 Dark)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/eva-mark06-dark.json"
+      },
+      {
+        "label": "Noctis (Mass Production)",
+        "uiTheme": "vs",
+        "path": "./themes/mass-production.json"
       },
       {
         "label": "Noctis (MAGI)",
@@ -110,16 +140,6 @@
         "label": "Noctis (SEELE)",
         "uiTheme": "vs-dark",
         "path": "./themes/seele.json"
-      },
-      {
-        "label": "Noctis (NERV High Contrast)",
-        "uiTheme": "hc-black",
-        "path": "./themes/nerv-hc.json"
-      },
-      {
-        "label": "Noctis (EVA Mark.06 High Contrast)",
-        "uiTheme": "hc-light",
-        "path": "./themes/eva-mark06-hc.json"
       },
       {
         "label": "Noctis (A.T. Field)",
@@ -147,6 +167,11 @@
         "path": "./themes/sachiel.json"
       },
       {
+        "label": "Noctis (EVA-01 Berserk)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/eva-01-berserk.json"
+      },
+      {
         "label": "Noctis (EVA-01 Light)",
         "uiTheme": "vs",
         "path": "./themes/eva-01-light.json"
@@ -172,6 +197,16 @@
         "path": "./themes/tabris.json"
       },
       {
+        "label": "Noctis (NERV High Contrast)",
+        "uiTheme": "hc-black",
+        "path": "./themes/nerv-hc.json"
+      },
+      {
+        "label": "Noctis (EVA Mark.06 High Contrast)",
+        "uiTheme": "hc-light",
+        "path": "./themes/eva-mark06-hc.json"
+      },
+      {
         "label": "Noctis (EVA-01 OLED)",
         "uiTheme": "vs-dark",
         "path": "./themes/eva-01-oled.json"
@@ -192,19 +227,29 @@
         "path": "./themes/eva-00-oled.json"
       },
       {
+        "label": "Noctis (EVA-00 Prototype OLED)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/eva-00-prototype-oled.json"
+      },
+      {
+        "label": "Noctis (EVA-08 OLED)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/eva-08-oled.json"
+      },
+      {
+        "label": "Noctis (Ramiel OLED)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/ramiel-oled.json"
+      },
+      {
         "label": "Noctis (Lilith OLED)",
         "uiTheme": "vs-dark",
         "path": "./themes/lilith-oled.json"
       },
       {
-        "label": "Noctis (EVA-00 Prototype)",
-        "uiTheme": "vs",
-        "path": "./themes/eva-00-prototype.json"
-      },
-      {
-        "label": "Noctis (EVA-00 Prototype OLED)",
+        "label": "Noctis (Leliel OLED)",
         "uiTheme": "vs-dark",
-        "path": "./themes/eva-00-prototype-oled.json"
+        "path": "./themes/leliel-oled.json"
       }
     ]
   },
