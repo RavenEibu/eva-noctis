@@ -1,10 +1,6 @@
 <p align="center">
   <a href="https://raveneibu.github.io/#project-eva-noctis">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset=".github/banner-dark.png">
-      <source media="(prefers-color-scheme: light)" srcset=".github/banner-light.png">
-      <img src=".github/banner-dark.png" width="100%" alt="EVA Noctis: 28 Evangelion-inspired color themes including 5 pure-black OLED variants">
-    </picture>
+    <img src=".github/banner.png" width="100%" alt="EVA Noctis: color themes for VS Code and terminals, inspired by Evangelion">
   </a>
 </p>
 
