@@ -1,3 +1,16 @@
+<p align="center">
+  <a href="https://raveneibu.github.io/#project-eva-noctis">
+    <img src=".github/banner.png" width="100%" alt="EVA Noctis: color themes for VS Code and terminals, inspired by Evangelion">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/PIX--01-Visuals_%26_Themes-FF3B30?style=flat-square&labelColor=0A0604" alt="PIX-01"></a>
+  <img src="https://img.shields.io/badge/platform-VS_Code_%2B_Terminals-3B2318?style=flat-square&labelColor=0A0604" alt="Platform">
+  <img src="https://img.shields.io/badge/stack-28_Themes_%C2%B7_5_OLED-3B2318?style=flat-square&labelColor=0A0604" alt="Stack">
+  <img src="https://img.shields.io/github/license/RavenEibu/eva-noctis?style=flat-square&labelColor=0A0604&color=3B2318" alt="License">
+</p>
+
 # EVA Noctis
 
 Thirty vivid color themes inspired by the Evangelion units of the *Rebuild* films, the MAGI supercomputer interface, NERV, SEELE, the A.T. Field, Instrumentality, Terminal Dogma, the Angels and light counterparts of the main units, built on top of the excellent [Noctis](https://github.com/liviuschera/noctis) theme family by Liviu Schera.
@@ -292,3 +305,15 @@ Colors are a matter of taste, and the palettes are a loose interpretation of eac
 ## Disclaimer
 
 This is an unofficial fan project. It is not affiliated with, endorsed by, or sponsored by Khara, Studio Ghibli, or the rights holders of *Neon Genesis Evangelion* or *Rebuild of Evangelion*. Unit names are used only to describe the color inspiration.
+
+---
+
+<p align="center">
+  <a href="https://ko-fi.com/raveneibu"><img src="https://img.shields.io/badge/Ko--fi-Support_in_USD-FF9830?style=for-the-badge&logo=ko-fi&logoColor=FFF0DD&labelColor=0A0604" alt="Support on Ko-fi (USD)"></a>
+  &nbsp;
+  <a href="https://cafecito.app/raveneibu"><img src="https://img.shields.io/badge/Cafecito-Argentina_(ARS)-50FF60?style=for-the-badge&logo=buymeacoffee&logoColor=FFF0DD&labelColor=0A0604" alt="Apoyar en Cafecito (ARS)"></a>
+</p>
+
+<p align="center">
+  Built by <strong>Agustín Arce Martínez</strong> (<code>@RavenEibu</code>) &nbsp;·&nbsp; <a href="https://raveneibu.github.io/"><strong>Portfolio &amp; CV</strong></a>
+</p>
