@@ -74,6 +74,11 @@
         "path": "./themes/eva-03.json"
       },
       {
+        "label": "Noctis (EVA-03 TV)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/eva-03-tv.json"
+      },
+      {
         "label": "Noctis (EVA-05)",
         "uiTheme": "vs-dark",
         "path": "./themes/eva-05.json"
@@ -157,6 +162,11 @@
         "label": "Noctis (EVA-01 Berserk)",
         "uiTheme": "vs-dark",
         "path": "./themes/eva-01-berserk.json"
+      },
+      {
+        "label": "Noctis (EVA-01 Berserk TV)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/eva-01-berserk-tv.json"
       },
       {
         "label": "Noctis (EVA-01 Light)",

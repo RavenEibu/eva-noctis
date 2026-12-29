@@ -2,7 +2,18 @@
 
 The palettes are also available for [T3 Code](https://github.com/pingdotgg/t3code), on desktop and web, in [`t3code/themes`](https://github.com/RavenEibu/eva-noctis/tree/main/t3code/themes). They are not part of the VS Code extension, so get them from the repository.
 
-The 38 themes are packed in 32 files. EVA-00, EVA-00 Prototype, EVA-01, EVA-02, EVA-08 and EVA Mark.06 hold a light and a dark version in one file, and T3 Code switches between them with your system. The dark side of the two EVA-00 themes is their OLED version.
+The 40 themes are packed in 32 files, the most that T3 Code reads. Eight files hold a light and a dark theme, and T3 Code switches between them with your system:
+
+| File | Light | Dark |
+| --- | --- | --- |
+| `noctis-eva-00` | EVA-00 | EVA-00 OLED |
+| `noctis-eva-00-prototype` | EVA-00 Prototype | EVA-00 Prototype OLED |
+| `noctis-eva-01` | EVA-01 Light | EVA-01 |
+| `noctis-eva-02` | EVA-02 Light | EVA-02 |
+| `noctis-eva-08` | EVA-08 Light | EVA-08 |
+| `noctis-eva-mark06` | EVA Mark.06 | EVA Mark.06 Dark |
+| `noctis-geofront` | Geofront | Terminal Dogma |
+| `noctis-nerv-hc` | EVA Mark.06 High Contrast | NERV High Contrast |
 
 ## Install
 
@@ -27,7 +38,7 @@ Choose another theme in Settings > Appearance, then delete `~/.t3/userdata/theme
 
 ## Update from an earlier version
 
-Some themes that used to have their own file are now inside a pair. Delete these if you have them: `noctis-eva-00-oled.json`, `noctis-eva-00-prototype-oled.json`, `noctis-eva-01-light.json`, `noctis-eva-02-light.json`, `noctis-eva-08-light.json` and `noctis-eva-mark06-dark.json`.
+Some themes that used to have their own file are now inside a pair. Delete these if you have them: `noctis-eva-00-oled.json`, `noctis-eva-00-prototype-oled.json`, `noctis-eva-01-light.json`, `noctis-eva-02-light.json`, `noctis-eva-08-light.json`, `noctis-eva-mark06-dark.json`, `noctis-eva-mark06-hc.json` and `noctis-terminal-dogma.json`.
 
 ## What they cover
 

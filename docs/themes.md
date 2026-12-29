@@ -7,7 +7,8 @@ One short entry per theme: where it comes from, what it takes from there and whe
 | If you want | Try |
 | --- | --- |
 | The signature look | EVA-01, with EVA-00 as its light pair |
-| A calmer dark theme | EVA-01 TV, EVA-03 or Sachiel |
+| A calmer dark theme | EVA-01 TV, EVA-03 TV or Sachiel |
+| The TV series and *Rebuild* versions of the same unit | EVA-01, EVA-01 Berserk or EVA-03, each with its `TV` theme |
 | A light theme that stays neutral | EVA-00, Mass Production or Tabris |
 | A dark and a light version of the same unit | EVA-01, EVA-02, EVA-08 or EVA Mark.06 |
 | True black for an OLED screen | Any of the nine themes ending in `OLED` |
@@ -41,11 +42,19 @@ The 1995 Unit-01: the same purple, green and orange in a quieter key.
 
 ### EVA-01 Berserk
 
-**Origin:** TV / EoE
+**Origin:** Rebuild
 
-A mood rather than a paint scheme: Unit-01 out of control, in violet and blood red. The yellow is a design choice, not a color of the unit.
+Unit-01 as it awakens in *Evangelion: 2.0*: its eyes and the green and yellow parts of its armor turn red, the collar stays orange and an arm of light replaces the one it lost.
 
-**Good for:** very dark rooms, for people who like red keywords.
+**Good for:** very dark rooms, for people who like red keywords and warm strings.
+
+### EVA-01 Berserk TV
+
+**Origin:** TV
+
+Unit-01 out of control in the 1995 series: emerald eyes, brown skin under broken purple armor, an orange collar and blood.
+
+**Good for:** a warm, near-black theme with green strings and a green cursor.
 
 ### EVA-02
 
@@ -67,9 +76,17 @@ Unit-02 in Beast mode, from *Evangelion: 2.0*, when the released restraints stan
 
 **Origin:** Rebuild
 
-Unit-03: black or midnight blue armor with white trim, plus the dark red face plate of *Rebuild*.
+Unit-03 in *Evangelion: 2.0*: very dark slate blue armor with white and red details.
 
 **Good for:** a sober blue dark theme.
+
+### EVA-03 TV
+
+**Origin:** TV
+
+Unit-03 in the 1995 series: black, or midnight blue, with white trim and a little red.
+
+**Good for:** a quiet black and white theme with muted colors. Its light status bar follows the white trim.
 
 ### EVA-05
 

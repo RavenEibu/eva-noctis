@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Noctis (EVA-01 Berserk TV)",
+      "foreground": "#ece5de",
+      "background": "#0f0a09",
+      "cursorColor": "#22d977",
+      "selectionBackground": "#163a24",
+      "black": "#3f2d29",
+      "brightBlack": "#6e5a53",
+      "red": "#e73a48",
+      "brightRed": "#e76a69",
+      "green": "#7ae388",
+      "brightGreen": "#6edda8",
+      "yellow": "#e48b2d",
+      "brightYellow": "#fcc079",
+      "blue": "#645acf",
+      "brightBlue": "#498dfa",
+      "purple": "#bb589c",
+      "brightPurple": "#ed9fdb",
+      "cyan": "#81c8cf",
+      "brightCyan": "#adf5ff",
+      "white": "#d9cfc6",
+      "brightWhite": "#ffffff"
+    }
+  ]
+}

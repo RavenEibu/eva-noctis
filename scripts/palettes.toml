@@ -171,6 +171,40 @@ support = "#64def2"
 misc = "#f082c4"
 invalid = "#ff384a"
 
+# EVA-03 TV (serie): negro con blanco, azul medianoche y detalles rojo oscuro; barra de estado clara como los bordes blancos
+[eva-03-tv]
+name = "Noctis (EVA-03 TV)"
+type = "dark"
+base = "noctis"
+bg = "#08090d"
+side = "#040508"
+text = "#eef1f5"
+accent = "#b4bfd2"
+accent2 = "#f4f7fb"
+status = "#cbd3df"
+status_fg = "#0a0c12"
+select = "#8d99b84d"
+slug = "Noctis-EVA-03-TV"
+ansi = [
+  "#1a1d26", "#d64757", "#86caaa", "#f8c781", "#6f8fd9", "#c478a8", "#74c4da", "#d5dbe5",
+  "#555d6e", "#ea8185", "#a7d9b8", "#e4e6b7", "#b9c5ff", "#d17eb3", "#bff1f8", "#ffffff",
+]
+[eva-03-tv.tokens]
+comment = "#747b8a"
+text = "#eef1f5"
+keyword = "#c2344f"
+variable = "#e8e2e2"
+annotation = "#c08a80"
+constant = "#d6d2a3"
+tag = "#e08b94"
+string = "#8ad6d5"
+interp = "#78a890"
+number = "#8e86cd"
+function = "#87a3e1"
+support = "#8fb9c0"
+misc = "#c1a3d1"
+invalid = "#ff4053"
+
 # EVA-05 Provisional (Rebuild 2.0): verde bosque oscuro + visor amarillo brillante
 [eva-05]
 name = "Noctis (EVA-05)"
@@ -708,39 +742,73 @@ support = "#5cd9c5"
 misc = "#e882b8"
 invalid = "#ff3030"
 
-# EVA-01 Berserk (TV/EoE): violeta casi negro, rojo sangre y acentos amarillo ácido (oscuro)
+# EVA-01 Berserk (Rebuild 2.0): violeta casi negro; los verdes y amarillos de la armadura pasan a rojo; naranja del cuello y del brazo de luz
 [eva-01-berserk]
 name = "Noctis (EVA-01 Berserk)"
 type = "dark"
 base = "noctis"
-bg = "#07030a"
-side = "#040107"
-text = "#eee4f7"
+bg = "#0e0413"
+side = "#07020a"
+text = "#f3e6f2"
 accent = "#7a2cff"
-accent2 = "#e6ff00"
+accent2 = "#ff2433"
 status = "#a30f1c"
 status_fg = "#ffffff"
-select = "#e6ff0033"
+select = "#ff243340"
 slug = "Noctis-EVA-01-Berserk"
 ansi = [
-  "#170c24", "#ff2a3a", "#9cff2e", "#ffb020", "#6a2cd6", "#ff3d8a", "#40d8c0", "#d5c6e8",
-  "#4a3468", "#ff5a66", "#c4ff6a", "#f0ff3a", "#a985ff", "#ff7ab0", "#7be8d4", "#ffffff",
+  "#1d0b24", "#e9202f", "#9ef29d", "#f3ab43", "#4e4fe4", "#cf52ba", "#77d4e2", "#dccbe4",
+  "#553a68", "#f15d67", "#92f3c0", "#faca82", "#946dd9", "#e57ed0", "#b3f7fe", "#ffffff",
 ]
 [eva-01-berserk.tokens]
-comment = "#7a5f96"
-text = "#eee4f7"
-keyword = "#ff2a3a"
-variable = "#ff7a1a"
-annotation = "#ff5a3a"
-constant = "#ffb020"
-tag = "#ff1f5a"
-string = "#9cff2e"
-interp = "#6fd12a"
-number = "#a06cff"
-function = "#c19cff"
-support = "#40d8c0"
-misc = "#7a8cff"
+comment = "#80608f"
+text = "#f3e6f2"
+keyword = "#fb1838"
+variable = "#edcfbf"
+annotation = "#ff6a4a"
+constant = "#f3802d"
+tag = "#db3d70"
+string = "#e8aa53"
+interp = "#d98f35"
+number = "#994fe3"
+function = "#c591e8"
+support = "#9fd3ed"
+misc = "#6f83fc"
 invalid = "#ff1f3d"
+
+# EVA-01 Berserk TV (serie): ojos verde esmeralda, rojo sangre, naranja del cuello y piel marrón sobre negro cálido
+[eva-01-berserk-tv]
+name = "Noctis (EVA-01 Berserk TV)"
+type = "dark"
+base = "noctis"
+bg = "#0f0a09"
+side = "#080505"
+text = "#ece5de"
+accent = "#7f55c8"
+accent2 = "#22d977"
+status = "#4a2a78"
+status_fg = "#ffffff"
+select = "#22d97733"
+slug = "Noctis-EVA-01-Berserk-TV"
+ansi = [
+  "#231917", "#e73a48", "#7ae388", "#e48b2d", "#645acf", "#bb589c", "#81c8cf", "#d9cfc6",
+  "#5f4e48", "#e76a69", "#6edda8", "#fcc079", "#498dfa", "#ed9fdb", "#adf5ff", "#ffffff",
+]
+[eva-01-berserk-tv.tokens]
+comment = "#86726a"
+text = "#ece5de"
+keyword = "#e12b43"
+variable = "#eabf9c"
+annotation = "#cc7a50"
+constant = "#e4892c"
+tag = "#b65279"
+string = "#29d889"
+interp = "#28a868"
+number = "#977bf1"
+function = "#c4a3fd"
+support = "#6ec6d7"
+misc = "#d580c4"
+invalid = "#ff2f42"
 
 # ---------- Light pairs of the Evas and Angels ----------
 [eva-01-light]

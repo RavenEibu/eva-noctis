@@ -1,7 +1,9 @@
 # Changelog
 
 ## 1.0.0
-- First stable release. Theme names, terminal file names, installer flags and variables, and each theme's main hue now follow the policy in the README's "Stability and support" section. No theme colors changed since 0.10.1.
+- First stable release. Theme names, terminal file names, installer flags and variables, and each theme's main hue now follow the policy in the README's "Stability and support" section.
+- 40 themes. Two units now have one theme per version: **EVA-01 Berserk** follows *Rebuild* and has new colors, **EVA-01 Berserk TV** follows the series, **EVA-03** (*Rebuild*) stays as it was, and **EVA-03 TV** follows the series. The three new palettes are rated ✅ for the three types of color blindness.
+- T3 Code: Terminal Dogma is now the dark side of Geofront, and EVA Mark.06 High Contrast the light side of NERV High Contrast, so all 40 themes fit in its 32 files.
 - Documentation: a [page for each terminal](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md), an entry for each [theme](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md), [T3 Code](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md) and [troubleshooting](https://github.com/RavenEibu/eva-noctis/blob/main/docs/troubleshooting.md).
 - Theme descriptions were checked against EvaWiki, the Evangelion Fandom wiki and Wikipedia, and several were corrected. Angels are now labeled by the series whose numbering they use.
 - The disclaimer names the current rights holder, khara, inc.

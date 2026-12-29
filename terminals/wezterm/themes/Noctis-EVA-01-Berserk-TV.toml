@@ -1,0 +1,29 @@
+# Noctis (EVA-01 Berserk TV)
+# EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+
+[colors]
+foreground = "#ece5de"
+background = "#0f0a09"
+cursor_bg = "#22d977"
+cursor_fg = "#0f0a09"
+cursor_border = "#22d977"
+selection_fg = "#ece5de"
+selection_bg = "#163a24"
+ansi = ["#3f2d29", "#e73a48", "#7ae388", "#e48b2d", "#645acf", "#bb589c", "#81c8cf", "#d9cfc6"]
+brights = ["#6e5a53", "#e76a69", "#6edda8", "#fcc079", "#498dfa", "#ed9fdb", "#adf5ff", "#ffffff"]
+
+[colors.tab_bar]
+background = "#080505"
+
+[colors.tab_bar.active_tab]
+bg_color = "#7f55c8"
+fg_color = "#ffffff"
+
+[colors.tab_bar.inactive_tab]
+bg_color = "#0f0a09"
+fg_color = "#c4a3fd"
+
+[metadata]
+name = "Noctis-EVA-01-Berserk-TV"
+author = "RavenEibu"
+origin_url = "https://github.com/RavenEibu/eva-noctis"

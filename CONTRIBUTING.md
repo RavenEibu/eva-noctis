@@ -10,7 +10,7 @@ python3 scripts/accessibility.py    # ANSI colors that look alike; add --write t
 ```
 
 ## Changing or adding a palette
-1. Edit `scripts/palettes.toml` (a variant can `extends` another palette and override only what changes). Register new palettes in `package.json`, update counts in `scripts/package.py` and add a row in `README.md`.
+1. Edit `scripts/palettes.toml` (a variant can `extends` another palette and override only what changes). Register new palettes in `package.json`, update counts in `scripts/package.py` and the docs, and add a row in `README.md`. T3 Code reads at most 32 files, so a new theme there needs a light/dark partner in `PAIRS` (`scripts/t3code.py`).
 2. Run `bash scripts/build_all.sh`. Text colors are adjusted automatically to the contrast targets, and `scripts/palettes_preview.py` regenerates `images/palettes/*.png` and `docs/palettes.html` with zero external dependencies; packaging fails if a target is missed.
 3. Commit the regenerated `themes/`, `terminals/`, `t3code/`, `images/palettes/`, `docs/palettes.html`, `docs/color-vision.md` and `README.md` together with the palette change.
 

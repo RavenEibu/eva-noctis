@@ -15,7 +15,7 @@
 
 Thirty-eight vivid color themes inspired by *Neon Genesis Evangelion* (TV & *The End of Evangelion*), *Rebuild of Evangelion*, the Angels, the MAGI supercomputer interface, NERV, SEELE, the A.T. Field, Instrumentality and Terminal Dogma, built on top of the excellent [Noctis](https://github.com/liviuschera/noctis) theme family by Liviu Schera.
 
-Noctis is loved for its carefully balanced syntax highlighting and clear diagnostics. EVA Noctis keeps that structure and combines palettes drawn from the TV series and *Rebuild* with strict WCAG contrast targets and color-vision accessibility (21 triple-✅ themes plus an achromatopsia-friendly grayscale OLED theme).
+Noctis is loved for its carefully balanced syntax highlighting and clear diagnostics. EVA Noctis keeps that structure and combines palettes drawn from the TV series and *Rebuild* with strict WCAG contrast targets and color-vision accessibility (24 triple-✅ themes plus an achromatopsia-friendly grayscale OLED theme).
 
 **Documentation:** [Themes one by one and how to choose](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md) · [Terminals](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md) · [T3 Code](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md) · [Color vision](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md) · [Troubleshooting](https://github.com/RavenEibu/eva-noctis/blob/main/docs/troubleshooting.md) · [Contributing](https://github.com/RavenEibu/eva-noctis/blob/main/CONTRIBUTING.md) · [Changelog](https://github.com/RavenEibu/eva-noctis/blob/main/CHANGELOG.md)
 
@@ -29,12 +29,14 @@ Each swatch strip shows `bg · side · text · accent · cursor · keyword · st
 | **Noctis (EVA-00 Prototype)** | Light | Rebuild / TV | Ochre yellow, warm white, green dome and red lens | ![Noctis (EVA-00 Prototype)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-00-prototype.png) | `#f3f2ee` `#262016` `#2c7a70` |
 | **Noctis (EVA-01)** | Dark | Rebuild | Deep violet, vibrant neon green and orange | ![Noctis (EVA-01)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01.png) | `#0d0620` `#ece4ff` `#39ff14` |
 | **Noctis (EVA-01 TV)** | Dark | TV | 1995 classic deeper violet, emerald green and golden amber | ![Noctis (EVA-01 TV)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-tv.png) | `#151024` `#e3ddf0` `#ed9827` |
-| **Noctis (EVA-01 Berserk)** | Dark | TV / EoE | Near-black violet, blood red and acid yellow accents | ![Noctis (EVA-01 Berserk)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-berserk.png) | `#07030a` `#eee4f7` `#e6ff00` |
+| **Noctis (EVA-01 Berserk)** | Dark | Rebuild | Violet black with red eyes and trim, and a light orange arm | ![Noctis (EVA-01 Berserk)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-berserk.png) | `#0e0413` `#f3e6f2` `#ff2433` |
+| **Noctis (EVA-01 Berserk TV)** | Dark | TV | Warm black with emerald eyes, blood red and orange collar | ![Noctis (EVA-01 Berserk TV)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-berserk-tv.png) | `#0f0a09` `#ece5de` `#22d977` |
 | **Noctis (EVA-01 Light)** | Light | Rebuild | Lavender white, deep violet and green | ![Noctis (EVA-01 Light)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-light.png) | `#f4f0ff` `#1e1238` `#1f9d2b` |
 | **Noctis (EVA-02)** | Dark | Rebuild / TV | Crimson red, orange and yellow | ![Noctis (EVA-02)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-02.png) | `#150409` `#ffe9e4` `#ffe100` |
 | **Noctis (EVA-02 Beast)** | Dark | Rebuild | Crimson red, blue-green restraints and golden yellow | ![Noctis (EVA-02 Beast)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-02-beast.png) | `#18050a` `#f7ebe8` `#f4c843` |
 | **Noctis (EVA-02 Light)** | Light | Rebuild / TV | Warm white, coral red and amber | ![Noctis (EVA-02 Light)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-02-light.png) | `#fff4f1` `#3a0d10` `#ba8400` |
-| **Noctis (EVA-03)** | Dark | Rebuild | Near-black navy armor, steel blue, white trim and dark red | ![Noctis (EVA-03)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-03.png) | `#0a1220` `#dae3ed` `#ff4554` |
+| **Noctis (EVA-03)** | Dark | Rebuild | Slate blue armor, steel blue, white trim and red details | ![Noctis (EVA-03)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-03.png) | `#0a1220` `#dae3ed` `#ff4554` |
+| **Noctis (EVA-03 TV)** | Dark | TV | Black and white, with midnight blue and dark red | ![Noctis (EVA-03 TV)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-03-tv.png) | `#08090d` `#eef1f5` `#f4f7fb` |
 | **Noctis (EVA-05)** | Dark | Rebuild | Green limbs, dark forest background and glowing yellow visor | ![Noctis (EVA-05)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-05.png) | `#07140b` `#e2f2e6` `#f2e63c` |
 | **Noctis (EVA-08)** | Dark | Rebuild | Pink armor, white trim, yellow details and eight neon green eyes | ![Noctis (EVA-08)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-08.png) | `#16051a` `#ffe8f8` `#36e88c` |
 | **Noctis (EVA-08 Light)** | Light | Rebuild | Pale pink, fuchsia and green eyes | ![Noctis (EVA-08 Light)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-08-light.png) | `#fff0f8` `#380a28` `#148554` |
@@ -64,7 +66,7 @@ Each swatch strip shows `bg · side · text · accent · cursor · keyword · st
 | **Noctis (Lilith OLED)** | OLED | TV / EoE | 2nd Angel: pure black, white body, blood red and purple SEELE mask | ![Noctis (Lilith OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/lilith-oled.png) | `#000000` `#eae4dc` `#f2ead8` |
 | **Noctis (Leliel OLED)** | OLED | TV | 12th Angel: 9-step luminance grayscale on pure black (achromatopsia-friendly) | ![Noctis (Leliel OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/leliel-oled.png) | `#000000` `#f5f5f5` `#b8b8b8` |
 
-16 dark themes, 11 light themes, 2 high contrast themes and 9 OLED themes, so you always have a match for your system appearance.
+18 dark themes, 11 light themes, 2 high contrast themes and 9 OLED themes, so you always have a match for your system appearance.
 
 *Origin* says which version of Evangelion each theme follows: the TV series, *The End of Evangelion* (EoE) or *Rebuild*. *Lore* marks places, organizations and concepts. [Themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md) has a short entry for each one and a table to help you choose.
 
@@ -145,7 +147,7 @@ Add `--dry-run` to see what the installer would change, or `--help` for every op
 
 ## T3 Code themes
 
-All 38 palettes are also available for [T3 Code](https://github.com/pingdotgg/t3code), packed in 32 files with light and dark pairs that follow your system. See [T3 Code themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md).
+All 40 palettes are also available for [T3 Code](https://github.com/pingdotgg/t3code), packed in 32 files with light and dark pairs that follow your system. See [T3 Code themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md).
 
 ## Color vision deficiency
 
@@ -159,6 +161,7 @@ Every theme keeps the same text contrast for everyone, but color blindness chang
 | EVA-02 | ✅ | ⚠️ | ❌ |
 | EVA-02 Beast | ✅ | ✅ | ✅ |
 | EVA-03 | ✅ | ✅ | ✅ |
+| EVA-03 TV | ✅ | ✅ | ✅ |
 | EVA-05 | ✅ | ✅ | ✅ |
 | EVA-08 | ✅ | ✅ | ✅ |
 | EVA-13 | ✅ | ✅ | ✅ |
@@ -175,7 +178,8 @@ Every theme keeps the same text contrast for everyone, but color blindness chang
 | Terminal Dogma | ⚠️ | ❌ | ⚠️ |
 | Ramiel | ✅ | ✅ | ✅ |
 | Sachiel | ✅ | ✅ | ✅ |
-| EVA-01 Berserk | ✅ | ✅ | ⚠️ |
+| EVA-01 Berserk | ✅ | ✅ | ✅ |
+| EVA-01 Berserk TV | ✅ | ✅ | ✅ |
 | EVA-01 Light | ❌ | ❌ | ⚠️ |
 | EVA-02 Light | ⚠️ | ❌ | ✅ |
 | EVA-08 Light | ✅ | ✅ | ✅ |
@@ -194,9 +198,9 @@ Every theme keeps the same text contrast for everyone, but color blindness chang
 | Leliel OLED | ✅ | ✅ | ✅ |
 
 Recommended per type:
-- **Protanopia**: EVA-01, EVA-01 TV, EVA-02, EVA-02 Beast, EVA-03, EVA-05, EVA-08, EVA-13, EVA-00 Prototype, EVA Mark.06, EVA Mark.06 Dark, Mass Production, MAGI, Ramiel, Sachiel, EVA-01 Berserk, EVA-08 Light, Tabris, NERV High Contrast, EVA Mark.06 High Contrast, EVA-01 OLED, MAGI OLED, EVA-02 OLED, EVA-00 Prototype OLED, EVA-08 OLED, Ramiel OLED, Lilith OLED, Leliel OLED.
-- **Deuteranopia**: EVA-01 TV, EVA-02 Beast, EVA-03, EVA-05, EVA-08, EVA-13, EVA-00 Prototype, EVA Mark.06, EVA Mark.06 Dark, Mass Production, Ramiel, Sachiel, EVA-01 Berserk, EVA-08 Light, Tabris, NERV High Contrast, EVA Mark.06 High Contrast, EVA-00 Prototype OLED, EVA-08 OLED, Ramiel OLED, Lilith OLED, Leliel OLED.
-- **Tritanopia**: EVA-01, EVA-01 TV, EVA-02 Beast, EVA-03, EVA-05, EVA-08, EVA-13, EVA-00 Prototype, EVA Mark.06, EVA Mark.06 Dark, Mass Production, Ramiel, Sachiel, EVA-02 Light, EVA-08 Light, Tabris, NERV High Contrast, EVA Mark.06 High Contrast, EVA-01 OLED, EVA-00 OLED, EVA-00 Prototype OLED, EVA-08 OLED, Ramiel OLED, Lilith OLED, Leliel OLED.
+- **Protanopia**: EVA-01, EVA-01 TV, EVA-02, EVA-02 Beast, EVA-03, EVA-03 TV, EVA-05, EVA-08, EVA-13, EVA-00 Prototype, EVA Mark.06, EVA Mark.06 Dark, Mass Production, MAGI, Ramiel, Sachiel, EVA-01 Berserk, EVA-01 Berserk TV, EVA-08 Light, Tabris, NERV High Contrast, EVA Mark.06 High Contrast, EVA-01 OLED, MAGI OLED, EVA-02 OLED, EVA-00 Prototype OLED, EVA-08 OLED, Ramiel OLED, Lilith OLED, Leliel OLED.
+- **Deuteranopia**: EVA-01 TV, EVA-02 Beast, EVA-03, EVA-03 TV, EVA-05, EVA-08, EVA-13, EVA-00 Prototype, EVA Mark.06, EVA Mark.06 Dark, Mass Production, Ramiel, Sachiel, EVA-01 Berserk, EVA-01 Berserk TV, EVA-08 Light, Tabris, NERV High Contrast, EVA Mark.06 High Contrast, EVA-00 Prototype OLED, EVA-08 OLED, Ramiel OLED, Lilith OLED, Leliel OLED.
+- **Tritanopia**: EVA-01, EVA-01 TV, EVA-02 Beast, EVA-03, EVA-03 TV, EVA-05, EVA-08, EVA-13, EVA-00 Prototype, EVA Mark.06, EVA Mark.06 Dark, Mass Production, Ramiel, Sachiel, EVA-01 Berserk, EVA-01 Berserk TV, EVA-02 Light, EVA-08 Light, Tabris, NERV High Contrast, EVA Mark.06 High Contrast, EVA-01 OLED, EVA-00 OLED, EVA-00 Prototype OLED, EVA-08 OLED, Ramiel OLED, Lilith OLED, Leliel OLED.
 <!-- cvd:end -->
 
 **Leliel OLED** separates its 9 syntax roles by luminance alone (a grayscale staircase on `#000000`) for achromatopsia; for all other themes, the contrast contract and the two high contrast themes are the best option. The ratings are informative and are regenerated from the palettes (`python3 scripts/accessibility.py --write`).

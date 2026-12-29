@@ -109,7 +109,8 @@ class PaletteDataTests(unittest.TestCase):
             "eva-00-prototype", "eva-00-prototype-oled", "eva-03", "eva-mark06", "eva-mark06-hc",
             "eva-mark06-dark", "eva-05", "eva-08", "eva-08-light", "eva-08-oled", "eva-13",
             "eva-01-tv", "eva-02-beast", "mass-production", "ramiel", "ramiel-oled",
-            "sachiel", "tabris", "lilith-oled", "leliel-oled", "nerv-hc",
+            "sachiel", "tabris", "lilith-oled", "leliel-oled", "nerv-hc", "eva-01-berserk", "eva-01-berserk-tv",
+            "eva-03-tv",
         )
         for key in triple_ok:
             rating = A["assess"](B["P"][key])

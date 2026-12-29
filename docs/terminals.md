@@ -1,6 +1,6 @@
 # Terminal themes
 
-The 38 themes are available for 13 terminal formats, in the [`terminals`](https://github.com/RavenEibu/eva-noctis/tree/main/terminals) folder of the repository. The same folder ships inside the VS Code extension. Every file defines at least the background, the foreground and the 16 ANSI colors (tmux and Zellij use the palette for their own interface).
+The 40 themes are available for 13 terminal formats, in the [`terminals`](https://github.com/RavenEibu/eva-noctis/tree/main/terminals) folder of the repository. The same folder ships inside the VS Code extension. Every file defines at least the background, the foreground and the 16 ANSI colors (tmux and Zellij use the palette for their own interface).
 
 - [Get the files](#get-the-files)
 - [Installer for Linux and macOS](#installer-for-linux-and-macos): kitty, Ghostty, Alacritty, WezTerm, foot, Konsole, Zellij, tmux and Xresources
@@ -71,7 +71,7 @@ From the `terminals` folder:
 powershell -ExecutionPolicy Bypass -File install.ps1
 ```
 
-It adds the 38 schemes as a fragment for your user, without admin rights and without editing `settings.json`. Restart Windows Terminal, then choose a scheme in a profile under Settings > Appearance, or set it in `settings.json`:
+It adds the 40 schemes as a fragment for your user, without admin rights and without editing `settings.json`. Restart Windows Terminal, then choose a scheme in a profile under Settings > Appearance, or set it in `settings.json`:
 
 ```json
 "colorScheme": "Noctis (EVA-01)"

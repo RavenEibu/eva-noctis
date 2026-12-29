@@ -16,7 +16,7 @@ import zipfile
 
 
 ROOT = Path(__file__).resolve().parent.parent
-EXPECTED_THEME_COUNT = 38
+EXPECTED_THEME_COUNT = 40
 EXPECTED_OLED_COUNT = 9
 ANSI = ("Black", "Red", "Green", "Yellow", "Blue", "Magenta", "Cyan", "White")
 OLED_SURFACES = (

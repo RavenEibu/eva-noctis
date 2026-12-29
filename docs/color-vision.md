@@ -23,6 +23,7 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 | EVA-02 | ✅ | green / yellow (15.3) | 65.0 | function / constant (5.5) |
 | EVA-02 Beast | ✅ | blue / magenta (12.3) | 41.3 | constant / variable (10.8) |
 | EVA-03 | ✅ | blue / magenta (9.7) | 33.0 | variable / support (5.8) |
+| EVA-03 TV | ✅ | bright green / bright yellow (11.4) | 23.8 | string / variable (8.0) |
 | EVA-05 | ✅ | blue / magenta (9.2) | 35.1 | string / variable (8.6) |
 | EVA-08 | ✅ | bright green / bright yellow (12.6) | 48.1 | function / misc (11.2) |
 | EVA-13 | ✅ | bright blue / bright magenta (11.1) | 33.0 | keyword / tag (7.5) |
@@ -39,7 +40,8 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 | Terminal Dogma | ⚠️ | bright blue / bright magenta (9.2) | 35.9 | keyword / tag (4.8) |
 | Ramiel | ✅ | bright blue / bright magenta (18.4) | 35.4 | keyword / tag (6.2) |
 | Sachiel | ✅ | bright blue / bright magenta (9.7) | 32.2 | constant / variable (13.2) |
-| EVA-01 Berserk | ✅ | bright green / bright yellow (21.2) | 70.4 | number / misc (11.9) |
+| EVA-01 Berserk | ✅ | bright blue / bright magenta (21.9) | 40.2 | number / misc (11.8) |
+| EVA-01 Berserk TV | ✅ | bright green / bright yellow (20.6) | 30.1 | string / variable (13.8) |
 | EVA-01 Light | ❌ | green / yellow (10.1) | 39.4 | constant / variable (2.1) |
 | EVA-02 Light | ⚠️ | green / yellow (12.1) | 24.9 | constant / variable (4.3) |
 | EVA-08 Light | ✅ | bright magenta / bright cyan (17.1) | 21.2 | keyword / misc (9.6) |
@@ -66,6 +68,7 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 | EVA-02 | ⚠️ | bright magenta / bright cyan (11.2) | 26.4 | function / constant (2.9) |
 | EVA-02 Beast | ✅ | magenta / cyan (9.6) | 16.9 | constant / variable (10.3) |
 | EVA-03 | ✅ | blue / magenta (11.6) | 23.1 | function / number (13.4) |
+| EVA-03 TV | ✅ | bright green / bright yellow (15.5) | 17.2 | function / number (7.2) |
 | EVA-05 | ✅ | bright blue / bright magenta (11.0) | 20.1 | constant / variable (8.4) |
 | EVA-08 | ✅ | bright magenta / bright cyan (13.6) | 18.7 | constant / variable (9.0) |
 | EVA-13 | ✅ | bright blue / bright magenta (9.8) | 22.6 | function / misc (7.6) |
@@ -82,7 +85,8 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 | Terminal Dogma | ❌ | bright blue / bright magenta (2.8) | 32.9 | keyword / tag (7.1) |
 | Ramiel | ✅ | bright magenta / bright cyan (17.3) | 22.1 | function / number (7.1) |
 | Sachiel | ✅ | blue / magenta (10.8) | 27.5 | support / misc (8.4) |
-| EVA-01 Berserk | ✅ | green / yellow (9.9) | 36.5 | number / misc (5.9) |
+| EVA-01 Berserk | ✅ | magenta / cyan (21.9) | 29.9 | number / misc (7.1) |
+| EVA-01 Berserk TV | ✅ | bright magenta / bright cyan (14.4) | 22.3 | support / misc (7.1) |
 | EVA-01 Light | ❌ | bright red / bright green (5.6) | 5.6 | constant / variable (0.5) |
 | EVA-02 Light | ❌ | bright magenta / bright cyan (2.5) | 3.7 | constant / variable (2.0) |
 | EVA-08 Light | ✅ | magenta / cyan (11.5) | 24.0 | function / number (8.5) |
@@ -109,6 +113,7 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 | EVA-02 | ❌ | bright yellow / bright blue (22.3) | 109.4 | keyword / tag (1.7) |
 | EVA-02 Beast | ✅ | blue / cyan (12.3) | 106.8 | string / support (10.6) |
 | EVA-03 | ✅ | green / cyan (10.8) | 108.5 | string / support (7.1) |
+| EVA-03 TV | ✅ | bright green / bright cyan (11.0) | 77.5 | function / support (7.9) |
 | EVA-05 | ✅ | green / cyan (12.2) | 82.5 | function / support (6.2) |
 | EVA-08 | ✅ | green / cyan (9.1) | 117.0 | string / support (9.1) |
 | EVA-13 | ✅ | bright blue / bright cyan (10.6) | 108.5 | string / support (7.5) |
@@ -125,7 +130,8 @@ Colors are simulated with the Machado, Oliveira and Fernandes (2009) matrices at
 | Terminal Dogma | ⚠️ | green / cyan (5.7) | 107.7 | string / support (3.6) |
 | Ramiel | ✅ | green / cyan (9.4) | 108.4 | keyword / tag (6.2) |
 | Sachiel | ✅ | blue / cyan (11.7) | 90.9 | keyword / tag (7.5) |
-| EVA-01 Berserk | ⚠️ | bright green / bright yellow (20.4) | 101.2 | keyword / tag (4.9) |
+| EVA-01 Berserk | ✅ | bright green / bright cyan (9.1) | 116.8 | function / number (18.8) |
+| EVA-01 Berserk TV | ✅ | green / cyan (11.0) | 110.8 | string / support (11.2) |
 | EVA-01 Light | ⚠️ | bright green / bright cyan (5.9) | 118.8 | string / support (5.4) |
 | EVA-02 Light | ✅ | green / cyan (8.4) | 117.8 | string / support (7.8) |
 | EVA-08 Light | ✅ | bright blue / bright cyan (10.7) | 119.0 | string / support (6.5) |
