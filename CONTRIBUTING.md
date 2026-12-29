@@ -10,7 +10,7 @@ python3 scripts/accessibility.py    # ANSI colors that look alike; add --write t
 ```
 
 ## Changing or adding a palette
-1. Edit `scripts/palettes.toml` (a variant can `extends` another palette and override only what changes). Register new palettes in `package.json`, update counts in `scripts/package.py` and add a row in `README.md`.
+1. Edit `scripts/palettes.toml` (a variant can `extends` another palette and override only what changes). Register new palettes in `package.json`, update counts in `scripts/package.py` and the docs, and add a row in `README.md`. T3 Code reads at most 32 files, so a new theme there needs a light/dark partner in `PAIRS` (`scripts/t3code.py`).
 2. Run `bash scripts/build_all.sh`. Text colors are adjusted automatically to the contrast targets, and `scripts/palettes_preview.py` regenerates `images/palettes/*.png` and `docs/palettes.html` with zero external dependencies; packaging fails if a target is missed.
 3. Commit the regenerated `themes/`, `terminals/`, `t3code/`, `images/palettes/`, `docs/palettes.html`, `docs/color-vision.md` and `README.md` together with the palette change.
 
@@ -20,4 +20,12 @@ Write a renderer in `scripts/formats.py`, add it to `FORMATS`, add its parser to
 ## Conventions
 - Keep `install.sh` shellcheck-clean (`shellcheck -S warning`) and bash 3.2 compatible.
 - Anything the README promises (contrast, true-black OLED, parity) must be enforced by `scripts/package.py`.
-- Releases: bump `package.json` and `CHANGELOG.md`, merge, tag `vX.Y.Z`; the release workflow publishes the VSIX, the terminals zip and `SHA256SUMS`.
+- Links and images in `README.md` and `CHANGELOG.md` use full `https://` URLs: the Marketplace page cannot resolve paths relative to the repository.
+- `package.json` keeps 30 keywords or fewer, the VS Code limit.
+- A new or changed theme also needs its entry in `docs/themes.md`. Say which version of Evangelion it follows and check the design before describing it.
+
+## Releasing
+1. Pick the version following "Stability and support" in the README. Bump `package.json` and add the entry in `CHANGELOG.md`.
+2. Merge with CI green, then create an annotated tag on that commit: `git tag -a vX.Y.Z -m "EVA Noctis X.Y.Z"` and `git push origin refs/tags/vX.Y.Z`.
+3. The release workflow checks that the tag matches `package.json`, then publishes the VSIX, the terminals zip and `SHA256SUMS` on GitHub.
+4. The Marketplace is not automatic: download that VSIX and upload it by hand from the publisher page.

@@ -124,7 +124,7 @@ def theme_id(key, p):
     return (p.get("slug") or "Noctis-" + key.upper().replace("EVA-MARK06", "EVA-Mark06")).lower()
 
 
-# La misma unidad en claro y oscuro: un solo tema de T3 Code con la otra apariencia como variante (sigue al sistema).
+# Pares claro/oscuro: un solo tema de T3 Code con la otra apariencia como variante (sigue al sistema). Mantienen el total en 32 archivos.
 # EVA-00 y su prototipo no tienen version oscura normal, asi que su oscuro es el OLED. Los demas OLED quedan como temas propios.
 PAIRS = {
     "eva-00": "eva-00-oled",
@@ -133,6 +133,8 @@ PAIRS = {
     "eva-02": "eva-02-light",
     "eva-08": "eva-08-light",
     "eva-mark06": "eva-mark06-dark",
+    "geofront": "terminal-dogma",  # los dos lugares del cuartel general
+    "nerv-hc": "eva-mark06-hc",     # los dos de alto contraste
 }
 
 

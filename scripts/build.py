@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Genera los temas EVA (Rebuild of Evangelion) a partir de Noctis (MIT, Liviu Schera).
+"""Genera los temas EVA (serie, The End of Evangelion y Rebuild) a partir de Noctis (MIT, Liviu Schera).
 
 Uso: python3 scripts/build.py <ruta-a-Noctis/themes>
 Cada color de Noctis se transforma por familia de tono (fondos, acentos, tokens)

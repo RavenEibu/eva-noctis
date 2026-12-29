@@ -1,0 +1,26 @@
+# Noctis (EVA-03 TV)
+# EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+name: 'Noctis (EVA-03 TV)'
+accent: '#b4bfd2'
+background: '#08090d'
+foreground: '#eef1f5'
+details: darker
+terminal_colors:
+  normal:
+    black: '#2d3241'
+    red: '#d64757'
+    green: '#86caaa'
+    yellow: '#f8c781'
+    blue: '#6f8fd9'
+    magenta: '#c478a8'
+    cyan: '#74c4da'
+    white: '#d5dbe5'
+  bright:
+    black: '#555d6e'
+    red: '#ea8185'
+    green: '#a7d9b8'
+    yellow: '#e4e6b7'
+    blue: '#b9c5ff'
+    magenta: '#d17eb3'
+    cyan: '#bff1f8'
+    white: '#ffffff'

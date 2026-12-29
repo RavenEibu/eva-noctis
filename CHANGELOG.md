@@ -1,11 +1,20 @@
 # Changelog
 
+## 1.0.0
+- First stable release. Theme names, terminal file names, installer flags and variables, and each theme's main hue now follow the policy in the README's "Stability and support" section.
+- 40 themes. Two units now have one theme per version: **EVA-01 Berserk** follows *Rebuild* and has new colors, **EVA-01 Berserk TV** follows the series, **EVA-03** (*Rebuild*) stays as it was, and **EVA-03 TV** follows the series. The three new palettes are rated ✅ for the three types of color blindness.
+- T3 Code: Terminal Dogma is now the dark side of Geofront, and EVA Mark.06 High Contrast the light side of NERV High Contrast, so all 40 themes fit in its 32 files.
+- Documentation: a [page for each terminal](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md), an entry for each [theme](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md), [T3 Code](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md) and [troubleshooting](https://github.com/RavenEibu/eva-noctis/blob/main/docs/troubleshooting.md).
+- Theme descriptions were checked against EvaWiki, the Evangelion Fandom wiki and Wikipedia, and several were corrected. Angels are now labeled by the series whose numbering they use.
+- The disclaimer names the current rights holder, khara, inc.
+- Fixed the Warp folder for Linux, the list of formats that CI loads, and `install.sh --help`, which printed part of the script.
+
 ## 0.10.1
 - Marketplace packaging: `package.json` had 41 keywords and VS Code allows up to 30; it now has 28, mostly the general terms people use to look for a theme.
 - The README banner and four links used paths relative to the repository, which the packaged extension page cannot resolve. They are now full URLs. No colors changed.
 
 ## 0.10.0
-- **38 themes across VS Code, 13 terminal formats and 32 T3 Code files** (16 dark, 11 light, 2 high contrast, 9 OLED), aligned with official color sheets from *Neon Genesis Evangelion* (TV & *The End of Evangelion*) and *Rebuild of Evangelion*:
+- **38 themes across VS Code, 13 terminal formats and 32 T3 Code files** (16 dark, 11 light, 2 high contrast, 9 OLED), based on the designs in *Neon Genesis Evangelion* (TV & *The End of Evangelion*) and *Rebuild of Evangelion*:
   - **New EVA & Angel variants:** **EVA-00 Prototype** (light & OLED, *Rebuild* ochre/warm white/teal-dome), **EVA-01 TV** (1995 classic violet/emerald/amber alongside vibrant *Rebuild* EVA-01), **EVA-02 Beast** (*Rebuild 2.0* crimson + `#3bb3bb` turquoise + yellow), **EVA-05** (Provisional deep forest green + glowing yellow visor), **EVA Mark.06 Dark** (midnight navy + burnt orange + crimson visor), **Mass Production** (*EoE* ivory + charcoal + crimson lips), **EVA-08 OLED**, **Ramiel OLED**, and **Leliel OLED** (12th Angel: a 9-step grayscale luminance staircase on `#000000`, the first achromatopsia-friendly theme in the catalog).
   - **Canon & Angel alignments (preserving existing IDs and light/dark modes):** **EVA-03** updated to *Rebuild* slate-navy (`#2b3c58`), steel blue (`#657fbf`), ice white and crimson; **EVA Mark.06** (+ HC) updated to deep navy, burnt orange and crimson visor; **EVA-13** updated to deep royal violet, pale yellow and crimson (replacing the green EVA-01 clone); **EVA-08** (+ Light) refined to sakura pink, warm orange and neon green eyes; **Sachiel**, **Ramiel**, **Tabris** (adding Kaworu's crimson eyes) and **Lilith OLED** (adding SEELE's violet mask) aligned and separated perceptually.
   - **Color vision accessibility:** 21 themes now achieve triple-✅ (`✅✅✅`) across protanopia, deuteranopia and tritanopia (up from 0), including both High Contrast themes (`NERV High Contrast` and `EVA Mark.06 High Contrast`), guarded by regression tests.
