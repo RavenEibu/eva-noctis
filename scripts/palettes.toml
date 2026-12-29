@@ -104,7 +104,7 @@ support = "#ffe100"
 misc = "#ff7a90"
 invalid = "#ff1f3d"
 
-# EVA-02 Beast (Rebuild 2.0): carmesí + turquesa Fandom (#3bb3bb) + amarillo (#f4c843)
+# EVA-02 Beast (Rebuild 2.0): carmesí + verde azulado de los seguros liberados (#3bb3bb) + amarillo (#f4c843)
 [eva-02-beast]
 name = "Noctis (EVA-02 Beast)"
 type = "dark"
@@ -171,7 +171,7 @@ support = "#64def2"
 misc = "#f082c4"
 invalid = "#ff384a"
 
-# EVA-05 Provisional (Rebuild 2.0): verde bosque oscuro + visor amarillo brillante + lanza cian
+# EVA-05 Provisional (Rebuild 2.0): verde bosque oscuro + visor amarillo brillante
 [eva-05]
 name = "Noctis (EVA-05)"
 type = "dark"
@@ -205,7 +205,7 @@ support = "#7ce8ff"
 misc = "#f082c8"
 invalid = "#ff3842"
 
-# EVA-08 (Rebuild): rosa sakura + blanco + naranja cálido + 8 ojos verde neón
+# EVA-08 (Rebuild): rosa sakura + blanco + detalles amarillos + 8 ojos verde neón
 [eva-08]
 name = "Noctis (EVA-08)"
 type = "dark"
@@ -538,7 +538,7 @@ support = "#7ad7ff"
 misc = "#a58bff"
 invalid = "#ff2a4d"
 
-# A.T. Field: crema cálido con naranja hexagonal (claro)
+# A.T. Field: crema cálido con el naranja del campo (claro)
 [at-field]
 name = "Noctis (A.T. Field)"
 type = "light"
@@ -708,7 +708,7 @@ support = "#5cd9c5"
 misc = "#e882b8"
 invalid = "#ff3030"
 
-# EVA-01 Berserk (TV/EoE): violeta casi negro, sangre roja y amarillo ácido de los ojos (oscuro)
+# EVA-01 Berserk (TV/EoE): violeta casi negro, rojo sangre y acentos amarillo ácido (oscuro)
 [eva-01-berserk]
 name = "Noctis (EVA-01 Berserk)"
 type = "dark"

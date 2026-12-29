@@ -35,7 +35,7 @@ def kitty(name, p, d):
     a = p["accent"]
     lines = [f"# vim:ft=kitty", f"## name: {name}", "## author: RavenEibu", "## license: MIT",
       "## upstream: https://github.com/liviuschera/noctis (MIT, Liviu Schera)",
-      "## blurb: EVA Noctis, a Rebuild of Evangelion take on the Noctis theme family", "",
+      "## blurb: Evangelion-inspired take on the Noctis theme family", "",
       f"foreground {p['text']}", f"background {p['bg']}", f"selection_foreground {p['text']}", f"selection_background {d['sel']}",
       f"cursor {d['cursor']}", f"cursor_text_color {p['bg']}", f"url_color {d['ansi'][6]}", "",
       f"active_border_color {a}", f"inactive_border_color {d['ansi'][8]}", f"bell_border_color {d['ansi'][3]}", "",

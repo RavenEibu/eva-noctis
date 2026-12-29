@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
-# EVA Noctis - installer for the kitty and Ghostty themes.
+# EVA Noctis - installer for the terminal themes (Linux and macOS).
 #
-# Run it without arguments for an interactive menu:
+# Run it without arguments for an interactive menu (kitty and Ghostty):
 #   bash install.sh
 #   curl -fsSL https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/terminals/install.sh | bash
 #
@@ -9,7 +9,7 @@
 #   --install | --uninstall     what to do (default: --install)
 #   --kitty | --ghostty | --alacritty | --wezterm | --foot | --konsole | --zellij | --tmux | --xresources
 #                               limit to those terminals (default: every detected one)
-#                               (Windows Terminal, iTerm2, Warp and Termux files are manual: see the README)
+#                               (Windows Terminal, iTerm2, Warp and Termux files are manual: see docs/terminals.md in the repository)
 #   --apply                     after installing, activate a dark/light pair
 #   --dark NAME --light NAME    the pair to activate (default EVA-01 / EVA-00)
 #   --list                      list the available themes
@@ -17,10 +17,10 @@
 #   --dry-run                   print what would change without touching any file
 #
 # Environment: EVA_NOCTIS_REF=<tag|commit> installs from that ref instead of main;
-#              EVA_NOCTIS_SHA256=<hash> verifies the downloaded archive (see SHA256SUMS in the release).
+#              EVA_NOCTIS_SHA256=<hash> verifies the downloaded source archive.
 set -euo pipefail
 
-# EVA_NOCTIS_REF pins a tag or commit (default: main), e.g. EVA_NOCTIS_REF=v0.8.1
+# EVA_NOCTIS_REF pins a tag or commit (default: main), e.g. EVA_NOCTIS_REF=v1.0.0
 REPO_TARBALL="${EVA_NOCTIS_URL:-https://github.com/RavenEibu/eva-noctis/archive/${EVA_NOCTIS_REF:-refs/heads/main}.tar.gz}"  # EVA_NOCTIS_URL: for mirrors and tests
 EXPLICIT=0; ACTION=""; DO_KITTY=1; DO_GHOSTTY=1; WANT_KITTY=0; WANT_GHOSTTY=0; WANT_ALACRITTY=0; WANT_WEZTERM=0; DO_ALACRITTY=1; DO_WEZTERM=1; STATUS=0; DRY=0; WANT_SIMPLE=""; SIMPLE="foot konsole zellij tmux xresources"; APPLY=0; LIST=0; FLAGS=0; FAIL=0
 DARK="EVA-01"; LIGHT="EVA-00"
@@ -41,7 +41,7 @@ while [ $# -gt 0 ]; do
     --list) LIST=1 ;;
     --status) STATUS=1 ;;
     --dry-run) DRY=1 ;;
-    -h|--help) sed -n '2,26p' "$0" 2>/dev/null | sed 's/^# \{0,1\}//'; exit 0 ;;
+    -h|--help) sed -n '2,20p' "$0" 2>/dev/null | sed 's/^# \{0,1\}//'; exit 0 ;;
     *) echo "Unknown option: $1 (use --help)" >&2; exit 1 ;;
   esac
   shift

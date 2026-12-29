@@ -15,7 +15,9 @@
 
 Thirty-eight vivid color themes inspired by *Neon Genesis Evangelion* (TV & *The End of Evangelion*), *Rebuild of Evangelion*, the Angels, the MAGI supercomputer interface, NERV, SEELE, the A.T. Field, Instrumentality and Terminal Dogma, built on top of the excellent [Noctis](https://github.com/liviuschera/noctis) theme family by Liviu Schera.
 
-Noctis is loved for its carefully balanced syntax highlighting and clear diagnostics. EVA Noctis keeps that structure and pairs faithful TV and *Rebuild* palettes with strict WCAG contrast targets and color-vision accessibility (21 triple-✅ themes plus an achromatopsia-friendly grayscale OLED theme).
+Noctis is loved for its carefully balanced syntax highlighting and clear diagnostics. EVA Noctis keeps that structure and combines palettes drawn from the TV series and *Rebuild* with strict WCAG contrast targets and color-vision accessibility (21 triple-✅ themes plus an achromatopsia-friendly grayscale OLED theme).
+
+**Documentation:** [Themes one by one and how to choose](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md) · [Terminals](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md) · [T3 Code](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md) · [Color vision](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md) · [Troubleshooting](https://github.com/RavenEibu/eva-noctis/blob/main/docs/troubleshooting.md) · [Contributing](https://github.com/RavenEibu/eva-noctis/blob/main/CONTRIBUTING.md) · [Changelog](https://github.com/RavenEibu/eva-noctis/blob/main/CHANGELOG.md)
 
 ## Themes & Palettes
 
@@ -23,46 +25,48 @@ Each swatch strip shows `bg · side · text · accent · cursor · keyword · st
 
 | Theme | Mode | Origin | Palette | Swatches | Bg / Text / Cursor |
 | --- | --- | --- | --- | --- | --- |
-| **Noctis (EVA-00)** | Light | TV | Sky blue, navy and white (rebuilt blue Unit-00') | ![Noctis (EVA-00)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-00.png) | `#eaf6ff` `#0d2a4a` `#0b3d91` |
-| **Noctis (EVA-00 Prototype)** | Light | Rebuild / TV | Ochre yellow, warm white, teal dome and plum | ![Noctis (EVA-00 Prototype)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-00-prototype.png) | `#f3f2ee` `#262016` `#2c7a70` |
+| **Noctis (EVA-00)** | Light | TV | Sky blue, navy and white (Unit-00', rebuilt after the Ramiel battle) | ![Noctis (EVA-00)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-00.png) | `#eaf6ff` `#0d2a4a` `#0b3d91` |
+| **Noctis (EVA-00 Prototype)** | Light | Rebuild / TV | Ochre yellow, warm white, green dome and red lens | ![Noctis (EVA-00 Prototype)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-00-prototype.png) | `#f3f2ee` `#262016` `#2c7a70` |
 | **Noctis (EVA-01)** | Dark | Rebuild | Deep violet, vibrant neon green and orange | ![Noctis (EVA-01)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01.png) | `#0d0620` `#ece4ff` `#39ff14` |
 | **Noctis (EVA-01 TV)** | Dark | TV | 1995 classic deeper violet, emerald green and golden amber | ![Noctis (EVA-01 TV)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-tv.png) | `#151024` `#e3ddf0` `#ed9827` |
-| **Noctis (EVA-01 Berserk)** | Dark | TV / EoE | Near-black violet, blood red and acid yellow eyes | ![Noctis (EVA-01 Berserk)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-berserk.png) | `#07030a` `#eee4f7` `#e6ff00` |
+| **Noctis (EVA-01 Berserk)** | Dark | TV / EoE | Near-black violet, blood red and acid yellow accents | ![Noctis (EVA-01 Berserk)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-berserk.png) | `#07030a` `#eee4f7` `#e6ff00` |
 | **Noctis (EVA-01 Light)** | Light | Rebuild | Lavender white, deep violet and green | ![Noctis (EVA-01 Light)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-light.png) | `#f4f0ff` `#1e1238` `#1f9d2b` |
-| **Noctis (EVA-02)** | Dark | Rebuild / TV | Crimson red, orange and eye-yellow | ![Noctis (EVA-02)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-02.png) | `#150409` `#ffe9e4` `#ffe100` |
-| **Noctis (EVA-02 Beast)** | Dark | Rebuild | Crimson red, Fandom Beast turquoise and golden yellow | ![Noctis (EVA-02 Beast)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-02-beast.png) | `#18050a` `#f7ebe8` `#f4c843` |
+| **Noctis (EVA-02)** | Dark | Rebuild / TV | Crimson red, orange and yellow | ![Noctis (EVA-02)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-02.png) | `#150409` `#ffe9e4` `#ffe100` |
+| **Noctis (EVA-02 Beast)** | Dark | Rebuild | Crimson red, blue-green restraints and golden yellow | ![Noctis (EVA-02 Beast)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-02-beast.png) | `#18050a` `#f7ebe8` `#f4c843` |
 | **Noctis (EVA-02 Light)** | Light | Rebuild / TV | Warm white, coral red and amber | ![Noctis (EVA-02 Light)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-02-light.png) | `#fff4f1` `#3a0d10` `#ba8400` |
-| **Noctis (EVA-03)** | Dark | Rebuild | Slate-navy armor, steel blue, ice white and crimson | ![Noctis (EVA-03)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-03.png) | `#0a1220` `#dae3ed` `#ff4554` |
-| **Noctis (EVA-05)** | Dark | Rebuild | Provisional forest green, glowing yellow visor and cyan lance | ![Noctis (EVA-05)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-05.png) | `#07140b` `#e2f2e6` `#f2e63c` |
-| **Noctis (EVA-08)** | Dark | Rebuild | Sakura pink, warm orange and 8 neon green eyes | ![Noctis (EVA-08)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-08.png) | `#16051a` `#ffe8f8` `#36e88c` |
-| **Noctis (EVA-08 Light)** | Light | Rebuild | Pale sakura, fuchsia and emerald eyes | ![Noctis (EVA-08 Light)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-08-light.png) | `#fff0f8` `#380a28` `#148554` |
-| **Noctis (EVA-13)** | Dark | Rebuild | Deep royal violet, pale yellow highlights and crimson | ![Noctis (EVA-13)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-13.png) | `#090317` `#e4dcf5` `#fae466` |
+| **Noctis (EVA-03)** | Dark | Rebuild | Near-black navy armor, steel blue, white trim and dark red | ![Noctis (EVA-03)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-03.png) | `#0a1220` `#dae3ed` `#ff4554` |
+| **Noctis (EVA-05)** | Dark | Rebuild | Green limbs, dark forest background and glowing yellow visor | ![Noctis (EVA-05)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-05.png) | `#07140b` `#e2f2e6` `#f2e63c` |
+| **Noctis (EVA-08)** | Dark | Rebuild | Pink armor, white trim, yellow details and eight neon green eyes | ![Noctis (EVA-08)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-08.png) | `#16051a` `#ffe8f8` `#36e88c` |
+| **Noctis (EVA-08 Light)** | Light | Rebuild | Pale pink, fuchsia and green eyes | ![Noctis (EVA-08 Light)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-08-light.png) | `#fff0f8` `#380a28` `#148554` |
+| **Noctis (EVA-13)** | Dark | Rebuild | Deep purple, pale yellow highlights and crimson circles | ![Noctis (EVA-13)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-13.png) | `#090317` `#e4dcf5` `#fae466` |
 | **Noctis (EVA Mark.06)** | Light | Rebuild | Crisp blue-white, deep navy, burnt orange and red visor | ![Noctis (EVA Mark.06)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-mark06.png) | `#eef4f9` `#132233` `#d46409` |
-| **Noctis (EVA Mark.06 Dark)** | Dark | Rebuild | Midnight navy, burnt orange, dark wine and red visor | ![Noctis (EVA Mark.06 Dark)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-mark06-dark.png) | `#051324` `#dce7f2` `#ffd452` |
-| **Noctis (Mass Production)** | Light | EoE | Chalk ivory, jet black and crimson lips | ![Noctis (Mass Production)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/mass-production.png) | `#f8f7f3` `#17171c` `#2b2b33` |
+| **Noctis (EVA Mark.06 Dark)** | Dark | Rebuild | Midnight navy, burnt orange and red visor | ![Noctis (EVA Mark.06 Dark)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-mark06-dark.png) | `#051324` `#dce7f2` `#ffd452` |
+| **Noctis (Mass Production)** | Light | EoE | Ivory white, black and red mouth | ![Noctis (Mass Production)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/mass-production.png) | `#f8f7f3` `#17171c` `#2b2b33` |
 | **Noctis (MAGI)** | Dark | Lore | Warm black, amber, alert red and approval green | ![Noctis (MAGI)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/magi.png) | `#0a0604` `#ffc27a` `#ffb000` |
 | **Noctis (NERV)** | Dark | Lore | NERV red, white and black | ![Noctis (NERV)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/nerv.png) | `#0c0c0f` `#f0f0f0` `#ffffff` |
-| **Noctis (SEELE)** | Dark | Lore | Cold indigo void with monolith red | ![Noctis (SEELE)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/seele.png) | `#05060d` `#d5dcf5` `#ff3b30` |
-| **Noctis (A.T. Field)** | Light | Lore | Warm cream with hexagonal orange | ![Noctis (A.T. Field)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/at-field.png) | `#fff6ea` `#3a1e0c` `#d84a00` |
-| **Noctis (Instrumentality)** | Light | Lore | Red sea, pink sky and Lilith white | ![Noctis (Instrumentality)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/instrumentality.png) | `#fdf0f2` `#3a0f1d` `#b04fc0` |
+| **Noctis (SEELE)** | Dark | Lore | Cold indigo void with the red of the monoliths | ![Noctis (SEELE)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/seele.png) | `#05060d` `#d5dcf5` `#ff3b30` |
+| **Noctis (A.T. Field)** | Light | Lore | Warm cream with A.T. Field orange | ![Noctis (A.T. Field)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/at-field.png) | `#fff6ea` `#3a1e0c` `#d84a00` |
+| **Noctis (Instrumentality)** | Light | EoE | Red sea, pink sky and the white of Lilith | ![Noctis (Instrumentality)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/instrumentality.png) | `#fdf0f2` `#3a0f1d` `#b04fc0` |
 | **Noctis (Geofront)** | Light | Lore | Mint white, forest green and sky blue | ![Noctis (Geofront)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/geofront.png) | `#f0faf4` `#123326` `#2a8fd0` |
 | **Noctis (Terminal Dogma)** | Dark | Lore | Green-black, bone and oxidized red | ![Noctis (Terminal Dogma)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/terminal-dogma.png) | `#04100f` `#cfe3da` `#c23b3b` |
-| **Noctis (Ramiel)** | Dark | Angel | 5th Angel: electric crystal blue with a crimson core | ![Noctis (Ramiel)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/ramiel.png) | `#030b21` `#d6e4ff` `#3de0ff` |
-| **Noctis (Sachiel)** | Dark | Angel | 3rd Angel: dark charcoal, bone mask and crimson core | ![Noctis (Sachiel)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/sachiel.png) | `#11120e` `#efe6d2` `#ff3b3b` |
-| **Noctis (Tabris)** | Light | Angel | 17th Angel (Kaworu): silver lavender and crimson eyes | ![Noctis (Tabris)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/tabris.png) | `#f3f2f8` `#232036` `#c42b3c` |
+| **Noctis (Ramiel)** | Dark | TV | 5th Angel: reflective crystal blue with a red core | ![Noctis (Ramiel)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/ramiel.png) | `#030b21` `#d6e4ff` `#3de0ff` |
+| **Noctis (Sachiel)** | Dark | TV | 3rd Angel: near-black body, bone mask and red core | ![Noctis (Sachiel)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/sachiel.png) | `#11120e` `#efe6d2` `#ff3b3b` |
+| **Noctis (Tabris)** | Light | TV | 17th Angel (Kaworu): silver lavender and red eyes | ![Noctis (Tabris)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/tabris.png) | `#f3f2f8` `#232036` `#c42b3c` |
 | **Noctis (NERV High Contrast)** | HC Dark | Lore | Pure black, white and NERV red (7:1 AAA) | ![Noctis (NERV High Contrast)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/nerv-hc.png) | `#000000` `#ffffff` `#ffffff` |
 | **Noctis (EVA Mark.06 High Contrast)** | HC Light | Rebuild | Pure white, deep navy, burnt orange and red visor (7:1 AAA) | ![Noctis (EVA Mark.06 High Contrast)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-mark06-hc.png) | `#ffffff` `#000000` `#8b4106` |
 | **Noctis (EVA-00 OLED)** | OLED | TV | Pure black with EVA-00' sky blue and white | ![Noctis (EVA-00 OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-00-oled.png) | `#000000` `#d8ecfb` `#eaf6ff` |
-| **Noctis (EVA-00 Prototype OLED)** | OLED | Rebuild / TV | Pure black with ochre gold, warm white and teal dome | ![Noctis (EVA-00 Prototype OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-00-prototype-oled.png) | `#000000` `#eae7e4` `#4ec9b6` |
+| **Noctis (EVA-00 Prototype OLED)** | OLED | Rebuild / TV | Pure black with ochre gold, warm white and green dome | ![Noctis (EVA-00 Prototype OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-00-prototype-oled.png) | `#000000` `#eae7e4` `#4ec9b6` |
 | **Noctis (EVA-01 OLED)** | OLED | Rebuild | Pure black with violet, neon green and orange | ![Noctis (EVA-01 OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-01-oled.png) | `#000000` `#e4dcf5` `#39ff14` |
 | **Noctis (EVA-02 OLED)** | OLED | Rebuild / TV | Pure black with crimson, orange and yellow | ![Noctis (EVA-02 OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-02-oled.png) | `#000000` `#f5e0dc` `#ffe100` |
-| **Noctis (EVA-08 OLED)** | OLED | Rebuild | Pure black with sakura pink, warm orange and neon green eyes | ![Noctis (EVA-08 OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-08-oled.png) | `#000000` `#ffe8f8` `#36e88c` |
+| **Noctis (EVA-08 OLED)** | OLED | Rebuild | Pure black with pink, yellow and neon green eyes | ![Noctis (EVA-08 OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/eva-08-oled.png) | `#000000` `#ffe8f8` `#36e88c` |
 | **Noctis (MAGI OLED)** | OLED | Lore | Pure black with MAGI amber, alert red and approval green | ![Noctis (MAGI OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/magi-oled.png) | `#000000` `#ffc27a` `#ffb000` |
-| **Noctis (Ramiel OLED)** | OLED | Angel | Pure black with Ramiel crystal blue and crimson core | ![Noctis (Ramiel OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/ramiel-oled.png) | `#000000` `#d6e4ff` `#3de0ff` |
-| **Noctis (Lilith OLED)** | OLED | Angel | 2nd Angel: pure black, bone white, blood red and SEELE violet mask | ![Noctis (Lilith OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/lilith-oled.png) | `#000000` `#eae4dc` `#f2ead8` |
-| **Noctis (Leliel OLED)** | OLED | Angel | 12th Angel: 9-step luminance grayscale on pure black (achromatopsia-friendly) | ![Noctis (Leliel OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/leliel-oled.png) | `#000000` `#f5f5f5` `#b8b8b8` |
+| **Noctis (Ramiel OLED)** | OLED | TV | Pure black with Ramiel's crystal blue and red core | ![Noctis (Ramiel OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/ramiel-oled.png) | `#000000` `#d6e4ff` `#3de0ff` |
+| **Noctis (Lilith OLED)** | OLED | TV / EoE | 2nd Angel: pure black, white body, blood red and purple SEELE mask | ![Noctis (Lilith OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/lilith-oled.png) | `#000000` `#eae4dc` `#f2ead8` |
+| **Noctis (Leliel OLED)** | OLED | TV | 12th Angel: 9-step luminance grayscale on pure black (achromatopsia-friendly) | ![Noctis (Leliel OLED)](https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/images/palettes/leliel-oled.png) | `#000000` `#f5f5f5` `#b8b8b8` |
 
 16 dark themes, 11 light themes, 2 high contrast themes and 9 OLED themes, so you always have a match for your system appearance.
+
+*Origin* says which version of Evangelion each theme follows: the TV series, *The End of Evangelion* (EoE) or *Rebuild*. *Lore* marks places, organizations and concepts. [Themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md) has a short entry for each one and a table to help you choose.
 
 ## OLED themes
 
@@ -84,13 +88,17 @@ The nine `OLED` themes use a true `#000000` background for the editor, sidebar, 
 
 1. Open the Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`).
 2. Search for **EVA Noctis** and click **Install**.
-3. Open the theme picker with `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and choose one of the `Noctis (EVA-NN)` themes.
+3. Open the theme picker with `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and choose one of the themes that start with `Noctis (`.
 
 From the command line:
 
 ```bash
 code --install-extension RavenEibu.eva-noctis
 ```
+
+To install without the Marketplace, download `eva-noctis-<version>.vsix` from the [releases](https://github.com/RavenEibu/eva-noctis/releases) and run **Extensions: Install from VSIX**, or pass the file to `code --install-extension`.
+
+To go back, open the theme picker again and choose another theme. To remove the extension, use **Uninstall** in the Extensions view or `code --uninstall-extension RavenEibu.eva-noctis`.
 
 ## Follow your system appearance
 
@@ -118,81 +126,26 @@ Syntax colors can be adjusted the same way with `editor.tokenColorCustomizations
 
 ## Terminal themes
 
-The same palettes are available as [kitty](https://sw.kovidgoyal.net/kitty/) and [Ghostty](https://ghostty.org/) themes, plus the formats in the table below, in the [`terminals`](https://github.com/RavenEibu/eva-noctis/tree/main/terminals) folder of the repository (also bundled inside the extension). Each one defines the background, foreground, cursor, selection, tabs (kitty) and the 16 ANSI colors, so your terminal matches your editor.
+The same palettes are available for 13 terminal formats in the [`terminals`](https://github.com/RavenEibu/eva-noctis/tree/main/terminals) folder of the repository, which is also bundled inside the extension. [Terminal themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md) explains how to install, activate and undo each one.
 
-**Interactive installer** (Linux and macOS). It asks which terminal you use (kitty, Ghostty or both), offers to activate a dark/light pair (EVA-01 / EVA-00 by default), and if the themes are already installed it also offers to uninstall them, restoring your previous config:
+On Linux and macOS, this opens an installer for kitty and Ghostty that can also activate a dark/light pair (EVA-01 / EVA-00 by default) and uninstall everything, restoring your previous config:
 
 ```bash
 curl -fsSL https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/terminals/install.sh | bash
 ```
 
-For scripts there are flags: `--install` / `--uninstall`, `--kitty` / `--ghostty` / `--alacritty` / `--wezterm` / `--foot` / `--konsole` / `--zellij` / `--tmux` / `--xresources` (combine as many as you want), `--apply`, `--dark EVA-13 --light EVA-01-Light`, `--list` and `--status` (what is installed and which pair is active). The interactive menu covers kitty and Ghostty; the other terminals are installed with their flags, and for those `--apply` only prints the lines to add to your config instead of editing it. To install from a tag or commit instead of `main`, set `EVA_NOCTIS_REF` (for example `EVA_NOCTIS_REF=v0.9.0`); to verify a download of that archive, also set `EVA_NOCTIS_SHA256`. Each release also publishes `eva-noctis-terminals-<version>.zip` (only the terminal themes, with `install.sh` inside) and `SHA256SUMS`: download both, run `sha256sum -c SHA256SUMS --ignore-missing`, unzip and run `bash install.sh` for a fully verified install. `--dry-run` prints what would change without touching any file. Existing configs are backed up as `*.pre-eva-noctis`. The same script is bundled with the extension: `bash ~/.vscode/extensions/raveneibu.eva-noctis-*/terminals/install.sh`.
-
-**Manual install: kitty**
-
-```bash
-mkdir -p ~/.config/kitty/themes
-cp terminals/kitty/themes/*.conf ~/.config/kitty/themes/
-```
-
-Pick one with `kitten themes` (they appear under *Custom*), or add a line such as `include themes/Noctis-EVA-01.conf` to `kitty.conf`. To follow the system appearance, copy a dark and a light theme to `~/.config/kitty/dark-theme.auto.conf` and `light-theme.auto.conf`.
-
-**Manual install: Ghostty**
-
-```bash
-mkdir -p ~/.config/ghostty/themes
-cp terminals/ghostty/themes/* ~/.config/ghostty/themes/
-```
-
-Then set, for example, `theme = light:Noctis-EVA-00,dark:Noctis-EVA-01` in `~/.config/ghostty/config` (or `config.ghostty`).
-
-**Manual install: Alacritty** (0.13+, TOML)
-
-```bash
-mkdir -p ~/.config/alacritty/themes
-cp terminals/alacritty/themes/*.toml ~/.config/alacritty/themes/
-```
-
-Then add `[general]` with `import = ["~/.config/alacritty/themes/Noctis-EVA-01.toml"]` to `alacritty.toml` (before 0.14 use a top-level `import`).
-
-**Manual install: WezTerm**
-
-```bash
-mkdir -p ~/.config/wezterm/colors
-cp terminals/wezterm/themes/*.toml ~/.config/wezterm/colors/
-```
-
-Then set `config.color_scheme = "Noctis-EVA-01"` in `wezterm.lua`, adding `config.color_scheme_dirs = { wezterm.config_dir .. "/colors" }` if the scheme is not found.
-
-**More terminals**
-
-All of them are generated from the same palettes and checked against the VS Code colors when the extension is packaged.
-
-| Terminal | Folder | How to use it |
+| Terminal | Folder | How to install |
 | --- | --- | --- |
-| Windows Terminal | `terminals/windows-terminal` | Run `powershell -ExecutionPolicy Bypass -File terminals\install.ps1` (adds all 38 schemes as a fragment, no admin rights, `-DryRun` and `-Uninstall` available), then set `"colorScheme": "Noctis (EVA-01)"` in a profile. Or paste one object from `themes/` into the `"schemes"` of `settings.json`. |
-| iTerm2 | `terminals/iterm2` | Preferences > Profiles > Colors > Color Presets > Import, then pick `Noctis-EVA-01`. |
-| foot (1.26+) | `terminals/foot` | `include=~/.config/foot/themes/Noctis-EVA-01.ini` in `foot.ini`. |
-| Konsole | `terminals/konsole` | Copy to `~/.local/share/konsole/`, then choose it in Edit Current Profile > Appearance. |
-| Xresources / xterm / urxvt / st | `terminals/xresources` | `#include "/path/Noctis-EVA-01"` in `~/.Xresources`, then `xrdb -merge ~/.Xresources`. |
-| tmux | `terminals/tmux` | `source-file ~/.config/tmux/themes/Noctis-EVA-01.conf` (status bar, panes, messages, selection). |
-| Zellij | `terminals/zellij` | Copy to `~/.config/zellij/themes/` and set `theme "noctis-eva-01"` in `config.kdl`. |
-| Termux | `terminals/termux` | Copy a file to `~/.termux/colors.properties` and run `termux-reload-settings`. |
-| Warp | `terminals/warp` | Copy to `~/.warp/themes/` (macOS/Linux). |
+| kitty, Ghostty | `terminals/kitty`, `terminals/ghostty` | Installer menu, or `--kitty` / `--ghostty` |
+| Alacritty 0.13+, WezTerm, foot 1.26+, Konsole, Zellij, tmux, Xresources (xterm, urxvt, st) | `terminals/alacritty`, `terminals/wezterm`, ... | Installer flags: `--alacritty`, `--wezterm`, `--foot`, `--konsole`, `--zellij`, `--tmux`, `--xresources` |
+| Windows Terminal | `terminals/windows-terminal` | `powershell -ExecutionPolicy Bypass -File terminals\install.ps1` |
+| iTerm2, Warp, Termux | `terminals/iterm2`, `terminals/warp`, `terminals/termux` | By hand, [step by step](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md#each-terminal-step-by-step) |
 
-Theme file names follow the pattern `Noctis-EVA-01`, `Noctis-EVA-01-Berserk`, `Noctis-MAGI`, `Noctis-NERV-HC`, and so on.
+Add `--dry-run` to see what the installer would change, or `--help` for every option. To verify a download first, each release publishes `eva-noctis-terminals-<version>.zip` together with `SHA256SUMS`.
 
 ## T3 Code themes
 
-The same palettes are available for [T3 Code](https://github.com/pingdotgg/t3code) (desktop and web) in [`t3code/themes`](https://github.com/RavenEibu/eva-noctis/tree/main/t3code/themes), as 32 themes: EVA-00, EVA-00 Prototype, EVA-01, EVA-02, EVA-08 and EVA Mark.06 each hold their light and dark versions (the dark one of both EVA-00 themes is their OLED), so T3 Code switches between them with your system's appearance. Each file sets all of T3 Code's color roles (window, sidebar, composer, messages, code blocks, search, terminal) with the same contrast targets as the editor themes (text 4.5:1, high contrast 7:1); the OLED variants keep the canvas, sidebar and terminal true black. T3 Code cannot recolor the terminal's ANSI output, so for that use the terminal themes above.
-
-Copy them into T3 Code's themes folder; the running app publishes them right away (T3 Code reads up to 32 files from that folder):
-
-```bash
-cp t3code/themes/*.json ~/.t3/userdata/themes/
-```
-
-Then pick one in Settings > Appearance. If you installed an earlier version, delete `noctis-eva-00-oled.json`, `noctis-eva-00-prototype-oled.json`, `noctis-eva-01-light.json`, `noctis-eva-02-light.json`, `noctis-eva-08-light.json` and `noctis-eva-mark06-dark.json` from that folder: they are now part of the paired themes. To install just one, copy only that file, or import it from Settings > Appearance (the same files work there). Each theme's id is its file name (`noctis-eva-01`, `noctis-magi-oled`, ...).
+All 38 palettes are also available for [T3 Code](https://github.com/pingdotgg/t3code), packed in 32 files with light and dark pairs that follow your system. See [T3 Code themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md).
 
 ## Color vision deficiency
 
@@ -250,14 +203,15 @@ Recommended per type:
 
 ## Stability and support
 
-From 1.0 the public surface is: the theme names (`Noctis (EVA-01)`, ...), the terminal theme file names (`Noctis-EVA-01`, ...), the `install.sh` / `install.ps1` flags and the `EVA_NOCTIS_*` variables. Renaming or removing any of them — or changing a theme's core identity hue — is a major version; adding a theme or format is a minor one; contrast/CVD refinements and fixes are patches.
+Since 1.0 the public surface is: the theme names (`Noctis (EVA-01)`, ...), the terminal theme file names (`Noctis-EVA-01`, ...), the `install.sh` / `install.ps1` flags and the `EVA_NOCTIS_*` variables. Renaming or removing any of them — or changing a theme's core identity hue — is a major version; adding a theme or format is a minor one; contrast/CVD refinements and fixes are patches.
 
-Terminal formats by how they were checked:
+How the formats are checked:
 
-| Level | Formats |
+| Check | Formats |
 | --- | --- |
-| Loaded by the real application in every release | VS Code, kitty, Ghostty, Alacritty, WezTerm, foot, tmux, Zellij, xrdb (Xresources), Konsole (background/foreground) |
-| Checked against the vendor schema or format only | Windows Terminal, iTerm2, Warp, Termux (best effort) |
+| Colors compared with the VS Code theme every time the extension is packaged | All 13 terminal formats |
+| Also loaded by the real application on every change (CI) | kitty, tmux |
+| Also covered by `scripts/smoke_terminals.sh` when the application is installed | Ghostty, foot 1.26+, Zellij, Xresources |
 
 macOS support of `install.sh` is also best effort (it only uses bash 3.2 features, but it is not tested there).
 
@@ -286,9 +240,13 @@ its terminal counterparts (kitty, Ghostty, Alacritty, WezTerm and every format a
 verifies the files inside the VSIX before replacing an existing package. A
 missing or mismatched theme stops packaging with an error.
 
-Palettes are plain data in `scripts/palettes.toml` (a palette can `extends` another and override only what changes, like the OLED and high contrast variants); `scripts/build.py` turns them into the VS Code themes and `scripts/terminals.py` into every terminal theme. Every text color is adjusted automatically to meet its contrast target (4.5:1, or 7:1 for the high contrast themes).
+Palettes are plain data in `scripts/palettes.toml` (a palette can use `extends` to copy another and override only what changes, like some OLED variants); `scripts/build.py` turns them into the VS Code themes and `scripts/terminals.py` into every terminal theme. Every text color is adjusted automatically to meet its contrast target (4.5:1, or 7:1 for the high contrast themes).
+
+To add a palette or a terminal format, see [CONTRIBUTING.md](https://github.com/RavenEibu/eva-noctis/blob/main/CONTRIBUTING.md).
 
 ## Feedback
+
+If something does not work, start with [Troubleshooting](https://github.com/RavenEibu/eva-noctis/blob/main/docs/troubleshooting.md).
 
 Colors are a matter of taste, and the palettes are a loose interpretation of each unit rather than an exact match. If a color looks off or a language is hard to read, please [open an issue](https://github.com/RavenEibu/eva-noctis/issues) or leave a review on the Marketplace with a short code sample and the theme name.
 
@@ -299,7 +257,7 @@ Colors are a matter of taste, and the palettes are a loose interpretation of eac
 
 ## Disclaimer
 
-This is an unofficial fan project. It is not affiliated with, endorsed by, or sponsored by Khara, Studio Ghibli, or the rights holders of *Neon Genesis Evangelion* or *Rebuild of Evangelion*. Unit names are used only to describe the color inspiration.
+This is an unofficial, non-commercial fan project. It is not affiliated with, endorsed by, or sponsored by khara, inc. or any other rights holder of *Neon Genesis Evangelion*, *The End of Evangelion* or *Rebuild of Evangelion* (©khara/Project Eva., ©khara/EVA Production Committee, ©khara). Names are used only to describe the color inspiration.
 
 ---
 

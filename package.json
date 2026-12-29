@@ -2,7 +2,7 @@
   "name": "eva-noctis",
   "displayName": "EVA Noctis",
   "description": "Thirty-eight vivid themes inspired by Neon Genesis Evangelion (TV & EoE), Rebuild of Evangelion, the Angels, MAGI, NERV and SEELE, with high contrast, true-black OLED and color-vision-friendly variants, built on the Noctis theme family.",
-  "version": "0.10.1",
+  "version": "1.0.0",
   "publisher": "RavenEibu",
   "license": "MIT",
   "engines": {
