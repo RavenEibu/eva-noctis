@@ -39,3 +39,11 @@
 ## T3 Code
 
 **Some themes are missing.** T3 Code reads up to 32 files from its themes folder. Remove the ones that you do not use, including the [old files](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md#update-from-an-earlier-version) from earlier versions.
+
+## Zed
+
+**The themes do not appear.** Zed reads the themes folder when it starts, so restart it. The file goes in `~/.config/zed/themes/` on Linux and macOS, and in `%APPDATA%\Zed\themes\` on Windows.
+
+**The theme changes by itself.** With `"mode": "system"` Zed follows your system between the `light` and `dark` themes in `settings.json`. Use `"mode": "dark"` or `"mode": "light"` to keep one.
+
+**A theme looks older than the previews.** The file does not update by itself: [download it again](https://github.com/RavenEibu/eva-noctis/blob/main/docs/zed.md#install).

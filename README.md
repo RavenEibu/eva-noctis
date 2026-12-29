@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/PIX--01-Visuals_%26_Themes-FF3B30?style=flat-square&labelColor=0A0604" alt="PIX-01"></a>
-  <img src="https://img.shields.io/badge/platform-VS_Code_%2B_Terminals-3B2318?style=flat-square&labelColor=0A0604" alt="Platform">
+  <img src="https://img.shields.io/badge/platform-VS_Code_%C2%B7_Zed_%C2%B7_T3_Code_%C2%B7_Terminals-3B2318?style=flat-square&labelColor=0A0604" alt="Platform">
   <img src="https://img.shields.io/badge/stack-40_Themes_%C2%B7_9_OLED-3B2318?style=flat-square&labelColor=0A0604" alt="Stack">
   <img src="https://img.shields.io/github/license/RavenEibu/eva-noctis?style=flat-square&labelColor=0A0604&color=3B2318" alt="License">
 </p>
@@ -16,6 +16,8 @@
 Forty vivid color themes inspired by *Neon Genesis Evangelion* (TV & *The End of Evangelion*), *Rebuild of Evangelion*, the Angels, the MAGI supercomputer interface, NERV, SEELE, the A.T. Field, Instrumentality and Terminal Dogma, built on top of the excellent [Noctis](https://github.com/liviuschera/noctis) theme family by Liviu Schera.
 
 Noctis is loved for its carefully balanced syntax highlighting and clear diagnostics. EVA Noctis keeps that structure and combines palettes drawn from the TV series and *Rebuild* with strict WCAG contrast targets and color-vision accessibility (24 triple-✅ themes plus an achromatopsia-friendly grayscale OLED theme).
+
+**Get it for:** [VS Code](https://marketplace.visualstudio.com/items?itemName=RavenEibu.eva-noctis) (Marketplace) · [Zed](https://github.com/RavenEibu/eva-noctis/blob/main/docs/zed.md) · [T3 Code](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md) · [13 terminal formats](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md)
 
 **Documentation:** [Themes one by one and how to choose](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md) · [Terminals](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md) · [T3 Code](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md) · [Zed](https://github.com/RavenEibu/eva-noctis/blob/main/docs/zed.md) · [Color vision](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md) · [Troubleshooting](https://github.com/RavenEibu/eva-noctis/blob/main/docs/troubleshooting.md) · [Contributing](https://github.com/RavenEibu/eva-noctis/blob/main/CONTRIBUTING.md) · [Changelog](https://github.com/RavenEibu/eva-noctis/blob/main/CHANGELOG.md)
 
@@ -86,11 +88,10 @@ The nine `OLED` themes use a true `#000000` background for the editor, sidebar, 
 - **Matching terminal colors.** Each theme defines all 16 ANSI colors for the integrated terminal, so `ls`, `git` and compiler output pick up the same palette.
 - **Light and dark pairs.** Use `Noctis (EVA-01)` and `Noctis (EVA-00)` as a natural dark/light duo.
 
-## Install
+## Install in VS Code
 
-1. Open the Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`).
-2. Search for **EVA Noctis** and click **Install**.
-3. Open the theme picker with `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and choose one of the themes that start with `Noctis (`.
+1. Open [EVA Noctis on the Marketplace](https://marketplace.visualstudio.com/items?itemName=RavenEibu.eva-noctis) and click **Install**, or search for **EVA Noctis** in the Extensions view (`Ctrl+Shift+X` / `Cmd+Shift+X`).
+2. Open the theme picker with `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS) and choose one of the themes that start with `Noctis (`.
 
 From the command line:
 
@@ -145,13 +146,20 @@ curl -fsSL https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/terminals
 
 Add `--dry-run` to see what the installer would change, or `--help` for every option. To verify a download first, each release publishes `eva-noctis-terminals-<version>.zip` together with `SHA256SUMS`.
 
+## Zed themes
+
+All 40 palettes are also available for [Zed](https://zed.dev/), with the same names, in a single file. On Linux and macOS:
+
+```bash
+mkdir -p ~/.config/zed/themes
+curl -fsSL https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/zed/themes/eva-noctis.json -o ~/.config/zed/themes/eva-noctis.json
+```
+
+Restart Zed and pick a `Noctis (` theme with `Ctrl+K Ctrl+T` (`Cmd+K Cmd+T` on macOS). [Zed themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/zed.md) covers Windows, light and dark pairs and how to undo it.
+
 ## T3 Code themes
 
 All 40 palettes are also available for [T3 Code](https://github.com/pingdotgg/t3code), packed in 32 files with light and dark pairs that follow your system. See [T3 Code themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md).
-
-## Zed themes
-
-All 40 palettes are also available for [Zed](https://zed.dev/) in a single theme family file (`zed/themes/eva-noctis.json`, schema `v0.2.0`). See [Zed themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/zed.md).
 
 ## Color vision deficiency
 
@@ -218,6 +226,7 @@ How the formats are checked:
 | Check | Formats |
 | --- | --- |
 | Colors compared with the VS Code theme every time the extension is packaged | All 13 terminal formats |
+| Generated from the same palettes, with tests for contrast and true-black surfaces on every change (CI) | T3 Code, Zed |
 | Also loaded by the real application on every change (CI) | kitty, tmux |
 | Also covered by `scripts/smoke_terminals.sh` when the application is installed | Ghostty, foot 1.26+, Zellij, Xresources |
 
@@ -249,7 +258,7 @@ its terminal counterparts (kitty, Ghostty, Alacritty, WezTerm and every format a
 verifies the files inside the VSIX before replacing an existing package. A
 missing or mismatched theme stops packaging with an error.
 
-Palettes are plain data in `scripts/palettes.toml` (a palette can use `extends` to copy another and override only what changes, like some OLED variants); `scripts/build.py` turns them into the VS Code themes and `scripts/terminals.py` into every terminal theme. Every text color is adjusted automatically to meet its contrast target (4.5:1, or 7:1 for the high contrast themes).
+Palettes are plain data in `scripts/palettes.toml` (a palette can use `extends` to copy another and override only what changes, like some OLED variants); `scripts/build.py` turns them into the VS Code themes, `scripts/terminals.py` into every terminal theme, `scripts/t3code.py` into the T3 Code themes and `scripts/zed.py` into the Zed theme family. Every text color is adjusted automatically to meet its contrast target (4.5:1, or 7:1 for the high contrast themes).
 
 To add a palette or a terminal format, see [CONTRIBUTING.md](https://github.com/RavenEibu/eva-noctis/blob/main/CONTRIBUTING.md).
 
@@ -257,7 +266,7 @@ To add a palette or a terminal format, see [CONTRIBUTING.md](https://github.com/
 
 If something does not work, start with [Troubleshooting](https://github.com/RavenEibu/eva-noctis/blob/main/docs/troubleshooting.md).
 
-Colors are a matter of taste, and the palettes are a loose interpretation of each unit rather than an exact match. If a color looks off or a language is hard to read, please [open an issue](https://github.com/RavenEibu/eva-noctis/issues) or leave a review on the Marketplace with a short code sample and the theme name.
+Colors are a matter of taste, and the palettes are a loose interpretation of each unit rather than an exact match. If a color looks off or a language is hard to read, please [open an issue](https://github.com/RavenEibu/eva-noctis/issues) or leave a review on the [Marketplace](https://marketplace.visualstudio.com/items?itemName=RavenEibu.eva-noctis) with a short code sample and the theme name.
 
 ## Credits and license
 

@@ -1,6 +1,6 @@
 # Themes
 
-One short entry per theme: where it comes from, what it takes from there and when to pick it. For the colors themselves, open [`docs/palettes.html`](https://github.com/RavenEibu/eva-noctis/blob/main/docs/palettes.html) in a browser after downloading it; for color blindness ratings see [Color vision deficiency](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md).
+One short entry per theme: where it comes from, what it takes from there and when to pick it. The names are the same in VS Code and [Zed](https://github.com/RavenEibu/eva-noctis/blob/main/docs/zed.md); the [terminal files](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md) use them as `Noctis-EVA-01`, and [T3 Code](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md) groups some as light and dark pairs. For the colors themselves, open [`docs/palettes.html`](https://github.com/RavenEibu/eva-noctis/blob/main/docs/palettes.html) in a browser after downloading it; for color blindness ratings see [Color vision deficiency](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md).
 
 ## How to choose
 
