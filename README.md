@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://raveneibu.github.io/#project-eva-noctis">
-    <img src=".github/banner.png" width="100%" alt="EVA Noctis: color themes for VS Code and terminals, inspired by Evangelion">
+    <img src="https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/.github/banner.png" width="100%" alt="EVA Noctis: color themes for VS Code and terminals, inspired by Evangelion">
   </a>
 </p>
 
@@ -19,7 +19,7 @@ Noctis is loved for its carefully balanced syntax highlighting and clear diagnos
 
 ## Themes & Palettes
 
-Each swatch strip shows `bg · side · text · accent · cursor · keyword · string · function · constant · number`. For an interactive gallery with live simulated code, all 16 ANSI colors, mode filters and click-to-copy hex chips, download and open [docs/palettes.html](docs/palettes.html) locally in a browser.
+Each swatch strip shows `bg · side · text · accent · cursor · keyword · string · function · constant · number`. For an interactive gallery with live simulated code, all 16 ANSI colors, mode filters and click-to-copy hex chips, download and open [docs/palettes.html](https://github.com/RavenEibu/eva-noctis/blob/main/docs/palettes.html) locally in a browser.
 
 | Theme | Mode | Origin | Palette | Swatches | Bg / Text / Cursor |
 | --- | --- | --- | --- | --- | --- |
@@ -118,7 +118,7 @@ Syntax colors can be adjusted the same way with `editor.tokenColorCustomizations
 
 ## Terminal themes
 
-The same palettes are available as [kitty](https://sw.kovidgoyal.net/kitty/) and [Ghostty](https://ghostty.org/) themes, plus the formats in the table below, in the [`terminals`](terminals) folder of the repository (also bundled inside the extension). Each one defines the background, foreground, cursor, selection, tabs (kitty) and the 16 ANSI colors, so your terminal matches your editor.
+The same palettes are available as [kitty](https://sw.kovidgoyal.net/kitty/) and [Ghostty](https://ghostty.org/) themes, plus the formats in the table below, in the [`terminals`](https://github.com/RavenEibu/eva-noctis/tree/main/terminals) folder of the repository (also bundled inside the extension). Each one defines the background, foreground, cursor, selection, tabs (kitty) and the 16 ANSI colors, so your terminal matches your editor.
 
 **Interactive installer** (Linux and macOS). It asks which terminal you use (kitty, Ghostty or both), offers to activate a dark/light pair (EVA-01 / EVA-00 by default), and if the themes are already installed it also offers to uninstall them, restoring your previous config:
 
@@ -184,7 +184,7 @@ Theme file names follow the pattern `Noctis-EVA-01`, `Noctis-EVA-01-Berserk`, `N
 
 ## T3 Code themes
 
-The same palettes are available for [T3 Code](https://github.com/pingdotgg/t3code) (desktop and web) in [`t3code/themes`](t3code/themes), as 32 themes: EVA-00, EVA-00 Prototype, EVA-01, EVA-02, EVA-08 and EVA Mark.06 each hold their light and dark versions (the dark one of both EVA-00 themes is their OLED), so T3 Code switches between them with your system's appearance. Each file sets all of T3 Code's color roles (window, sidebar, composer, messages, code blocks, search, terminal) with the same contrast targets as the editor themes (text 4.5:1, high contrast 7:1); the OLED variants keep the canvas, sidebar and terminal true black. T3 Code cannot recolor the terminal's ANSI output, so for that use the terminal themes above.
+The same palettes are available for [T3 Code](https://github.com/pingdotgg/t3code) (desktop and web) in [`t3code/themes`](https://github.com/RavenEibu/eva-noctis/tree/main/t3code/themes), as 32 themes: EVA-00, EVA-00 Prototype, EVA-01, EVA-02, EVA-08 and EVA Mark.06 each hold their light and dark versions (the dark one of both EVA-00 themes is their OLED), so T3 Code switches between them with your system's appearance. Each file sets all of T3 Code's color roles (window, sidebar, composer, messages, code blocks, search, terminal) with the same contrast targets as the editor themes (text 4.5:1, high contrast 7:1); the OLED variants keep the canvas, sidebar and terminal true black. T3 Code cannot recolor the terminal's ANSI output, so for that use the terminal themes above.
 
 Copy them into T3 Code's themes folder; the running app publishes them right away (T3 Code reads up to 32 files from that folder):
 
@@ -196,7 +196,7 @@ Then pick one in Settings > Appearance. If you installed an earlier version, del
 
 ## Color vision deficiency
 
-Every theme keeps the same text contrast for everyone, but color blindness changes which *colors* can be told apart (for example blue from violet, or red from green in `git diff`). The table rates each theme from simulated color vision: ✅ recommended, ⚠️ use with care, ❌ not recommended (some colors that carry meaning become nearly indistinguishable). How it is measured, the numbers and the colors that collide are in [docs/color-vision.md](docs/color-vision.md).
+Every theme keeps the same text contrast for everyone, but color blindness changes which *colors* can be told apart (for example blue from violet, or red from green in `git diff`). The table rates each theme from simulated color vision: ✅ recommended, ⚠️ use with care, ❌ not recommended (some colors that carry meaning become nearly indistinguishable). How it is measured, the numbers and the colors that collide are in [docs/color-vision.md](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md).
 
 <!-- cvd:start -->
 | Theme | Protanopia | Deuteranopia | Tritanopia |

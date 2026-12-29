@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.10.1
+- Marketplace packaging: `package.json` had 41 keywords and VS Code allows up to 30; it now has 29.
+- The README banner and four links used paths relative to the repository, which the packaged extension page cannot resolve. They are now full URLs. No colors changed.
+
 ## 0.10.0
 - **38 themes across VS Code, 13 terminal formats and 32 T3 Code files** (16 dark, 11 light, 2 high contrast, 9 OLED), aligned with official color sheets from *Neon Genesis Evangelion* (TV & *The End of Evangelion*) and *Rebuild of Evangelion*:
   - **New EVA & Angel variants:** **EVA-00 Prototype** (light & OLED, *Rebuild* ochre/warm white/teal-dome), **EVA-01 TV** (1995 classic violet/emerald/amber alongside vibrant *Rebuild* EVA-01), **EVA-02 Beast** (*Rebuild 2.0* crimson + `#3bb3bb` turquoise + yellow), **EVA-05** (Provisional deep forest green + glowing yellow visor), **EVA Mark.06 Dark** (midnight navy + burnt orange + crimson visor), **Mass Production** (*EoE* ivory + charcoal + crimson lips), **EVA-08 OLED**, **Ramiel OLED**, and **Leliel OLED** (12th Angel: a 9-step grayscale luminance staircase on `#000000`, the first achromatopsia-friendly theme in the catalog).
