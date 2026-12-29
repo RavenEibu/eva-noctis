@@ -1,7 +1,7 @@
 # Changelog
 
 ## 0.10.1
-- Marketplace packaging: `package.json` had 41 keywords and VS Code allows up to 30; it now has 27, mostly the general terms people use to look for a theme.
+- Marketplace packaging: `package.json` had 41 keywords and VS Code allows up to 30; it now has 28, mostly the general terms people use to look for a theme.
 - The README banner and four links used paths relative to the repository, which the packaged extension page cannot resolve. They are now full URLs. No colors changed.
 
 ## 0.10.0
