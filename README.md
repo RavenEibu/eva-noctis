@@ -7,13 +7,13 @@
 <p align="center">
   <a href="https://raveneibu.github.io/"><img src="https://img.shields.io/badge/PIX--01-Visuals_%26_Themes-FF3B30?style=flat-square&labelColor=0A0604" alt="PIX-01"></a>
   <img src="https://img.shields.io/badge/platform-VS_Code_%2B_Terminals-3B2318?style=flat-square&labelColor=0A0604" alt="Platform">
-  <img src="https://img.shields.io/badge/stack-38_Themes_%C2%B7_9_OLED-3B2318?style=flat-square&labelColor=0A0604" alt="Stack">
+  <img src="https://img.shields.io/badge/stack-40_Themes_%C2%B7_9_OLED-3B2318?style=flat-square&labelColor=0A0604" alt="Stack">
   <img src="https://img.shields.io/github/license/RavenEibu/eva-noctis?style=flat-square&labelColor=0A0604&color=3B2318" alt="License">
 </p>
 
 # EVA Noctis
 
-Thirty-eight vivid color themes inspired by *Neon Genesis Evangelion* (TV & *The End of Evangelion*), *Rebuild of Evangelion*, the Angels, the MAGI supercomputer interface, NERV, SEELE, the A.T. Field, Instrumentality and Terminal Dogma, built on top of the excellent [Noctis](https://github.com/liviuschera/noctis) theme family by Liviu Schera.
+Forty vivid color themes inspired by *Neon Genesis Evangelion* (TV & *The End of Evangelion*), *Rebuild of Evangelion*, the Angels, the MAGI supercomputer interface, NERV, SEELE, the A.T. Field, Instrumentality and Terminal Dogma, built on top of the excellent [Noctis](https://github.com/liviuschera/noctis) theme family by Liviu Schera.
 
 Noctis is loved for its carefully balanced syntax highlighting and clear diagnostics. EVA Noctis keeps that structure and combines palettes drawn from the TV series and *Rebuild* with strict WCAG contrast targets and color-vision accessibility (24 triple-✅ themes plus an achromatopsia-friendly grayscale OLED theme).
 
