@@ -123,6 +123,15 @@ class ZedThemeTests(unittest.TestCase):
                 self.assertEqual(style[f"terminal.ansi.{name}"][:7], expected[i], f"{key} ansi {name}")
                 self.assertEqual(style[f"terminal.ansi.bright_{name}"][:7], expected[i + 8], f"{key} bright {name}")
 
+    def test_invisible_matches_vscode_whitespace(self):
+        for key, palette in B["P"].items():
+            vsc = json.loads((SOURCE / "themes" / f"{key}.json").read_text())
+            expected = B["expand_hex"](vsc["colors"]["editorWhitespace.foreground"]).lower()
+            if len(expected) == 7:
+                expected += "ff"
+            actual = self.by_name[palette["name"]]["style"]["editor.invisible"]
+            self.assertEqual(actual, expected, f"{key} editor.invisible != VS Code editorWhitespace.foreground")
+
     def test_contrast_and_oled_surfaces(self):
         comment_like = {"comment", "comment.doc", "hint", "predictive"}
         for key, palette in B["P"].items():
