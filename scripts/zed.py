@@ -31,6 +31,17 @@ def with_alpha(hex6, alpha_hex="ff"):
     return hex6[:7].lower() + alpha_hex.lower()
 
 
+def vscode_whitespace(key, bg, text, light):
+    """Lee `editorWhitespace.foreground` del tema VS Code generado para paridad exacta."""
+    path = ROOT / "themes" / f"{key}.json"
+    if path.is_file():
+        color = json.loads(path.read_text()).get("colors", {}).get("editorWhitespace.foreground")
+        if color:
+            c = b.expand_hex(color).lower()
+            return c if len(c) == 9 else with_alpha(c)
+    return with_alpha(mix(text, bg, 0.22), "bb") if light else "#ffffff21"
+
+
 def readable_on(fg, bg, minimum, light):
     fg = b.ensure(fg, bg, minimum, light)
     if b.contrast(fg, bg) >= minimum:
@@ -239,7 +250,7 @@ def theme(key, p):
         "editor.highlighted_line.background": with_alpha(accent, "26"),
         "editor.line_number": with_alpha(line_num),
         "editor.active_line_number": with_alpha(text),
-        "editor.invisible": with_alpha(line_num),
+        "editor.invisible": vscode_whitespace(key, bg, text, light),
         "editor.wrap_guide": indent,
         "editor.active_wrap_guide": indent_active,
         "editor.indent_guide": indent,
