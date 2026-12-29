@@ -4,14 +4,7 @@ All 40 palettes are also available for the [Zed](https://zed.dev/) editor as a s
 
 ## Install
 
-From a clone of the repository:
-
-```bash
-mkdir -p ~/.config/zed/themes
-cp zed/themes/eva-noctis.json ~/.config/zed/themes/
-```
-
-Or download the single file directly:
+On Linux and macOS, download the file into Zed's themes folder:
 
 ```bash
 mkdir -p ~/.config/zed/themes
@@ -19,9 +12,25 @@ curl -fsSL https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/zed/theme
   -o ~/.config/zed/themes/eva-noctis.json
 ```
 
+On Windows, in PowerShell:
+
+```powershell
+New-Item -ItemType Directory -Force "$env:APPDATA\Zed\themes" | Out-Null
+Invoke-WebRequest https://raw.githubusercontent.com/RavenEibu/eva-noctis/main/zed/themes/eva-noctis.json -OutFile "$env:APPDATA\Zed\themes\eva-noctis.json"
+```
+
+Or copy it from a clone of the repository:
+
+```bash
+mkdir -p ~/.config/zed/themes
+cp zed/themes/eva-noctis.json ~/.config/zed/themes/
+```
+
+Restart Zed so that it loads the file. To update, download it again over the old one.
+
 ## Activate
 
-Open the theme selector (`Ctrl+K Ctrl+T` / `Cmd+K Cmd+T`) and pick any theme starting with `Noctis (`, or set a system-following light/dark pair in `~/.config/zed/settings.json`:
+Open the theme selector (`Ctrl+K Ctrl+T` / `Cmd+K Cmd+T`) and pick any theme starting with `Noctis (`, or set a light/dark pair that follows your system in `settings.json` (`~/.config/zed/settings.json` on Linux and macOS):
 
 ```json
 {
@@ -35,7 +44,11 @@ Open the theme selector (`Ctrl+K Ctrl+T` / `Cmd+K Cmd+T`) and pick any theme sta
 
 ## Go back
 
-Choose another theme in Zed's theme selector, then delete `~/.config/zed/themes/eva-noctis.json`.
+Choose another theme in Zed's theme selector, then delete `eva-noctis.json` from the themes folder.
+
+## Choose a theme
+
+The names are the same as in VS Code, so [Themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md) and [Color vision deficiency](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md) also apply here.
 
 ## What they cover
 
