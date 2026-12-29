@@ -20,7 +20,7 @@ for t, ten in enumerate(TENS, 2):
     WORDS.update({f"{ten}-{u}": t * 10 + i for i, u in enumerate(UNITS[1:10], 1)})
 NUMBER = r"\b(\d+|" + "|".join(sorted(WORDS, key=len, reverse=True)) + r")\b"
 
-FILES = ("README.md", "CONTRIBUTING.md", "docs/themes.md", "docs/terminals.md", "docs/t3-code.md", "docs/troubleshooting.md",
+FILES = ("README.md", "CONTRIBUTING.md", "docs/themes.md", "docs/terminals.md", "docs/t3-code.md", "docs/zed.md", "docs/troubleshooting.md",
          "terminals/install.sh", "terminals/install.ps1")
 
 
@@ -55,7 +55,7 @@ class CountTests(unittest.TestCase):
 
     def test_total(self):
         self.check("total", NUMBER + r"(?: vivid)?(?: color)? (?:themes|palettes|schemes)\b(?! ending)",
-                   ("README.md", "package.json", "docs/terminals.md", "docs/t3-code.md"))
+                   ("README.md", "package.json", "docs/terminals.md", "docs/t3-code.md", "docs/zed.md"))
         self.check("total", r"(\d+)_Themes_", ("README.md",))
         self.check("total", r"(\d+) \"Noctis", ("terminals/install.ps1",))
 

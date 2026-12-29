@@ -17,7 +17,7 @@ Forty vivid color themes inspired by *Neon Genesis Evangelion* (TV & *The End of
 
 Noctis is loved for its carefully balanced syntax highlighting and clear diagnostics. EVA Noctis keeps that structure and combines palettes drawn from the TV series and *Rebuild* with strict WCAG contrast targets and color-vision accessibility (24 triple-✅ themes plus an achromatopsia-friendly grayscale OLED theme).
 
-**Documentation:** [Themes one by one and how to choose](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md) · [Terminals](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md) · [T3 Code](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md) · [Color vision](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md) · [Troubleshooting](https://github.com/RavenEibu/eva-noctis/blob/main/docs/troubleshooting.md) · [Contributing](https://github.com/RavenEibu/eva-noctis/blob/main/CONTRIBUTING.md) · [Changelog](https://github.com/RavenEibu/eva-noctis/blob/main/CHANGELOG.md)
+**Documentation:** [Themes one by one and how to choose](https://github.com/RavenEibu/eva-noctis/blob/main/docs/themes.md) · [Terminals](https://github.com/RavenEibu/eva-noctis/blob/main/docs/terminals.md) · [T3 Code](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md) · [Zed](https://github.com/RavenEibu/eva-noctis/blob/main/docs/zed.md) · [Color vision](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md) · [Troubleshooting](https://github.com/RavenEibu/eva-noctis/blob/main/docs/troubleshooting.md) · [Contributing](https://github.com/RavenEibu/eva-noctis/blob/main/CONTRIBUTING.md) · [Changelog](https://github.com/RavenEibu/eva-noctis/blob/main/CHANGELOG.md)
 
 ## Themes & Palettes
 
@@ -149,6 +149,10 @@ Add `--dry-run` to see what the installer would change, or `--help` for every op
 
 All 40 palettes are also available for [T3 Code](https://github.com/pingdotgg/t3code), packed in 32 files with light and dark pairs that follow your system. See [T3 Code themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/t3-code.md).
 
+## Zed themes
+
+All 40 palettes are also available for [Zed](https://zed.dev/) in a single theme family file (`zed/themes/eva-noctis.json`, schema `v0.2.0`). See [Zed themes](https://github.com/RavenEibu/eva-noctis/blob/main/docs/zed.md).
+
 ## Color vision deficiency
 
 Every theme keeps the same text contrast for everyone, but color blindness changes which *colors* can be told apart (for example blue from violet, or red from green in `git diff`). The table rates each theme from simulated color vision: ✅ recommended, ⚠️ use with care, ❌ not recommended (some colors that carry meaning become nearly indistinguishable). How it is measured, the numbers and the colors that collide are in [docs/color-vision.md](https://github.com/RavenEibu/eva-noctis/blob/main/docs/color-vision.md).
@@ -235,6 +239,7 @@ git clone https://github.com/liviuschera/Noctis.git ../noctis-src
 python3 scripts/build.py ../noctis-src/themes      # themes/*.json
 python3 scripts/terminals.py ../noctis-src/themes  # terminals/<terminal>/themes
 python3 scripts/t3code.py                          # t3code/themes/*.json
+python3 scripts/zed.py                             # zed/themes/eva-noctis.json
 python3 scripts/palettes_preview.py                # images/palettes/*.png + docs/palettes.html
 python3 scripts/package.py                         # eva-noctis-<version>.vsix
 ```
