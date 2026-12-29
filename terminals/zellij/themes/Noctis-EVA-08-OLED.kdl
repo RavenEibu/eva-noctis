@@ -1,0 +1,17 @@
+// Noctis (EVA-08 OLED)
+// EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+themes {
+    noctis-eva-08-oled {
+        fg "#ffe8f8"
+        bg "#000000"
+        black "#4c174f"
+        red "#ff3d5c"
+        green "#36e88c"
+        yellow "#ffb833"
+        blue "#5c9eff"
+        magenta "#ff4db8"
+        orange "#ff3ca8"
+        cyan "#42d9eb"
+        white "#f0d4eb"
+    }
+}

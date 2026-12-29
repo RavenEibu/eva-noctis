@@ -1,0 +1,26 @@
+# Noctis (Leliel OLED)
+# EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+name: 'Noctis (Leliel OLED)'
+accent: '#ffffff'
+background: '#000000'
+foreground: '#f5f5f5'
+details: darker
+terminal_colors:
+  normal:
+    black: '#2e2e2e'
+    red: '#ff4d57'
+    green: '#2de488'
+    yellow: '#f5d44c'
+    blue: '#91bcfc'
+    magenta: '#d383ff'
+    cyan: '#54d8e8'
+    white: '#d8d8d8'
+  bright:
+    black: '#6e6e6e'
+    red: '#ff8088'
+    green: '#80eebf'
+    yellow: '#ffe885'
+    blue: '#5baeff'
+    magenta: '#edb0ff'
+    cyan: '#a6f8f8'
+    white: '#ffffff'

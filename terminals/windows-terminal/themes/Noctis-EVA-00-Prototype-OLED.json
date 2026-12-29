@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Noctis (EVA-00 Prototype OLED)",
+      "foreground": "#eae7e4",
+      "background": "#000000",
+      "cursorColor": "#4ec9b6",
+      "selectionBackground": "#4b300b",
+      "black": "#362d1f",
+      "brightBlack": "#686460",
+      "red": "#ff4757",
+      "brightRed": "#ff7a85",
+      "green": "#48d6b8",
+      "brightGreen": "#7ef0d6",
+      "yellow": "#f2b035",
+      "brightYellow": "#ffd266",
+      "blue": "#5a9cff",
+      "brightBlue": "#8ec0ff",
+      "purple": "#e678bd",
+      "brightPurple": "#f5a3d7",
+      "cyan": "#6be6f0",
+      "brightCyan": "#a2f5fc",
+      "white": "#dedad4",
+      "brightWhite": "#ffffff"
+    }
+  ]
+}

@@ -8,3 +8,6 @@ tests/**
 *.vsix
 docs/**
 CONTRIBUTING.md
+t3code/**
+images/**
+assets/**

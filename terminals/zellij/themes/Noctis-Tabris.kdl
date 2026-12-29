@@ -2,16 +2,16 @@
 // EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
 themes {
     noctis-tabris {
-        fg "#26243a"
+        fg "#232036"
         bg "#f3f2f8"
-        black "#2a2840"
-        red "#b8323a"
-        green "#2a8a78"
-        yellow "#a0742a"
-        blue "#4a6fc0"
-        magenta "#8a4fc0"
-        orange "#6a5fb0"
-        cyan "#2a8aa0"
-        white "#7f7b9a"
+        black "#2a2740"
+        red "#c42235"
+        green "#07655d"
+        yellow "#a85f00"
+        blue "#223f9e"
+        magenta "#8635bb"
+        orange "#6658b8"
+        cyan "#0a7c96"
+        white "#817e99"
     }
 }

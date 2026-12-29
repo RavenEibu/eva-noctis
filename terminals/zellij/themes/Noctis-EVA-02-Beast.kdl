@@ -1,0 +1,17 @@
+// Noctis (EVA-02 Beast)
+// EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+themes {
+    noctis-eva-02-beast {
+        fg "#f7ebe8"
+        bg "#18050a"
+        black "#51212b"
+        red "#ff3d4f"
+        green "#5ce07a"
+        yellow "#f4c843"
+        blue "#5498ff"
+        magenta "#e163d2"
+        orange "#3bb3bb"
+        cyan "#27b3c0"
+        white "#e6d2d6"
+    }
+}

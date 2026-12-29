@@ -1,0 +1,26 @@
+# Noctis (EVA-00 Prototype)
+# EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+name: 'Noctis (EVA-00 Prototype)'
+accent: '#c77708'
+background: '#f3f2ee'
+foreground: '#262016'
+details: lighter
+terminal_colors:
+  normal:
+    black: '#2d2822'
+    red: '#b81d2c'
+    green: '#187e6d'
+    yellow: '#b56a00'
+    blue: '#2252a8'
+    magenta: '#8f2e78'
+    cyan: '#0b97a5'
+    white: '#877d69'
+  bright:
+    black: '#686058'
+    red: '#d43132'
+    green: '#168677'
+    yellow: '#c77700'
+    blue: '#3a6fd1'
+    magenta: '#b04896'
+    cyan: '#1597b3'
+    white: '#8c8c8c'

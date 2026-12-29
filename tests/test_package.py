@@ -35,6 +35,10 @@ class PackageValidationTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIn("archivos OK", result.stdout)
         self.assertTrue(self.output.is_file())
+        import zipfile
+        with zipfile.ZipFile(self.output) as zf:
+            self.assertFalse([n for n in zf.namelist() if n.startswith("extension/images/")],
+                             "VSIX should stay slim and not bundle images/")
 
     def test_missing_registered_theme_fails_before_replacing_package(self):
         self.assertEqual(self.package().returncode, 0)
@@ -68,6 +72,15 @@ class PackageValidationTests(unittest.TestCase):
         result = self.package()
         self.assertNotEqual(result.returncode, 0)
         self.assertIn("needs 4", result.stderr)
+
+    def test_low_contrast_button_text_fails(self):
+        path = self.root / "themes/eva-01.json"
+        theme = json.loads(path.read_text())
+        theme["colors"]["button.hoverBackground"] = theme["colors"]["button.foreground"]
+        path.write_text(json.dumps(theme))
+        result = self.package()
+        self.assertNotEqual(result.returncode, 0)
+        self.assertIn("button.hoverBackground text", result.stderr)
 
     def test_missing_alacritty_or_wezterm_theme_fails(self):
         for terminal in ("alacritty", "wezterm"):

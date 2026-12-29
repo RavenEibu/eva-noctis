@@ -1,0 +1,26 @@
+# Noctis (EVA-00 Prototype OLED)
+# EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+name: 'Noctis (EVA-00 Prototype OLED)'
+accent: '#f2a22e'
+background: '#000000'
+foreground: '#eae7e4'
+details: darker
+terminal_colors:
+  normal:
+    black: '#362d1f'
+    red: '#ff4757'
+    green: '#48d6b8'
+    yellow: '#f2b035'
+    blue: '#5a9cff'
+    magenta: '#e678bd'
+    cyan: '#6be6f0'
+    white: '#dedad4'
+  bright:
+    black: '#686460'
+    red: '#ff7a85'
+    green: '#7ef0d6'
+    yellow: '#ffd266'
+    blue: '#8ec0ff'
+    magenta: '#f5a3d7'
+    cyan: '#a2f5fc'
+    white: '#ffffff'

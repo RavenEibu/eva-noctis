@@ -1,0 +1,26 @@
+# Noctis (Mass Production)
+# EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
+name: 'Noctis (Mass Production)'
+accent: '#b81428'
+background: '#f8f7f3'
+foreground: '#17171c'
+details: lighter
+terminal_colors:
+  normal:
+    black: '#1f1f24'
+    red: '#970c18'
+    green: '#0a614d'
+    yellow: '#9c5c00'
+    blue: '#2458b8'
+    magenta: '#842a93'
+    cyan: '#0a7a8a'
+    white: '#88836f'
+  bright:
+    black: '#5e5e66'
+    red: '#db3046'
+    green: '#259f79'
+    yellow: '#bf740a'
+    blue: '#2d54c6'
+    magenta: '#ad4bc2'
+    cyan: '#197d99'
+    white: '#8f8f8f'

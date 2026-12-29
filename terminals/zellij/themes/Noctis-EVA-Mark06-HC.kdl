@@ -4,14 +4,14 @@ themes {
     noctis-eva-mark06-hc {
         fg "#000000"
         bg "#ffffff"
-        black "#2a2d40"
-        red "#af1030"
-        green "#0b653a"
-        yellow "#943d00"
-        blue "#284acd"
-        magenta "#7d10d5"
-        orange "#6a3df0"
-        cyan "#066174"
-        white "#4e5677"
+        black "#1e2d3d"
+        red "#90100f"
+        green "#061c12"
+        yellow "#914200"
+        blue "#1245aa"
+        magenta "#6e2f73"
+        orange "#174a76"
+        cyan "#025f66"
+        white "#415b72"
     }
 }

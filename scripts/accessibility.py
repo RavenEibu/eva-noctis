@@ -144,9 +144,9 @@ def details():
            "❌ does not mean unusable: it means that some colors that carry meaning become (nearly) indistinguishable, so the theme "
            "should not be the only thing telling the two apart. Text contrast does not depend on color vision and is enforced for every theme "
            "(4.5:1 syntax, 4:1 comments, 7:1 in the high contrast themes).", "",
-           "**Achromatopsia (no color at all)**: no theme separates its colors by lightness alone, so none is rated. Readability is still "
-           "guaranteed by the contrast contract; the two high contrast themes (NERV High Contrast, EVA Mark.06 High Contrast) give the strongest "
-           "text contrast, and bold/italic/position carry the rest.", ""]
+           "**Achromatopsia (no color at all)**: `Leliel OLED` separates its 9 syntax roles by luminance alone (a grayscale staircase on `#000000`). "
+           "For all other themes, readability is still guaranteed by the contrast contract; the two high contrast themes "
+           "(NERV High Contrast, EVA Mark.06 High Contrast) give the strongest text contrast, and bold/italic/position carry the rest.", ""]
     for kind in CVD:
         out += [f"## {LABEL[kind]}", "", "| Theme | Rating | Closest ANSI pair | Red/green | Closest syntax pair |", "| --- | :---: | --- | ---: | --- |"]
         for name, a in rows:

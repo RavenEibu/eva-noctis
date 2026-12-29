@@ -10,7 +10,12 @@ from pathlib import Path
 
 SRC = Path(sys.argv[1] if len(sys.argv) > 1 else "../noctis-src/themes")
 OUT = Path(__file__).resolve().parent.parent / "themes"
-HEX = re.compile(r"#[0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?")
+# 6/8 digitos, o la forma corta de 3/4 (#099, #0ccf) que Noctis usa en botones y ajustes
+HEX = re.compile(r"#(?:[0-9a-fA-F]{6}(?:[0-9a-fA-F]{2})?|[0-9a-fA-F]{3,4}(?![0-9a-fA-F]))")
+
+def expand_hex(c):
+    """#rgb / #rgba -> #rrggbb / #rrggbbaa; los de 6 u 8 digitos quedan igual."""
+    return "#" + "".join(ch * 2 for ch in c[1:]) if len(c) in (4, 5) else c
 
 # Colores semánticos de cada tema base
 SEM = {
@@ -50,6 +55,7 @@ def make_transform(P):
     }
 
     def conv(c):
+        c = expand_hex(c)
         base, alpha = c[:7].lower(), c[7:]
         if base in ("#000000", "#ffffff"):
             return c
@@ -95,9 +101,13 @@ TOKENS = ("comment", "text", "keyword", "variable", "annotation", "constant", "t
           "support", "misc", "invalid")
 REQUIRED = ("name", "type", "base", "bg", "side", "text", "accent", "accent2", "status", "status_fg", "select", "ansi", "tokens")
 
+def theme_slug(key, palette):
+    return palette.get("slug") or "Noctis-" + key.upper().replace("EVA-MARK06", "EVA-Mark06")
+
 def load_palettes(path=Path(__file__).with_name("palettes.toml")):
     """Lee scripts/palettes.toml. Una paleta con `extends` copia a su padre y solo cambia lo que declara (los tokens se mezclan uno a uno)."""
     palettes = {}
+    seen_slugs = {}
     for key, spec in tomllib.loads(path.read_text()).items():
         spec = copy.deepcopy(spec)
         parent = spec.pop("extends", None)
@@ -105,12 +115,21 @@ def load_palettes(path=Path(__file__).with_name("palettes.toml")):
             if parent not in palettes:
                 raise ValueError(f"{key}: extends {parent!r}, which must be defined earlier in {path.name}")
             merged = copy.deepcopy(palettes[parent])
+            merged.pop("slug", None)  # never silently inherit parent's explicit terminal slug
             merged["tokens"].update(spec.pop("tokens", {}))
+            if spec.get("oled"):
+                spec.setdefault("bg", "#000000")
+                spec.setdefault("side", "#000000")
+                spec.setdefault("tint", palettes[parent].get("tint", palettes[parent]["bg"]))
             merged.update(spec)
             spec = merged
         missing = [k for k in REQUIRED if k not in spec]
         if missing or set(spec["tokens"]) != set(TOKENS) or len(spec["ansi"]) != 16:
             raise ValueError(f"{key}: palette needs {REQUIRED}, the 14 tokens {TOKENS} and 16 ANSI colors (missing: {missing})")
+        slug = theme_slug(key, spec)
+        if slug in seen_slugs:
+            raise ValueError(f"{key}: duplicate slug {slug!r} (already used by {seen_slugs[slug]!r})")
+        seen_slugs[slug] = key
         palettes[key] = spec
     return palettes
 
@@ -169,6 +188,17 @@ def token_colors(p):
     return {k: (v if k == "text" else ensure(v, p["bg"], 4.0 if (k == "comment" and not hc) else mn, light))
             for k, v in p["tokens"].items()}
 
+BUTTONS = (("button.foreground", "button.background", "button.hoverBackground"),
+           ("extensionButton.prominentForeground", "extensionButton.prominentBackground", "extensionButton.prominentHoverBackground"))
+
+def button_colors(c, minimum):
+    """Texto de los botones (claro sobre el acento) con el contraste minimo: oscurece el fondo si no llega.
+    Si el hover (mas claro en Noctis) tampoco llega, pasa a ser un escalon mas oscuro que el fondo ya ajustado, para seguir distinguiendose."""
+    for fg, bg, hover in BUTTONS:
+        c[bg] = ensure(c[bg], c[fg], minimum, lum(c[fg]) > lum(c[bg]))
+        if contrast(c[fg], c[hover]) < minimum:
+            c[hover] = ensure(c[bg], c[fg], contrast(c[fg], c[bg]) + 1.5, lum(c[fg]) > lum(c[bg]))
+
 def build(key, p):
     light = p["type"] == "light"
     hc = p.get("hc", False)
@@ -192,13 +222,14 @@ def build(key, p):
         "editorError.foreground": ensure(p["tokens"]["invalid"], p["bg"], mn, light),
     })
     if p.get("oled"):
-        edge = "#1e1e1e"
+        th, ts, _ = to_hls(p.get("tint", p["bg"]))
+        edge = to_hex(th, min(0.35, ts * 0.65), 0.14) if ts > 0.04 else "#242424"
         for k in ("panel.background", "editorGroupHeader.tabsBackground", "tab.inactiveBackground", "tab.activeBackground", "tab.unfocusedActiveBackground",
                   "breadcrumb.background", "sideBarSectionHeader.background", "terminal.background", "editorGroup.emptyBackground",
                   "activityBar.background", "sideBar.background", "titleBar.activeBackground", "titleBar.inactiveBackground", "editor.background"):
             c[k] = "#000000"
         for k in ("sideBar.border", "panel.border", "editorGroup.border", "tab.border", "activityBar.border", "titleBar.border",
-                  "editorGroupHeader.tabsBorder", "sideBarSectionHeader.border", "statusBar.border", "breadcrumb.border"):
+                  "editorGroupHeader.tabsBorder", "sideBarSectionHeader.border", "statusBar.border", "breadcrumb.border", "editorWidget.border"):
             c[k] = edge
         c["editor.lineHighlightBackground"] = "#ffffff0d"
         c["editor.lineHighlightBorder"] = "#00000000"
@@ -208,6 +239,7 @@ def build(key, p):
         c["contrastActiveBorder"] = p["accent"]
     if p["status_fg"] == "#ffffff":  # texto blanco: oscurece el fondo hasta contraste legible
         c["statusBar.background"] = ensure(c["statusBar.background"], "#ffffff", 4.5, True)
+    button_colors(c, mn)
     (OUT / f"{key}.json").write_text(json.dumps(t, indent=2, ensure_ascii=False) + "\n")
     print("ok", key)
 

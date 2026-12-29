@@ -1,0 +1,27 @@
+{
+  "schemes": [
+    {
+      "name": "Noctis (Ramiel OLED)",
+      "foreground": "#d6e4ff",
+      "background": "#000000",
+      "cursorColor": "#3de0ff",
+      "selectionBackground": "#0c2a63",
+      "black": "#16295b",
+      "brightBlack": "#485f94",
+      "red": "#ff4560",
+      "brightRed": "#ff758a",
+      "green": "#3bdda8",
+      "brightGreen": "#8dfacc",
+      "yellow": "#ffc44d",
+      "brightYellow": "#ffdb85",
+      "blue": "#025bec",
+      "brightBlue": "#5e98ff",
+      "purple": "#de78ff",
+      "brightPurple": "#eda8ff",
+      "cyan": "#4ee2ff",
+      "brightCyan": "#57fcfc",
+      "white": "#cfe0ff",
+      "brightWhite": "#ffffff"
+    }
+  ]
+}

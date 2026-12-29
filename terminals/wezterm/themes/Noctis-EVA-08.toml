@@ -2,26 +2,26 @@
 # EVA Noctis (MIT, RavenEibu), based on the Noctis theme family (MIT, Liviu Schera)
 
 [colors]
-foreground = "#ffe6f8"
+foreground = "#ffe8f8"
 background = "#16051a"
-cursor_bg = "#21e6ff"
+cursor_bg = "#36e88c"
 cursor_fg = "#16051a"
-cursor_border = "#21e6ff"
-selection_fg = "#ffe6f8"
-selection_bg = "#641347"
-ansi = ["#531a57", "#ff3d6e", "#4dffc0", "#ffb400", "#6aa8ff", "#ff2fa0", "#21e6ff", "#f0d0ea"]
-brights = ["#834b83", "#ff6f96", "#8affd8", "#ffd24d", "#95c0ff", "#ff70c4", "#7af0ff", "#ffffff"]
+cursor_border = "#36e88c"
+selection_fg = "#ffe8f8"
+selection_bg = "#641749"
+ansi = ["#531a57", "#ff3d5c", "#36e88c", "#ffb833", "#5c9eff", "#ff4db8", "#42d9eb", "#f0d4eb"]
+brights = ["#814b83", "#ff7088", "#61f391", "#ffd670", "#8ec0ff", "#ff85cf", "#82ecfa", "#ffffff"]
 
 [colors.tab_bar]
 background = "#0f0312"
 
 [colors.tab_bar.active_tab]
-bg_color = "#ff2fa0"
+bg_color = "#ff3ca8"
 fg_color = "#000000"
 
 [colors.tab_bar.inactive_tab]
 bg_color = "#16051a"
-fg_color = "#21e6ff"
+fg_color = "#4cbdfa"
 
 [metadata]
 name = "Noctis-EVA-08"
